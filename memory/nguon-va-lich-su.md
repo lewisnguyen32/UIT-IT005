@@ -1,9 +1,11 @@
-# Nguồn, quyết định và lịch sử tổ chức
+# Nguồn, quyết định và lịch sử tổ chức giữa kỳ
+
+Nguồn cuối kỳ xem [hồ sơ cuối kỳ](nguon-va-pham-vi-cuoi-ky.md). Các đường dẫn cũ dạng văn bản trong nhật ký dùng `output/` nay tương ứng với `output/Giữa Kỳ/`.
 
 Chỉ tra cứu khi cần kiểm nguồn, phạm vi hoặc lịch sử; không đọc toàn bộ khi tiếp bài.
 Quy tắc hiện hành ở [AGENTS.md](../AGENTS.md), trạng thái hiện tại ở [memory.md](../memory.md).
 
-## Nguồn đang dùng
+## Nguồn giữa kỳ
 
 Danh sách này xác định đúng các PDF người dùng đã chọn; quy tắc sử dụng ở AGENTS.md. T1/T2/T3 là nguồn kiến thức chính. Chỉ năm PDF E01/E02/E03/E08/E10 làm căn cứ đề thi; các nguồn bị loại còn xuất hiện trong lịch sử không được dùng lại.
 
@@ -24,16 +26,16 @@ Danh sách này xác định đúng các PDF người dùng đã chọn; quy t�
 - User gửi `C:/Users/phuoc/Downloads/Chapter_3_2023_3.6 TCP_1st.pdf`, yêu cầu cập nhật slide/dạy EstimatedRTT, sau đó chỉ định ghi nội dung vào mộtfileMarkdownriêng. Đã lưu bản giốngnguyênbản trongLýthuyết với cùng tên;16trang, SHA256`9c7f914f672ced0ae9d76c46239248c252bf5aff66d7ca423ffad8abbed1ea18`.
 - T3-TCP-2023 là nguồn chính mới do user cung cấp cho phầnTCPbanđầu/EstimatedRTT liênquan; không thay toàn bộT3cũ vì file mới không cóflow/FIN. T3cũ vẫn dùng choRDT/UDP vàflow/connection, khôngxóahoặcghiđè. Nguồn đề5PDF/172lượt, phạmvi khôngthi congestion/QUIC và9chặngcơsở giữnguyên.
 - EstimatedRTT có trongbảnmới: PDF/slide9–11, côngthứcởtr10. Đã tríchxuất vào`tmp/study_audit/T3_TCP_1st_2023_20261102.txt`, metadata/hashởfilejsoncùngtên; render/kiểm trựcquan đủ3trang và cósubagentràđộc lập. Các nhận xét “T3thiếucôngthức” trướcđó chỉ áp dụng bảnT3cũ, khôngápdụngbảnmới. Chưa kiểmtoànbộhình16trang.
-- Bài học riêng theo yêu cầu: [EstimatedRTT](../output/ESTIMATED_RTT.md). Không sửa nội dung kếhoạch/lộtrìnhcũ hoặc thốngkêđề; đây là nguồn lýthuyết mớiđượcuserchỉđịnh, khôngphảinguồnngoài tựthêm.
+- Bài học riêng theo yêu cầu: [EstimatedRTT](<../output/Giữa Kỳ/ESTIMATED_RTT.md>). Không sửa nội dung kếhoạch/lộtrìnhcũ hoặc thốngkêđề; đây là nguồn lýthuyết mớiđượcuserchỉđịnh, khôngphảinguồnngoài tựthêm.
 - UseryêucầubổsungDevRTTtrongfile: tr11khôngchỉrõE_cũ/E_mới,đãđốichiếubổsung[RFC6298§2.3](https://www.rfc-editor.org/rfc/rfc6298.html#section-2) ngày02/11vàsubagentràđộclập. Bài vídụghiquyướcdùngE_cũtheoRFC,đồngthờiminhhọakhácbiệtnếuđềchỉđịnhE_mới;khônggánquyướcRFCchođề/cô. Giữcôngthứctimeout rútgọncủaslide,khôngmởrộngthànhtoànbộthuậttoánRTO.
 
 ## Đề mẫu cô cung cấp riêng — 30/10/2026
 
 - Người dùng cho phép chữa/đối chiếu đề mẫu15câu qua2ảnh [trang1](<C:/Users/phuoc/Downloads/drive-download-20261030T020832Z-1-001/20261030_090708.jpg>) và [trang2](<C:/Users/phuoc/Downloads/drive-download-20261030T020832Z-1-001/20261030_090713.jpg>), nêu đây là đề cô đưa. Đây là nguồn luyện bổ sung được cho phép mới, không phải nguồn đề online và không gộp vào thống kê5PDF/172lượt câu.
-- Báo cáo: [chữa đề mẫu](../output/CHUA_DE_MAU_CO_20261030.md). User đã xác nhận lựa chọn cuối C2=A,C10=B,C12=A; không tự đoán từ nét sửa. C15 thuộc phần congestion đãloại/chưa thấy lựa chọn, không tự đưa lại vào lịch/tiến độ.
+- Báo cáo: [chữa đề mẫu](<../output/Giữa Kỳ/CHUA_DE_MAU_CO_20261030.md>). User đã xác nhận lựa chọn cuối C2=A,C10=B,C12=A; không tự đoán từ nét sửa. C15 thuộc phần congestion đãloại/chưa thấy lựa chọn, không tự đưa lại vào lịch/tiến độ.
 - Các lỗhổng được bổ sung vào bản tổng hợp và Obsidian theo yêu cầu; RFC/IANA chỉ làm rõ cổng/tên/HTTP, nguồn lý thuyết chính vẫnT1/T2/T3. Không dùng key/đáp án riêng, có3subagent ràđộc lập.
 
-## Phạm vi hiện hành — 29/10/2026
+## Phạm vi giữa kỳ — 29/10/2026
 
 - Người dùng cập nhật: chỉ tới hết phần TCP ban đầu, không thi TCP điều khiển tắc nghẽn. Giữ T3 đến hếttr94, gồm flow/connection; loại tr96–102, QUIC/HTTP3tr104–108 vẫn ngoài phạm vi. Fast retransmit tr84 vẫn giữ; EstimatedRTT bước24 vẫn tùy chọn.
 - Có9chặng cơ sở bước14–22; bước23 bỏ khỏi lịch/tính tiến độ. NguồnT1/T2/T3 và5PDFđề/172lượt câu, kết quả phân loại và tần suất không đổi. Các mốc phạm vi/phần trăm cũ bên dưới là lịch sử trước cập nhật này.

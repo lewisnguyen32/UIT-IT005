@@ -5,7 +5,7 @@
 
 ## Bảng tra tính năng giao thức — 03/11/2026
 
-- Theo yêu cầu lưu phần vừa nhắc lại, đã tạo [Tính năng các giao thức](../output/TINH_NANG_CAC_GIAO_THUC_NMMMT.md): chức năng/cổng ứng dụng, TCP–UDP và RDT/GBN/SR; giữ các phân biệt POP3/IMAP, timeout không xác định nguyên nhân, hai quy ước ACK và GBN buffer tùy triển khai. Đây là tài liệu tra cứu, không phải kết quả tự kiểm mới; không đổi tiến độ Ch2/Ch3.
+- Theo yêu cầu lưu phần vừa nhắc lại, đã tạo [Tính năng các giao thức](<../output/Giữa Kỳ/TINH_NANG_CAC_GIAO_THUC_NMMMT.md>): chức năng/cổng ứng dụng, TCP–UDP và RDT/GBN/SR; giữ các phân biệt POP3/IMAP, timeout không xác định nguyên nhân, hai quy ước ACK và GBN buffer tùy triển khai. Đây là tài liệu tra cứu, không phải kết quả tự kiểm mới; không đổi tiến độ Ch2/Ch3.
 
 ## Chữa C11–20 bộ80 — 02/11/2026
 
@@ -26,7 +26,7 @@
 
 - Đây là đề mới riêng, không phải C11–20 của bộ80 đang tạm dừng. Theo ảnh và xác nhậnC2A/C12A: đúngC1C(cookie),C7C(FTP/TCP21),C9C(client–server); saiC2A→D10RTT,C6A→B2lượt200+304cache,C11D→CtheoHTTP1.1mặcđịnhpersistent/đủpathdocs. Đã chữa bằng mô hìnhT2 và nguồn bổ sung, chưa xác nhận đã tự áp dụng lại.
 - C12A chấp nhận theo ý hỏi chức năng IMAPkhônggửimail; D cũng sai tênInternetMailAccessProtocol, chuẩn làInternetMessageAccessProtocol/RFC9051. User đã chọnA nên không tự gánB là đáp án cuối; TCP143làđúng. Đã ghi lỗi tương tự ởT2tr60, không học theo tên sai.
-- Bổ sung bản tổng hợp/Obsidian: công thứcHTTPpersistentkhôngpipelining nhiềuobject,defaultHTTP1.1/Connectionclose,scheme+Host+path,304vẫnxemcache,502,IMAPTCP143/tênMessage,FTPcontrol21/data20active vàbảngcổng8dòng. HTTP80/FTP21/DNS53đãcótrước, không nói là hoàn toàn chưa học; RFC/IANA được gắn nhãn bổ sung. Xem [báo cáo đề mẫu](../output/CHUA_DE_MAU_CO_20261030.md).
+- Bổ sung bản tổng hợp/Obsidian: công thứcHTTPpersistentkhôngpipelining nhiềuobject,defaultHTTP1.1/Connectionclose,scheme+Host+path,304vẫnxemcache,502,IMAPTCP143/tênMessage,FTPcontrol21/data20active vàbảngcổng8dòng. HTTP80/FTP21/DNS53đãcótrước, không nói là hoàn toàn chưa học; RFC/IANA được gắn nhãn bổ sung. Xem [báo cáo đề mẫu](<../output/Giữa Kỳ/CHUA_DE_MAU_CO_20261030.md>).
 - Giữ8/8chặng cơ sở; bộ80 C11–20vẫnchưatrảlời, không tự chấm hoặc ép tiếp bộ đó khi người dùng đang chữa đề mẫu.
 - Hỏi đáp tiếpC2: đãlàmrõpersistentvẫncần6GETcho1HTML+5ảnh nhưngchỉ1TCP; withpipeliningnhậnxongHTMLrồigửi5GETảnhliêntiếp/khôngđợitừngresponse,bodyvẫntruyềnnốitiếp. Với t_object0,5RTT,1TCPmới/cùngserver/bỏGETheader/xửlý/DNS/TLS:1setup+(1+0,5)HTML+(1+5×0,5)ảnh=6RTT,so10RTTwithoutpipeline;3RTTchỉnếubỏtruyềnbody. Cósubagent ràlogic; làgiảithíchmởrộng,chưa cócâutựlàmmớixácnhậnnắm.
 - Đãđốichiếulịchsửtrướckhigiảng: khái niệmpersistentkhôngtựpipeliningđãđượcnói,đãtựkiểmmộtobject/4requests1TCP; bài sốnhiềuobject/pipeliningchưađượckiểm trướcđó vàxếpBthêmgiờ. Khôngnóilàuserđãluyệnkỹhoặcthànhthạophầnnày.

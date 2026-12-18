@@ -21,7 +21,7 @@
 
 ## EstimatedRTT và slideTCP mới — 02/11/2026, C1–3 đã trả lời/chữa, đúng2/3
 
-- User gửiPDFTCP1st2023/yêucầucậpnhật nguồn,dạyEstimatedRTT; sauđó chỉđịnh thêmnội dung vào1file.mdriêng. Đã tạo [bài học EstimatedRTT](../output/ESTIMATED_RTT.md), không giảng dài trong chat hoặc sửa cácoutputcũ. NguồnmớiT3-TCP-2023 có16trang, trang9SampleRTT/tr10EstimatedRTT/tr11DevRTT+timeout; đườngdẫn/hashở[nguồn](nguon-va-lich-su.md).
+- User gửiPDFTCP1st2023/yêucầucậpnhật nguồn,dạyEstimatedRTT; sauđó chỉđịnh thêmnội dung vào1file.mdriêng. Đã tạo [bài học EstimatedRTT](<../output/Giữa Kỳ/ESTIMATED_RTT.md>), không giảng dài trong chat hoặc sửa cácoutputcũ. NguồnmớiT3-TCP-2023 có16trang, trang9SampleRTT/tr10EstimatedRTT/tr11DevRTT+timeout; đườngdẫn/hashở[nguồn](nguon-va-lich-su.md).
 - Đã xemtrựcquantr9–11/subagentràđộclập. CôngthứcE_mới=(1−alpha)E_cũ+alpha×SampleRTT;alpha tiêu biểu0,125/đềchohệsốnàodùnghệsốđó. Ví dụtựsoạnđãgiải trongfile:E_cũ100,alpha0,125,Sample120→102,5;Sample80tiếp→99,6875ms. Slidekhôngnêukhởitạochitiết, nênvídụ/tựkiểmđềuchoEbanđầu,khôngtựlấy0. KhôngmởbàitínhDevRTTdo slidechưalàmrõold/newEtrongthứtựcậpnhật; chỉphânbiệtTimeoutInterval=E+4DevRTT/TIME_WAIT.
 - Trongfilecó3câutựkiểmchưađápán/tựsoạn: E_cũ80ms,alpha0,2,Sample100;tiếpSample90; câu3vềbỏmẫusegmentđãtruyền lại. Userchưađọcxácnhận/chưatrảlời,chưa chấm/khôngtựđánhdấuđãhọchoặcthànhthạo. Giữ9/9chặngcơsở; lượtFINtrướcvẫnđúng10/10vàđãhoàntấtônTCPcơsở. KhôngtựxếpbổsungEstimatedRTTvàokhốisángthi đãgợiý.
 
@@ -116,7 +116,7 @@ Phạm vi Ch3 cập nhật29/10: đến hếtphầnTCPbanđầugồmflow/connect
 
 - ĐúngC5B(ACK200→đãnhậnliêntụctới199),C8B(SYNbit1),C13D(port/process),C14A(checksum00001001 11100010). C14nguồnhai từ10101100 01010001 và01001001 11001100,tổng11110110 00011101/khôngcarry17,đảo16bit; cósubagent vàphéptínhđộclập.
 - C10userxácnhậnB, sai→C:LengthUDP=8+payload,tốithiểu8byte; trườngLength16bit=2byte,khôngphảichỉpayload. ĐãhọccơchếnhưngvẫncầncủngcốgiátrịLengthvớikíchthướctrường; bổsungtườngminhtrongbảntổnghợp/Obsidian.
-- C15SlowStartđúngB(theoT3tr98nhânđôimỗiRTT),chưathấylựachọncủauser/khôngchấmsai. Chỉchữatheoyêucầuđềmẫu,giữnguyêncongestiontr96–102ngoàiphạmvi và9chặngcơsở,khôngtựthêmvàolịch. Báocáođầyđủ [ở đây](../output/CHUA_DE_MAU_CO_20261030.md).
+- C15SlowStartđúngB(theoT3tr98nhânđôimỗiRTT),chưathấylựachọncủauser/khôngchấmsai. Chỉchữatheoyêucầuđềmẫu,giữnguyêncongestiontr96–102ngoàiphạmvi và9chặngcơsở,khôngtựthêmvàolịch. Báocáođầyđủ [ở đây](<../output/Giữa Kỳ/CHUA_DE_MAU_CO_20261030.md>).
 
 ### Ôn TCP lượt2 — 30/10/2026, C4–6 đã trả lời/chữa
 

@@ -4,9 +4,9 @@ Thư mục ôn thi theo đợt, dùng lại khi cần. Giữ cách làm đơn gi
 
 ## Đọc theo nhu cầu
 
-- Khi tiếp học, chữa bài hoặc hỏi tiến độ, đọc `memory.md` nếu chưa có bản mới nhất trong context. Chỉ mở mục liên quan trong `memory/chuong-1.md`, `memory/chuong-2.md`, `memory/chuong-3.md`; tìm theo tiêu đề/từ khóa, không nạp cả lịch sử.
-- Tra bước/trang ở `output/THU_TU_HOC_NMMMT.md`; tra ưu tiên/công thức ở `output/KE_HOACH_ON_NMMMT_7_NGAY.md`. Chỉ đọc đoạn và trang nguồn cần cho câu hỏi.
-- `memory/nguon-va-lich-su.md` và `tmp/study_audit/` dành cho đối chiếu nguồn. Tái sử dụng trích xuất/review đã có; chỉ trích xuất, OCR hoặc kiểm lại khi nguồn thay đổi, thiếu dữ liệu hoặc có nghi vấn cụ thể.
+- Khi tiếp học, chữa bài hoặc hỏi tiến độ, đọc `memory.md` nếu chưa có bản mới nhất trong context. Chỉ mở mục liên quan trong nhật ký từ `memory/chuong-1.md` đến `memory/chuong-5.md`; tìm theo tiêu đề/từ khóa, không nạp cả lịch sử.
+- Tra bước/trang và ưu tiên/công thức theo kỳ đang ôn. Giữa kỳ dùng `output/Giữa Kỳ/THU_TU_HOC_NMMMT.md` và `output/Giữa Kỳ/KE_HOACH_ON_NMMMT_7_NGAY.md`. Cuối kỳ dùng `output/Cuối kỳ/THU_TU_HOC_CUOI_KY.md` và `output/Cuối kỳ/KE_HOACH_ON_CUOI_KY.md` khi đã lập. Chỉ đọc đoạn và trang nguồn cần cho câu hỏi.
+- Đối chiếu giữa kỳ ở `memory/nguon-va-lich-su.md` và `tmp/study_audit/`, cuối kỳ ở `memory/nguon-va-pham-vi-cuoi-ky.md` và `tmp/study_audit_cuoi_ky/`. Tái sử dụng trích xuất/review đã có; chỉ trích xuất, OCR hoặc kiểm lại khi nguồn thay đổi, thiếu dữ liệu hoặc có nghi vấn cụ thể.
 
 ## Giữ đúng việc học
 
@@ -17,17 +17,17 @@ Thư mục ôn thi theo đợt, dùng lại khi cần. Giữ cách làm đơn gi
 
 ## Phạm vi đã chốt
 
-- **Nguồn kiến thức chính:** ba PDF lý thuyết Chương 1–3 người dùng gửi (T1/T2/T3 trong `Lý thuyết/`). Bài giảng, giải thích và chữa bài phải bám nội dung/trang của các PDF này; không tự chuyển sang tài liệu khác làm nguồn chính.
-- **Nguồn đề:** chỉ năm PDF đã chọn E01/E02/E03/E08/E10, tổng 172 lượt câu (có câu lặp), làm căn cứ chọn câu từ đề, thống kê và xếp trọng tâm. Tên và đường dẫn chính xác của cả tám PDF ở [danh sách nguồn](memory/nguon-va-lich-su.md). Chỉ dùng phần câu hỏi; không đọc file đáp án riêng hay dùng trang đáp án tham khảo làm căn cứ. Không lấy đề online hoặc theo URL đề online trong tài liệu.
-- **Ngoại lệ người dùng bổ sung ngày30/10/2026:** đề mẫu cô cung cấp gồm2ảnhJPG được dùng riêng để chữa bài và đối chiếu/bổ sung kiến thức theo yêu cầu. Không tự gộp15câu này vào thống kê5PDF/172lượt câu; câu SlowStart trong ảnh không tự thay đổi phạm vi không thi TCP điều khiển tắc nghẽn đã chốt.
-- **Đọc nhanh đúng nguồn:** được dùng bản trích xuất/OCR đã đối chiếu của chính các PDF trên trong `tmp/study_audit/`; chúng là bản đọc lại của nguồn gốc, không phải nguồn mới. Khi thiếu chữ, số liệu hoặc hình chưa rõ, kiểm đúng trang PDF gốc; không cần mở lại toàn bộ PDF mỗi lượt.
+- **Nguồn kiến thức chính:** các PDF người dùng gửi trong `Lý thuyết/` (T1–T5 và T3-TCP-2023 cho phần TCP ban đầu/EstimatedRTT liên quan). Bài giảng, giải thích và chữa bài phải bám nội dung/trang của các PDF này; không tự chuyển sang tài liệu khác làm nguồn chính.
+- **Nguồn đề:** giữa kỳ chỉ dùng năm PDF E01/E02/E03/E08/E10, tổng 172 lượt câu có lặp theo [hồ sơ giữa kỳ](memory/nguon-va-lich-su.md). Cuối kỳ chỉ dùng đề đã chọn trong `Cuối kỳ/` theo [hồ sơ cuối kỳ](memory/nguon-va-pham-vi-cuoi-ky.md), thống kê riêng kể cả câu Ch1–3. Khi chưa có đề cuối kỳ, chưa kết luận tần suất hoặc tỷ trọng. Chỉ dùng phần câu hỏi; không đọc file đáp án riêng hay dùng trang đáp án tham khảo làm căn cứ. Không lấy đề online hoặc theo URL đề online trong tài liệu.
+- **Ngoại lệ giữa kỳ do người dùng bổ sung ngày 30/10/2026:** đề mẫu cô cung cấp gồm 2 ảnh JPG được dùng riêng để chữa bài và đối chiếu/bổ sung kiến thức theo yêu cầu. Không tự gộp 15 câu này vào thống kê 5 PDF / 172 lượt câu; câu Slow Start trong ảnh không tự thay đổi phạm vi không thi TCP điều khiển tắc nghẽn đã chốt.
+- **Đọc nhanh đúng nguồn:** được dùng bản trích xuất/OCR đã đối chiếu của chính các PDF trên trong thư mục đối chiếu tương ứng; chúng là bản đọc lại của nguồn gốc, không phải nguồn mới. Khi thiếu chữ, số liệu hoặc hình chưa rõ, kiểm đúng trang PDF gốc; không cần mở lại toàn bộ PDF mỗi lượt.
 - Nếu PDF thiếu, sai hoặc mơ hồ, nói rõ chỗ đó. Nguồn lý thuyết chính thống bên ngoài chỉ bổ sung để làm rõ và phải ghi rõ là bổ sung; không âm thầm thay nguồn chính, tăng tần suất hay mở rộng phạm vi đề.
-- Phạm vi Ch3 cập nhật ngày 29/10/2026: đến hết phần TCP ban đầu, gồm flow/connection, T3 hết trang PDF 94. TCP điều khiển tắc nghẽn trang 96–102 và QUIC/HTTP3 trang 104–108 ngoài phạm vi thi; không tự thêm lại khi còn giờ. Trang 109 chỉ ôn mục đã giữ. Giữ bước14–22 (9 chặng cơ sở), bỏ bước23; EstimatedRTT bước24 vẫn tùy chọn.
-- Giữ nguyên tài liệu trong `Giữa Kỳ/`, `Lý thuyết/` và nội dung/lộ trình trong `output/` khi chỉ tổ chức lại memory. Không suy đoán bằng chứng thiếu hoặc tự đổi phạm vi.
+- Phạm vi giữa kỳ Ch3 cập nhật ngày 29/10/2026: đến hết phần TCP ban đầu, gồm flow/connection, T3 hết trang PDF 94. TCP điều khiển tắc nghẽn trang 96–102 và QUIC/HTTP3 trang 104–108 ngoài phạm vi thi; không tự thêm lại khi còn giờ. Trang 109 chỉ ôn mục đã giữ. Giữ bước14–22 (9 chặng cơ sở), bỏ bước23; EstimatedRTT bước24 vẫn tùy chọn. Cuối kỳ học Ch4–5, ôn Ch1–3 theo yêu cầu. Xác định phạm vi thi cuối kỳ riêng theo thông tin người dùng cung cấp.
+- Giữ nguyên tài liệu trong `Giữa Kỳ/`, `Cuối kỳ/`, `Lý thuyết/` và nội dung/lộ trình trong `output/` khi chỉ tổ chức lại memory. Không suy đoán bằng chứng thiếu hoặc tự đổi phạm vi.
 
 ## Lưu ít, lưu đúng
 
 - `memory.md` chỉ giữ trạng thái hiện tại, bài tiếp, câu đang chờ và liên kết; giữ khoảng một trang ngắn. Chỉ cập nhật khi có thay đổi thực sự, không nối toàn bộ diễn biến mỗi lượt.
 - Kết quả/chỗ chữa chi tiết ghi đúng mục trong nhật ký chương; cập nhật mốc tóm tắt tương ứng ở memory. Không sao chép bài giảng hoặc ghi lại thông tin đã có.
-- `tmp/study_audit/README.md` chỉ mô tả dữ liệu tạm, không đồng bộ tiến độ. Mốc cũ trong nhật ký không ghi đè memory; quy tắc vận hành cũ trong bản lưu đã được thay bằng tệp này.
+- README trong các thư mục đối chiếu chỉ mô tả dữ liệu tạm, không đồng bộ tiến độ. Mốc cũ trong nhật ký không ghi đè memory; quy tắc vận hành cũ trong bản lưu đã được thay bằng tệp này.
 - Khi tạm dừng hoặc hết đợt ôn, giữ nguyên mốc; không tự đặt lịch, làm mới nguồn hay bảo trì định kỳ.

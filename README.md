@@ -1,10 +1,13 @@
 # Nhập môn Mạng máy tính — UIT
 
-Tổng hợp tài liệu lý thuyết và đề thi giữa kỳ phục vụ ôn tập.
+Ôn giữa kỳ và cuối kỳ theo từng chặng, có tự kiểm và chữa bài.
 
 - **Lý thuyết/**: Tài liệu các chương.
 - **Giữa Kỳ/**: Đề thi, câu hỏi ôn tập và đáp án qua các năm.
-- **output/**: Kế hoạch và ghi chú ôn tập.
+- [Cuối kỳ](<Cuối kỳ/>) dành cho đề cuối kỳ khi có.
+- [Output giữa kỳ](<output/Giữa Kỳ/>) lưu kế hoạch, thứ tự học và tài liệu ôn Chương 1–3.
+- [Output cuối kỳ](<output/Cuối kỳ/>) dành cho kế hoạch và tài liệu ôn mới.
+- [Nguồn giữa kỳ](memory/nguon-va-lich-su.md) và [nguồn cuối kỳ](memory/nguon-va-pham-vi-cuoi-ky.md) ghi phạm vi từng đợt.
 
 Tiếp tục ôn từ [memory.md](memory.md). Quy tắc làm việc ở [AGENTS.md](AGENTS.md).
 Chi tiết câu trả lời và lịch sử học đã tách theo chương trong `memory/`; chỉ đọc phần cần dùng.
@@ -15,7 +18,7 @@ Người học đánh giá **cấu trúc học hiện tại rất tốt** và x�
 
 Theo thông tin người học bổ sung, **khả năng cao cuối kỳ cũng có kiến thức giữa kỳ**. Giữ nguyên toàn bộ tài liệu và các output kiến thức trong `output/` để dùng lại khi ôn cuối kỳ.
 
-Xem [đánh giá và ghi nhận sau giữa kỳ](DANH_GIA_SAU_GIUA_KY.md). Mốc học và các câu chưa trả lời vẫn được lưu trong [memory.md](memory.md).
+Xem [đánh giá và ghi nhận sau giữa kỳ](DANH_GIA_SAU_GIUA_KY.md). Mốc học và các câu chưa trả lời được lưu ở [mốc kết thúc giữa kỳ](memory/moc-ket-thuc-giua-ky.md).
 
 ## Lịch sử cập nhật
 

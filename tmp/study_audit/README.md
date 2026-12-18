@@ -1,4 +1,6 @@
-# Dữ liệu tạm đọc và đối chiếu nguồn
+# Dữ liệu tạm đọc và đối chiếu nguồn giữa kỳ
+
+Kiểm tra ngày 18/12/2026 cho thấy E02 và E03 khớp bản Git tại thời điểm chuyển thư mục nhưng khác SHA256 trong manifest ban đầu. Khi dùng lại hai đề này, đối chiếu trang câu hỏi cần dùng với PDF hiện có trước khi dựa vào bản trích xuất cũ.
 
 Thư mục `NMMMT/tmp/study_audit/` chứa script, trích xuất chữ, OCR và hình phục vụ phân tích. Mọi tệp liên quan đã được gom trong `NMMMT/`; không sửa tài liệu nguồn trong hai thư mục `Giữa Kỳ/` và `Lý thuyết/`.
 
@@ -14,7 +16,7 @@ Thư mục `NMMMT/tmp/study_audit/` chứa script, trích xuất chữ, OCR và 
 
 Phạm vi cuối: năm đề E01/E02/E03/E08/E10, ba tài liệu lý thuyết T1/T2/T3. E06 là bản DOCX trùng E08, không tính riêng. Không dùng đề online, training, đề mẫu, ngân hàng, tài liệu bài tập/phát triển đề hoặc các đáp án riêng. Nội dung từng được trích trước khi người dùng thu hẹp phạm vi chỉ là dữ liệu tạm, không tham gia kết luận cuối.
 
-Kết quả để học: `../../output/KE_HOACH_ON_NMMMT_7_NGAY.md`. Trạng thái và quyết định: `../../memory.md`.
+Kết quả để học: `../../output/Giữa Kỳ/KE_HOACH_ON_NMMMT_7_NGAY.md`. Trạng thái và quyết định: `../../memory.md`.
 
 Tiến độ hiện tại chỉ cập nhật tại [memory.md](../../memory.md); kết quả chi tiết theo chương ở `../../memory/`.
 Phần tiến độ từng ghi tại đây đã chuyển nguyên văn sang [bản lưu](../../memory/nguon-va-lich-su.md). Không đồng bộ tiến độ vào README này nữa.

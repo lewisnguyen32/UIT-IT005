@@ -20,7 +20,7 @@
 
 ## Đối chiếu đề mẫu cô — 30/10/2026
 
-- C3 đúngD/8ms:2000×8/(2×10^6)=0,008s; C4 đúngA/1Mbps:min(1,2,3). Kiến thức/công thức đã có trong bản tổng hợp, không phát sinh chủ đềCh1mới; không suy thành thạo toànchương. Chi tiết ở [báo cáo đề mẫu](../output/CHUA_DE_MAU_CO_20261030.md).
+- C3 đúngD/8ms:2000×8/(2×10^6)=0,008s; C4 đúngA/1Mbps:min(1,2,3). Kiến thức/công thức đã có trong bản tổng hợp, không phát sinh chủ đềCh1mới; không suy thành thạo toànchương. Chi tiết ở [báo cáo đề mẫu](<../output/Giữa Kỳ/CHUA_DE_MAU_CO_20261030.md>).
 
 ## Kết quả sau tổng ôn
 

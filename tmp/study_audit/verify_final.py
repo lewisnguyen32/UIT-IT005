@@ -20,7 +20,7 @@ for sid, row in mapping.items():
 assert totals==[26,75,71],totals
 assert sum(totals)==172
 
-plan=(root/'output/KE_HOACH_ON_NMMMT_7_NGAY.md').read_text(encoding='utf-8')
+plan=(root/'output/Giữa Kỳ/KE_HOACH_ON_NMMMT_7_NGAY.md').read_text(encoding='utf-8')
 links=re.findall(r'\]\(<([^>]+)>\)',plan)
 for link in links:
     assert Path(link).is_file(),link
