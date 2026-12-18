@@ -4,7 +4,7 @@ Kiểm tra ngày 18/12/2026 cho thấy E02 và E03 khớp bản Git tại thời
 
 Thư mục `NMMMT/tmp/study_audit/` chứa script, trích xuất chữ, OCR và hình phục vụ phân tích. Mọi tệp liên quan đã được gom trong `NMMMT/`; không sửa tài liệu nguồn trong hai thư mục `Giữa Kỳ/` và `Lý thuyết/`.
 
-- `extract_sources.py`: đọc PDF theo trang, DOCX theo đoạn, kiểm kê tệp và bỏ qua ba file đáp án riêng.
+- `extract_sources.py`: script kiểm kê ban đầu, đánh mã theo thứ tự tệp khi lập hồ sơ giữa kỳ. Đã chặn chạy lại trên hồ sơ đã có vì thư mục nay có thêm tài liệu và mã có thể bị trùng hoặc lệch. Khi cần đối chiếu hoặc cập nhật, chỉ đọc đúng trang PDF đã chọn theo AGENTS.md; T4/T5 có script riêng ở `../study_audit_cuoi_ky/`.
 - `manifest.json`: đường dẫn nguồn, số trang, lượng chữ/hình và SHA256 của tệp đã trích xuất.
 - `prepare_visuals.py`: render hai PDF scan và lấy ảnh nhúng DOCX để đọc.
 - `ocr_scans.ps1`: OCR cục bộ Windows cho ảnh scan; máy chỉ có ngôn ngữ OCR en-US. OCR có thể sai dấu, số, đơn vị; phải kiểm ảnh.

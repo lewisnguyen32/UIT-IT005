@@ -5,6 +5,13 @@ from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'tmp' / 'study_audit'
+if (OUT / 'manifest.json').exists() or (OUT / 'question_classification.json').exists():
+    raise SystemExit(
+        'Đã có hồ sơ giữa kỳ. Script kiểm kê ban đầu đánh mã theo thứ tự thư mục '
+        'và có thể ghi đè các mã nguồn đã sử dụng. Đối chiếu đúng trang của PDF '
+        'được chọn trong hồ sơ giữa kỳ; dùng tmp/study_audit_cuoi_ky/extract_sources.py '
+        'để trích xuất T4 và T5.'
+    )
 OUT.mkdir(parents=True, exist_ok=True)
 records = []
 source_entries = sorted(
