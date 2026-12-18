@@ -1,0 +1,475 @@
+{
+  "id": "CK02",
+  "source": "Cuối kỳ/[BHTCNPM] NMMMT LostTime CK1 DE2.pdf",
+  "question_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "notes": [
+    "Scan 8 trang, mã đề 111, 75 phút; không xác nhận năm/độ xác thực. Phiếu tô trống ở tr1 cùng câu hỏi; tr4 có dấu bút, không dùng để xác định đáp án.",
+    "Các câu dùng chung hình vẫn đếm riêng. Câu 18, 26–28 có kiến thức TCP điều khiển tắc nghẽn ngoài phạm vi giữa kỳ cũ; chưa chốt phạm vi cuối kỳ."
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "label": "Câu 1:",
+      "page": 1,
+      "chapter": 4,
+      "topic": "Subnet/default gateway",
+      "summary": "PC 192.168.1.153/28, chọn địa chỉ có thể dùng làm gateway.",
+      "cross_chapters": [],
+      "note": "T4 tr52–57.",
+      "step": 6
+    },
+    {
+      "number": 2,
+      "label": "Câu 2:",
+      "page": 1,
+      "chapter": 5,
+      "topic": "Phát hiện và sửa lỗi",
+      "summary": "Hỏi tầng OSI có cơ chế phát hiện và sửa lỗi dữ liệu.",
+      "cross_chapters": [
+        1,
+        3
+      ],
+      "note": "T5 tr7–16; cách hỏi chung chung vì các tầng khác cũng kiểm lỗi.",
+      "step": 18
+    },
+    {
+      "number": 3,
+      "label": "Câu 3:",
+      "page": 1,
+      "chapter": 5,
+      "topic": "Switch tự học",
+      "summary": "Hỏi thông tin switch dùng xây dựng bảng switching.",
+      "cross_chapters": [],
+      "note": "T5 tr65–68.",
+      "step": 27
+    },
+    {
+      "number": 4,
+      "label": "Câu 4:",
+      "page": 2,
+      "chapter": 5,
+      "topic": "CSMA/CD",
+      "summary": "Sắp thứ tự 6 bước NIC, truyền frame, phát hiện va chạm, jam signal và backoff.",
+      "cross_chapters": [],
+      "note": "T5 tr32.",
+      "step": 22
+    },
+    {
+      "number": 5,
+      "label": "Câu 5:",
+      "page": 2,
+      "chapter": 4,
+      "topic": "Subnet mask",
+      "summary": "IP 172.23.30.20 với mask 255.255.240.0, chọn địa chỉ mạng.",
+      "cross_chapters": [],
+      "note": "",
+      "step": 6
+    },
+    {
+      "number": 6,
+      "label": "Câu 6:",
+      "page": 2,
+      "chapter": 4,
+      "topic": "RIP/OSPF",
+      "summary": "Ghép giao thức RIP và OSPF với thuật toán định tuyến.",
+      "cross_chapters": [],
+      "note": " Bước 12 là chính (RIP); giao thoa bước 13 (OSPF).",
+      "step": 12
+    },
+    {
+      "number": 7,
+      "label": "Câu 7:",
+      "page": 2,
+      "chapter": 5,
+      "topic": "Đa truy cập LAN",
+      "summary": "Hỏi LAN dùng giao thức xử lý đa truy cập nào.",
+      "cross_chapters": [],
+      "note": "Câu hỏi không nêu LAN có dây hay không dây; T5 tr29–39. Xếp bước 23 vì tr39 tổng hợp các họ truy cập, liên hệ bước 22 khi xét Ethernet.",
+      "step": 23
+    },
+    {
+      "number": 8,
+      "label": "Câu 8:",
+      "page": 2,
+      "chapter": 2,
+      "topic": "HTTP/port",
+      "summary": "URL http://www.uit.edu.vn:5000, nhận diện cổng trong truy cập web.",
+      "cross_chapters": [
+        3
+      ],
+      "note": "Kiến thức ứng dụng và phân kênh transport.",
+      "step": null
+    },
+    {
+      "number": 9,
+      "label": "Câu 9:",
+      "page": 2,
+      "chapter": 2,
+      "topic": "HTTP cookies",
+      "summary": "Cơ chế hỗ trợ chức năng thêm hàng vào giỏ trong website thương mại.",
+      "cross_chapters": [],
+      "note": "",
+      "step": null
+    },
+    {
+      "number": 10,
+      "label": "Câu 10:",
+      "page": 2,
+      "chapter": 5,
+      "topic": "MAC/IP từ ipconfig",
+      "summary": "Đọc đầu ra ipconfig để xác định IPv4 và MAC của host.",
+      "cross_chapters": [
+        4
+      ],
+      "note": "T5 tr41–43; lệnh hệ điều hành thực hành chưa có mô tả chi tiết trong T4/T5.",
+      "step": 24
+    },
+    {
+      "number": 11,
+      "label": "Câu 11:",
+      "page": 3,
+      "chapter": 3,
+      "topic": "TCP flow control",
+      "summary": "Hỏi trường TCP phục vụ điều khiển luồng.",
+      "cross_chapters": [],
+      "note": "",
+      "step": null
+    },
+    {
+      "number": 12,
+      "label": "Câu 12:",
+      "page": 3,
+      "chapter": 4,
+      "topic": "NAT",
+      "summary": "Host LAN 10.0.1.15 gửi tới 128.129.161.188, xác định IP nguồn/đích ở vị trí 2 ngoài router, theo hình NAT.",
+      "cross_chapters": [],
+      "note": "T4 tr70–74.",
+      "step": 8
+    },
+    {
+      "number": 13,
+      "label": "Câu 13:",
+      "page": 3,
+      "chapter": 4,
+      "topic": "Chia subnet theo số host",
+      "summary": "Chọn khối địa chỉ để cấp mạng có ba router và 255, 250, 155 host.",
+      "cross_chapters": [],
+      "note": "Cần đọc sơ đồ tr3; giả định số host và link liên router. Xếp bước 6 phần tính subnet, liên hệ bài chia khối bước 7.",
+      "step": 6
+    },
+    {
+      "number": 14,
+      "label": "Câu 14:",
+      "page": 3,
+      "chapter": 4,
+      "topic": "Subnet theo số thiết bị",
+      "summary": "Chọn địa chỉ mạng LAN phù hợp với 255 thiết bị.",
+      "cross_chapters": [],
+      "note": "Từ 'phù hợp nhất' có thể phụ thuộc giả định địa chỉ riêng và tính thiết bị.",
+      "step": 6
+    },
+    {
+      "number": 15,
+      "label": "Câu 15:",
+      "page": 3,
+      "chapter": 4,
+      "topic": "DHCP",
+      "summary": "Chọn thông tin không được DHCP cấp ngoài IP.",
+      "cross_chapters": [],
+      "note": "",
+      "step": 7
+    },
+    {
+      "number": 16,
+      "label": "Câu 16:",
+      "page": 3,
+      "chapter": 4,
+      "topic": "Chia subnet",
+      "summary": "Một mạng lớp C chia thành 4 subnet, hỏi subnet mask.",
+      "cross_chapters": [],
+      "note": "Dùng thuật ngữ classful cũ, giả định prefix gốc /24.",
+      "step": 6
+    },
+    {
+      "number": 17,
+      "label": "Câu 17:",
+      "page": 3,
+      "chapter": 2,
+      "topic": "DNS resource record",
+      "summary": "Với RR dạng name/value/type/ttl, hỏi trường Name nếu Type=A.",
+      "cross_chapters": [],
+      "note": "",
+      "step": null
+    },
+    {
+      "number": 18,
+      "label": "Câu 18:",
+      "page": 3,
+      "chapter": 3,
+      "topic": "TCP RWnd/CWnd",
+      "summary": "Hỏi giá trị TCP dùng khi receive window và congestion window khác nhau.",
+      "cross_chapters": [],
+      "note": "Có TCP congestion control ngoài giữa kỳ cũ.",
+      "step": null
+    },
+    {
+      "number": 19,
+      "label": "Câu 19:",
+      "page": 4,
+      "chapter": 1,
+      "topic": "Độ trễ mạng",
+      "summary": "Gói 10^9 Bytes, đường 100 Mbit/s, tốc độ lan truyền 2×10^8 m/s, khoảng cách 5000 km; tính tổng trễ khi bỏ qua xếp hàng/xử lý.",
+      "cross_chapters": [],
+      "note": "Đã phóng to xác nhận số mũ 9 và đơn vị Bytes; các lựa chọn in trên đề có vẻ không khớp phép đổi đơn vị chuẩn. Bỏ qua dấu bút.",
+      "step": null
+    },
+    {
+      "number": 20,
+      "label": "Câu 20:",
+      "page": 4,
+      "chapter": 5,
+      "topic": "Switch tự học",
+      "summary": "Hai switch, bảng rỗng ban đầu; t=1 H↔F, xác định mục bảng Switch 1.",
+      "cross_chapters": [],
+      "note": "Hình chung câu 20–22; T5 tr65–75.",
+      "step": 27
+    },
+    {
+      "number": 21,
+      "label": "Câu 21:",
+      "page": 4,
+      "chapter": 5,
+      "topic": "Switch tự học",
+      "summary": "Sau t=2 J↔H, xác định trạng thái bảng Switch 2 theo cùng sơ đồ.",
+      "cross_chapters": [],
+      "note": "Cột TTL trong lựa chọn dùng như mốc thời gian, cần làm rõ cách diễn giải.",
+      "step": 27
+    },
+    {
+      "number": 22,
+      "label": "Câu 22:",
+      "page": 4,
+      "chapter": 5,
+      "topic": "Switch forwarding",
+      "summary": "Sau chuỗi H↔F, J↔H, K↔B, khi t=4 A gửi B, xác định hành động switch 2.",
+      "cross_chapters": [],
+      "note": "Hình chung câu 20–22.",
+      "step": 27
+    },
+    {
+      "number": 23,
+      "label": "Câu 23:",
+      "page": 5,
+      "chapter": 4,
+      "topic": "Dijkstra khởi tạo",
+      "summary": "Đồ thị u,v,w,x,y,z, hỏi D(v),D(w),D(x),D(y),D(z) sau bước 0.",
+      "cross_chapters": [],
+      "note": "Hình chung 23–25; T4 tr91–95.",
+      "step": 10
+    },
+    {
+      "number": 24,
+      "label": "Câu 24:",
+      "page": 5,
+      "chapter": 4,
+      "topic": "Dijkstra cây đường đi",
+      "summary": "Với cùng đồ thị, chọn cây đường đi ngắn nhất từ u.",
+      "cross_chapters": [],
+      "note": "Hình chung 23–25; có thể có tuyến bằng chi phí, kiểm hình khi giải.",
+      "step": 10
+    },
+    {
+      "number": 25,
+      "label": "Câu 25:",
+      "page": 5,
+      "chapter": 4,
+      "topic": "Dijkstra bảng forwarding",
+      "summary": "Với cùng đồ thị, chọn bảng đích/link tại u.",
+      "cross_chapters": [],
+      "note": "Hình chung 23–25.",
+      "step": 10
+    },
+    {
+      "number": 26,
+      "label": "Câu 26:",
+      "page": 6,
+      "chapter": 3,
+      "topic": "TCP Reno congestion control",
+      "summary": "Đồ thị cwnd theo RTT; hỏi thời điểm dấu hiệu tắc nghẽn từ ba ACK trùng.",
+      "cross_chapters": [],
+      "note": "Hình chung 26–28; ngoài phạm vi giữa kỳ cũ.",
+      "step": null
+    },
+    {
+      "number": 27,
+      "label": "Câu 27:",
+      "page": 6,
+      "chapter": 3,
+      "topic": "TCP Reno ssthresh",
+      "summary": "Dùng đồ thị Reno, hỏi ssthresh tại t=20.",
+      "cross_chapters": [],
+      "note": "Ngoài phạm vi giữa kỳ cũ.",
+      "step": null
+    },
+    {
+      "number": 28,
+      "label": "Câu 28:",
+      "page": 6,
+      "chapter": 3,
+      "topic": "TCP Reno RTT",
+      "summary": "Dùng đồ thị Reno, hỏi segment thứ 25 được gửi ở RTT nào.",
+      "cross_chapters": [],
+      "note": "Ngoài phạm vi giữa kỳ cũ.",
+      "step": null
+    },
+    {
+      "number": 29,
+      "label": "Câu 29:",
+      "page": 6,
+      "chapter": 4,
+      "topic": "Chia subnet cùng kích thước",
+      "summary": "Khối 172.23.150.0/23 chia ba subnet A/B/C tối thiểu 28,18,123 host, cùng số host tối đa; hỏi mask mới.",
+      "cross_chapters": [],
+      "note": "Hình chung 29–31; dựa T4 tr57,65. Xếp bước 6, liên hệ phân chia khối ở bước 7.",
+      "step": 6
+    },
+    {
+      "number": 30,
+      "label": "Câu 30:",
+      "page": 6,
+      "chapter": 4,
+      "topic": "Số host/subnet",
+      "summary": "Cùng bài chia 3 mạng con, hỏi số địa chỉ host tối đa mỗi mạng.",
+      "cross_chapters": [],
+      "note": "Hình chung 29–31.",
+      "step": 6
+    },
+    {
+      "number": 31,
+      "label": "Câu 31:",
+      "page": 6,
+      "chapter": 4,
+      "topic": "Địa chỉ host hợp lệ",
+      "summary": "Cùng bài chia 3 mạng con, chọn địa chỉ có thể cấp phát host.",
+      "cross_chapters": [],
+      "note": "Hình chung 29–31.",
+      "step": 6
+    },
+    {
+      "number": 32,
+      "label": "Câu 32:",
+      "page": 7,
+      "chapter": 4,
+      "topic": "IPv4 phân mảnh MTU",
+      "summary": "Fragment thứ 3 length 1240, flag 0, offset 370, header 20 byte; hỏi MTU.",
+      "cross_chapters": [],
+      "note": "Hình chữ chung 32–33; cần giả định các mảnh trước đạt MTU và cùng kích thước.",
+      "step": 5
+    },
+    {
+      "number": 33,
+      "label": "Câu 33:",
+      "page": 7,
+      "chapter": 4,
+      "topic": "IPv4 phân mảnh payload",
+      "summary": "Cùng dữ kiện câu 32, hỏi payload datagram A.",
+      "cross_chapters": [],
+      "note": "T4 tr50–51.",
+      "step": 5
+    },
+    {
+      "number": 34,
+      "label": "Câu 34:",
+      "page": 7,
+      "chapter": 5,
+      "topic": "CRC",
+      "summary": "G=1001, D=10011101, hỏi chuỗi CRC đính kèm.",
+      "cross_chapters": [],
+      "note": "T5 tr15–16.",
+      "step": 19
+    },
+    {
+      "number": 35,
+      "label": "Câu 35:",
+      "page": 7,
+      "chapter": 5,
+      "topic": "ARP broadcast",
+      "summary": "A 134.135.1.20 cùng mạng B 134.135.1.21, hỏi MAC đích của broadcast ARP.",
+      "cross_chapters": [
+        4
+      ],
+      "note": "T5 tr44–47.",
+      "step": 24
+    },
+    {
+      "number": 36,
+      "label": "Câu 36:",
+      "page": 7,
+      "chapter": 2,
+      "topic": "HTTP status codes",
+      "summary": "Bốn lần truy cập nhận mã 200,304,404,502; hỏi số lần xem nội dung thành công.",
+      "cross_chapters": [],
+      "note": "304 phụ thuộc cache theo ngữ cảnh; cách diễn đạt 'xem thành công' có thể mơ hồ. Xác nhận trùng câu dẫn/dữ kiện 200,304,404,502 với E10 C36 giữa kỳ; lựa chọn đảo thứ tự.",
+      "step": null
+    },
+    {
+      "number": 37,
+      "label": "Câu 37:",
+      "page": 7,
+      "chapter": 5,
+      "topic": "IP/MAC qua router",
+      "summary": "Host A gửi B qua router, hỏi IP và MAC nguồn/đích của frame từ router đến B.",
+      "cross_chapters": [
+        4
+      ],
+      "note": "Hình chung câu 37–38 giống T5 tr48–53.",
+      "step": 25
+    },
+    {
+      "number": 38,
+      "label": "Câu 38:",
+      "page": 7,
+      "chapter": 5,
+      "topic": "IP/MAC qua router",
+      "summary": "Host B phản hồi A, hỏi MAC nguồn khi A nhận frame.",
+      "cross_chapters": [
+        4
+      ],
+      "note": "Hình chung câu 37–38.",
+      "step": 25
+    },
+    {
+      "number": 39,
+      "label": "Câu 39:",
+      "page": 8,
+      "chapter": 4,
+      "topic": "IP interface/topology",
+      "summary": "Sơ đồ 4 laptop, switch và hai router trên ba subnet; hỏi số địa chỉ IP để mạng hoạt động.",
+      "cross_chapters": [
+        5
+      ],
+      "note": "Phải xác định có tính địa chỉ quản trị switch hay không; T4 tr52–56.",
+      "step": 6
+    },
+    {
+      "number": 40,
+      "label": "Câu 40:",
+      "page": 8,
+      "chapter": 5,
+      "topic": "Parity hai chiều",
+      "summary": "Ma trận parity 3 dòng dữ liệu và hàng kiểm tra; giả thiết tối đa một lỗi, hỏi vị trí bit sai.",
+      "cross_chapters": [],
+      "note": "T5 tr13.",
+      "step": 18
+    }
+  ]
+}

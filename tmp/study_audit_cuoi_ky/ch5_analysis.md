@@ -1,5 +1,7 @@
 # Rà soát lý thuyết Chương 5 — Tầng liên kết và mạng cục bộ
 
+Bản đối chiếu lý thuyết được lập trước khi nhận bốn đề tham chiếu. Phân bố câu hỏi và ưu tiên luyện mới xem [kế hoạch cuối kỳ](<../../output/Cuối kỳ/KE_HOACH_ON_CUOI_KY.md>) và [hồ sơ nguồn](../../memory/nguon-va-pham-vi-cuoi-ky.md).
+
 - Nguồn chính: `Lý thuyết/Chương 5 - Tầng liên kết và mạng cục bộ.pdf` (T5), 119 trang PDF. SHA-256 `464ABBBE30E765A8FE02A6FBAAA4062505BAFA17C70AE315CA9054DE2DDFA815`, trùng bản người học gửi ban đầu.
 - Mục lục tr4; mục tiêu tr3; tóm tắt tr119. Số trang bên dưới là vị trí trang PDF (bắt đầu từ 1), vì một số slide hoạt ảnh có số in khác.
 - Đối chiếu bằng trích xuất văn bản T5 và hình render các tr15, 16, 33, 50, 68, 84. Khi giảng bài theo sơ đồ, mở đúng trang nguồn để đọc các cổng, nhãn và mũi tên.

@@ -12,6 +12,14 @@ Tất cả trang đều trích được văn bản. T5 tr. 76 và 88 có ít hơ
 
 Rà chéo ngày 18/12/2026 xác nhận bản trích xuất khớp nội dung và số liệu kiểm kê từng trang PDF, SHA256 hai nguồn khớp bản nhận ban đầu. Hai subagent đã đối chiếu chéo 29 chặng, bổ sung mục tiêu tự kiểm về WFQ, CSMA/CD và các điểm đọc slide dễ nhầm trong hai bản phân tích.
 
-Chưa có đề cuối kỳ được cung cấp. Chưa có thống kê câu hỏi, bộ phân loại hay tần suất theo chủ đề cuối kỳ. Khi có đề đã chọn, kiểm kê và phân loại riêng trong thư mục này theo quy tắc nguồn.
+## Bốn PDF đề tham chiếu cuối kỳ
 
-Kết quả sử dụng để học là [thứ tự học cuối kỳ](<../../output/Cuối kỳ/THU_TU_HOC_CUOI_KY.md>). Tiến độ cập nhật ở [memory.md](../../memory.md), kết quả chi tiết ở nhật ký chương tương ứng.
+- `extract_exam_sources.py`: trích đúng các trang câu hỏi đã kiểm của CK01–CK04. CK01/CK03 có lớp văn bản; CK02/CK04 là bản scan. `exam_manifest.json` lưu đường dẫn, SHA256, số trang và phạm vi trang câu hỏi.
+- `CK01.txt`, `CK03.txt` lưu lớp văn bản phần câu hỏi. Màu đáp án ghi trong bản CK03 không tham gia phân loại.
+- `exam_visuals/` chứa 28 ảnh trang câu hỏi và 4 ảnh ghép; xem hình gốc cho bảng MAC/NAT, đồ thị, dữ kiện bit và số liệu scan.
+- [CK01_questions.json](CK01_questions.json), [CK02_questions.json](CK02_questions.json), [CK03_questions.json](CK03_questions.json), [CK04_questions.json](CK04_questions.json) lưu vị trí, nhãn in, trang, chương chính, bước chính, chủ đề, thông tin giao thoa và chỗ cần làm rõ của từng lượt câu.
+- [question_classification.json](question_classification.json) tổng hợp đủ 161 lượt, 125 lượt Ch4–5 và 36 lượt Ch1–3, đã rà chéo theo nguồn. [exam_overlap.md](exam_overlap.md) lưu các câu trùng rõ và biến thể.
+
+Bốn tài liệu được chấp nhận làm nguồn tham chiếu chưa xác minh năm/độ chính thức. Các lượt lặp vẫn được giữ trong thống kê. Khi có thêm đề, kiểm kê và phân loại riêng theo quy tắc nguồn, không dùng câu đánh dấu đáp án làm căn cứ.
+
+Kết quả sử dụng để học là [thứ tự học cuối kỳ](<../../output/Cuối kỳ/THU_TU_HOC_CUOI_KY.md>) và [kế hoạch theo đề tham chiếu](<../../output/Cuối kỳ/KE_HOACH_ON_CUOI_KY.md>). Tiến độ cập nhật ở [memory.md](../../memory.md), kết quả chi tiết ở nhật ký chương tương ứng.

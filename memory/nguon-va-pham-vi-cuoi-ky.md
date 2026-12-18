@@ -14,6 +14,19 @@ Ngày 18/12/2026 đã nhận hai PDF. Các mốc dưới đây tính từ trang 
 
 ## Đề cuối kỳ
 
-Chưa nhận đề trong [Cuối kỳ](<../Cuối kỳ/>). Theo người học, đề có một số câu về kiến thức giữa kỳ. Số câu và tỷ trọng chưa xác định.
+Người học bổ sung bốn PDF vào đợt ôn hiện tại, chưa rõ năm hoặc độ chính thức và cho phép dùng làm nguồn tham chiếu. Tất cả đã sao chép vào [Cuối kỳ](<../Cuối kỳ/>) và kiểm SHA256 khớp bản người học gửi.
 
-Khi có đề, ghi mã, đường dẫn và trang câu hỏi từng đề được chọn. Phân loại mỗi lượt câu theo một chương chính, ghi thêm chủ đề giao thoa nếu có. Đếm riêng câu thuộc kiến thức đã ôn giữa kỳ và câu trùng với đề giữa kỳ. Chỉ dùng các đề cuối kỳ đã chọn để tính tỷ trọng cuối kỳ.
+| Mã | Nguồn | Trang câu hỏi | Lượt câu |
+|---|---|---:|---:|
+| CK01 | [[BHTCNPM] NMMMT LostTime CK1 DE1.pdf](<../Cuối kỳ/[BHTCNPM] NMMMT LostTime CK1 DE1.pdf>) | 1–8 | 40 |
+| CK02 | [[BHTCNPM] NMMMT LostTime CK1 DE2.pdf](<../Cuối kỳ/[BHTCNPM] NMMMT LostTime CK1 DE2.pdf>) | 1–8 | 40 |
+| CK03 | [[BHTCNPM] NMMMT LostTime CK DeC1.pdf](<../Cuối kỳ/[BHTCNPM] NMMMT LostTime CK DeC1.pdf>) | 1–6 | 41 |
+| CK04 | [[BHTCNPM] NMMMT 2022-2023 CK1.pdf](<../Cuối kỳ/[BHTCNPM] NMMMT 2022-2023 CK1.pdf>) | 1–6 | 40 |
+
+Năm 2022–2023 ở CK04 lấy từ tên tệp, chưa xác thực. CK02 và CK04 là bản scan mã đề 111 nhưng câu hỏi khác nhau. Câu vị trí 20 CK01 in nhầm “Câu 40”, mã C20 trong kế hoạch chỉ vị trí thứ 20. CK03 có đáp án được tô màu ngay trên lựa chọn, chỉ lấy nội dung câu hỏi, bỏ dấu đáp án. Phiếu trả lời/dấu bút trong các bản khác được bỏ qua.
+
+Đã phân loại và rà chéo 161 lượt câu (7 Ch1, 11 Ch2, 18 Ch3, 75 Ch4 và 50 Ch5). Có 3 nhóm câu trùng rõ bên trong bốn đề và 2 lượt trùng rõ với các đề giữa kỳ đã chọn theo [hồ sơ trùng/biến thể](../tmp/study_audit_cuoi_ky/exam_overlap.md). Có 9 lượt TCP điều khiển tắc nghẽn trong Ch3, phần từng nằm ngoài phạm vi giữa kỳ. Chưa dùng điều này làm xác nhận phạm vi cuối kỳ.
+
+[Kế hoạch cuối kỳ](<../output/Cuối kỳ/KE_HOACH_ON_CUOI_KY.md>) dùng phân bố thực tế để ưu tiên dạng luyện theo các bước đã lập. Tỷ lệ này chỉ thuộc tập đề tham chiếu, không dự báo tỷ trọng kỳ thi sắp tới.
+
+Khi có thêm đề được người học chọn, ghi mã, đường dẫn và trang câu hỏi; phân loại mỗi lượt theo một chương chính và ghi chủ đề giao thoa nếu có. Đếm riêng câu thuộc Ch1–3, phần chưa học của Ch3 và câu trùng với đề giữa kỳ. Chỉ dùng các đề cuối kỳ đã chọn để thống kê tập tham chiếu.

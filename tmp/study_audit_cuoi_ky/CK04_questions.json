@@ -1,0 +1,478 @@
+{
+  "id": "CK04",
+  "source": "Cuối kỳ/[BHTCNPM] NMMMT 2022-2023 CK1.pdf",
+  "question_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "notes": [
+    "40 lượt câu, ảnh scan 6 trang mã 111; đọc hình trực tiếp, bỏ phiếu trắc nghiệm tr1 và dấu bút, không dùng làm đáp án. Năm trong tên file chưa xác minh. Nhận diện câu trùng/biến thể CK01 dựa vào hình/câu dẫn."
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "label": "Câu 1",
+      "page": 1,
+      "chapter": 3,
+      "topic": "TCP bắt tay",
+      "summary": "Nhận biết gói TCP client khởi tạo kết nối với server.",
+      "cross_chapters": [],
+      "note": "",
+      "step": null
+    },
+    {
+      "number": 2,
+      "label": "Câu 2",
+      "page": 1,
+      "chapter": 4,
+      "topic": "IPv4 subnet/CIDR",
+      "summary": "Mạng lớp A mượn 5 bit chia subnet, tìm subnet mask.",
+      "cross_chapters": [],
+      "note": "Cách đặt theo classful.",
+      "step": 6
+    },
+    {
+      "number": 3,
+      "label": "Câu 3",
+      "page": 1,
+      "chapter": 2,
+      "topic": "Yêu cầu ứng dụng",
+      "summary": "Xác định ứng dụng nhạy cảm về thời gian trong audio/video thời gian thực, email, file transfer và web.",
+      "cross_chapters": [
+        3
+      ],
+      "note": "",
+      "step": null
+    },
+    {
+      "number": 4,
+      "label": "Câu 4",
+      "page": 1,
+      "chapter": 4,
+      "topic": "IPv4 subnet/CIDR",
+      "summary": "Tìm network address của 172.16.8.159 mask 255.255.255.192.",
+      "cross_chapters": [],
+      "note": "",
+      "step": 6
+    },
+    {
+      "number": 5,
+      "label": "Câu 5",
+      "page": 1,
+      "chapter": 2,
+      "topic": "HTTP có điều kiện",
+      "summary": "If-modified-since trong request, đối tượng không đổi; hỏi status code.",
+      "cross_chapters": [],
+      "note": "",
+      "step": null
+    },
+    {
+      "number": 6,
+      "label": "Câu 6",
+      "page": 2,
+      "chapter": 5,
+      "topic": "ALOHA",
+      "summary": "Đặc điểm Pure ALOHA làm hiệu quả thấp hơn Slotted ALOHA.",
+      "cross_chapters": [],
+      "note": "",
+      "step": 21
+    },
+    {
+      "number": 7,
+      "label": "Câu 7",
+      "page": 2,
+      "chapter": 5,
+      "topic": "Switch tự học/chuyển tiếp",
+      "summary": "Frame A→A', bảng MAC chỉ có A, sơ đồ switch sáu interface.",
+      "cross_chapters": [],
+      "note": "Biến thể CK01 C16.",
+      "step": 27
+    },
+    {
+      "number": 8,
+      "label": "Câu 8",
+      "page": 2,
+      "chapter": 4,
+      "topic": "IPv4 subnet/CIDR",
+      "summary": "Mạng lớp C với mask 255.255.255.192: số subnet và số host.",
+      "cross_chapters": [],
+      "note": "Trùng câu dẫn và dữ kiện với CK01 C22; thứ tự/phương án có khác nhẹ, giữ thành hai lượt.",
+      "step": 6
+    },
+    {
+      "number": 9,
+      "label": "Câu 9",
+      "page": 2,
+      "chapter": 4,
+      "topic": "NAT",
+      "summary": "Hai host được nêu 10.0.0.1 và 10.0.0.3 cùng server 128.119.40.186, hỏi gói trả về 1 đến máy nào.",
+      "cross_chapters": [
+        3
+      ],
+      "note": "Biến thể CK01 C18. Hình bảng LAN ghi cả hai dòng 10.0.0.1 (3345 và 3456), mâu thuẫn với hai host ở câu dẫn; dùng đúng hình và nêu mâu thuẫn khi chữa.",
+      "step": 8
+    },
+    {
+      "number": 10,
+      "label": "Câu 10",
+      "page": 2,
+      "chapter": 4,
+      "topic": "IPv4 subnet/CIDR",
+      "summary": "X, Y, Z có IP 192.168.1.6/.10/.14 và mask 255.255.255.248; máy nào cùng subnet với Y.",
+      "cross_chapters": [],
+      "note": "Cặp C10–11.",
+      "step": 6
+    },
+    {
+      "number": 11,
+      "label": "Câu 11",
+      "page": 2,
+      "chapter": 4,
+      "topic": "IPv4 subnet/CIDR",
+      "summary": "Thêm U=192.168.1.15, chọn mask phù hợp nhất cho bốn máy liên thông.",
+      "cross_chapters": [],
+      "note": "Cặp C10–11; phải phân biệt IP host hợp lệ với broadcast; “phù hợp nhất” cần hiểu là prefix dài nhất thỏa điều kiện.",
+      "step": 6
+    },
+    {
+      "number": 12,
+      "label": "Câu 12",
+      "page": 3,
+      "chapter": 4,
+      "topic": "Longest-prefix match",
+      "summary": "Bảng prefix bốn dòng, chọn interface cho 11001000 00010111 00011000 11100000.",
+      "cross_chapters": [],
+      "note": "Biến thể CK01 C5 (địa chỉ đích khác).",
+      "step": 3
+    },
+    {
+      "number": 13,
+      "label": "Câu 13",
+      "page": 3,
+      "chapter": 4,
+      "topic": "Dijkstra",
+      "summary": "Đồ thị bảy router u,v,w,x,y,z,t, xác định next hop từ u đến z.",
+      "cross_chapters": [],
+      "note": "Cặp C13–14.",
+      "step": 10
+    },
+    {
+      "number": 14,
+      "label": "Câu 14",
+      "page": 3,
+      "chapter": 4,
+      "topic": "Dijkstra",
+      "summary": "Đồ thị C13, xác định chi phí đường ngắn nhất u→z.",
+      "cross_chapters": [],
+      "note": "Cặp C13–14.",
+      "step": 10
+    },
+    {
+      "number": 15,
+      "label": "Câu 15",
+      "page": 3,
+      "chapter": 2,
+      "topic": "Phân tầng giao thức ứng dụng",
+      "summary": "Xác định tầng chứa Telnet, POP3, SSH, SMTP.",
+      "cross_chapters": [
+        1
+      ],
+      "note": "Câu nhận diện lớp giao thức theo tên.",
+      "step": null
+    },
+    {
+      "number": 16,
+      "label": "Câu 16",
+      "page": 3,
+      "chapter": 4,
+      "topic": "IPv4 subnet/CIDR",
+      "summary": "Chọn subnet để đặt 10 server, các khối 172.16.10.64/28, .248/28, .192/29, .192/30.",
+      "cross_chapters": [],
+      "note": "Cần kiểm tra cả ranh giới network address và số host.",
+      "step": 6
+    },
+    {
+      "number": 17,
+      "label": "Câu 17",
+      "page": 3,
+      "chapter": 4,
+      "topic": "OSPF",
+      "summary": "Đồ thị A–E có chi phí cạnh, chọn đường ngắn nhất A→E khi chạy OSPF.",
+      "cross_chapters": [],
+      "note": "Cặp C17–18.",
+      "step": 13
+    },
+    {
+      "number": 18,
+      "label": "Câu 18",
+      "page": 3,
+      "chapter": 4,
+      "topic": "RIP",
+      "summary": "Đồ thị C17, nếu chạy RIP và chi phí kết nối bằng nhau, chọn đường ngắn nhất A→E.",
+      "cross_chapters": [],
+      "note": "Cặp C17–18.",
+      "step": 12
+    },
+    {
+      "number": 19,
+      "label": "Câu 19",
+      "page": 4,
+      "chapter": 3,
+      "topic": "TCP congestion control",
+      "summary": "Chọn thao tác không thuộc quá trình điều khiển tắc nghẽn; timeout, ssthresh, MSS và vượt ngưỡng.",
+      "cross_chapters": [],
+      "note": "Ngoài phạm vi giữa kỳ đã chốt; mô hình TCP slide.",
+      "step": null
+    },
+    {
+      "number": 20,
+      "label": "Câu 20",
+      "page": 4,
+      "chapter": 5,
+      "topic": "Switch tự học/chuyển tiếp",
+      "summary": "Hai switch S1/S2 có bảng B→2 và E→8; hỏi cập nhật bảng S1 khi B gửi E.",
+      "cross_chapters": [],
+      "note": "Cặp C20–21.",
+      "step": 27
+    },
+    {
+      "number": 21,
+      "label": "Câu 21",
+      "page": 4,
+      "chapter": 5,
+      "topic": "Switch tự học/chuyển tiếp",
+      "summary": "Cùng sơ đồ C20, hỏi các node nhận frame B→E.",
+      "cross_chapters": [],
+      "note": "Cặp C20–21; biến thể unknown unicast.",
+      "step": 27
+    },
+    {
+      "number": 22,
+      "label": "Câu 22",
+      "page": 4,
+      "chapter": 5,
+      "topic": "ARP",
+      "summary": "Host A=192.168.5.34/24 có bảng ARP cho gateway và broadcast; muốn gửi B=192.168.5.100, hỏi xử lý.",
+      "cross_chapters": [
+        4
+      ],
+      "note": "",
+      "step": 24
+    },
+    {
+      "number": 23,
+      "label": "Câu 23",
+      "page": 4,
+      "chapter": 3,
+      "topic": "TCP demux/kết nối",
+      "summary": "Hai tiến trình P1, P2 dùng TCP trao đổi với P3 ở máy khác; xét đồng thời, port, ngắt liên kết và cửa sổ.",
+      "cross_chapters": [
+        2
+      ],
+      "note": "",
+      "step": null
+    },
+    {
+      "number": 24,
+      "label": "Câu 24",
+      "page": 4,
+      "chapter": 2,
+      "topic": "Phân tầng giao thức ứng dụng",
+      "summary": "Chọn giao thức không thuộc tầng ứng dụng trong DNS, HTTP, DHCP.",
+      "cross_chapters": [
+        4,
+        1
+      ],
+      "note": "Giao thoa DHCP ở T4; không đánh đồng vị trí chương giảng với tầng giao thức. Lựa chọn D diễn đạt “Tất cả đều SAI” dễ hiểu sai với câu dẫn phủ định; đây là câu nhận diện tầng giao thức, không chấm theo dấu bút.",
+      "step": null
+    },
+    {
+      "number": 25,
+      "label": "Câu 25",
+      "page": 4,
+      "chapter": 5,
+      "topic": "CRC",
+      "summary": "D=10110011110011; bộ sinh G=10001001 (r bit theo đề); hỏi chiều dài lỗi có thể phát hiện toàn bộ.",
+      "cross_chapters": [],
+      "note": "Cặp C25–26. Cụm chiều dài lỗi cần hiểu theo burst; đề gọi r là độ dài G, khác T5 tr15 dùng r+1.",
+      "step": 19
+    },
+    {
+      "number": 26,
+      "label": "Câu 26",
+      "page": 5,
+      "chapter": 5,
+      "topic": "CRC",
+      "summary": "Từ dữ liệu và bộ sinh ở C25, chọn công thức phần dư CRC R.",
+      "cross_chapters": [],
+      "note": "Cặp C25–26; dữ kiện ở tr4, khác ký hiệu r của T5 tr15–16, cần giữ nhất quán.",
+      "step": 19
+    },
+    {
+      "number": 27,
+      "label": "Câu 27",
+      "page": 5,
+      "chapter": 3,
+      "topic": "TCP seq/ack",
+      "summary": "TCP segment Seq=92, payload 8 bytes; hỏi ACK sau khi nhận.",
+      "cross_chapters": [],
+      "note": "",
+      "step": null
+    },
+    {
+      "number": 28,
+      "label": "Câu 28",
+      "page": 5,
+      "chapter": 1,
+      "topic": "Độ trễ truyền",
+      "summary": "Packet switching, gói 10 Mb, link 4 Mbps; hỏi thời gian trễ “hai chiều (end-to-end)”.",
+      "cross_chapters": [],
+      "note": "Câu lẫn khái niệm hai chiều với end-to-end; không nêu chiều hồi đáp/độ trễ khác.",
+      "step": null
+    },
+    {
+      "number": 29,
+      "label": "Câu 29",
+      "page": 5,
+      "chapter": 4,
+      "topic": "IPv4 phân mảnh",
+      "summary": "Datagram phân mảnh; mảnh thứ ba length=1260, flag=0, offset=370, header 20 bytes; xác định MTU.",
+      "cross_chapters": [],
+      "note": "Cặp C29–30; giả định hai mảnh trước có kích thước tối đa bằng nhau.",
+      "step": 5
+    },
+    {
+      "number": 30,
+      "label": "Câu 30",
+      "page": 5,
+      "chapter": 4,
+      "topic": "IPv4 phân mảnh",
+      "summary": "Dữ kiện C29; tính payload datagram gốc.",
+      "cross_chapters": [],
+      "note": "Cặp C29–30.",
+      "step": 5
+    },
+    {
+      "number": 31,
+      "label": "Câu 31",
+      "page": 5,
+      "chapter": 4,
+      "topic": "IPv4 phân mảnh",
+      "summary": "Chọn điều kiện phân mảnh gói IP so với MTU/băng thông.",
+      "cross_chapters": [],
+      "note": "",
+      "step": 5
+    },
+    {
+      "number": 32,
+      "label": "Câu 32",
+      "page": 5,
+      "chapter": 4,
+      "topic": "IPv4 subnet/CIDR",
+      "summary": "Host không cùng subnet với 217.65.82.153 mask 255.255.255.248.",
+      "cross_chapters": [],
+      "note": "Biến thể CK01 C1; đảo yêu cầu và lựa chọn.",
+      "step": 6
+    },
+    {
+      "number": 33,
+      "label": "Câu 33",
+      "page": 5,
+      "chapter": 5,
+      "topic": "MAC/IP qua router",
+      "summary": "B gửi D; xác định MAC nguồn/đích và IP nguồn/đích tại điểm (4) trên sơ đồ.",
+      "cross_chapters": [
+        4
+      ],
+      "note": "Cặp C33–34; hình tương tự biến thể CK01 C37–39.",
+      "step": 25
+    },
+    {
+      "number": 34,
+      "label": "Câu 34",
+      "page": 6,
+      "chapter": 5,
+      "topic": "MAC/IP qua router",
+      "summary": "Thay router duy nhất ở sơ đồ C33 bằng switch; xét MAC/IP tại điểm (4).",
+      "cross_chapters": [
+        4
+      ],
+      "note": "Hình ở tr5; cần giả thiết các host có thể giao tiếp ở L2/subnet sau khi thay router, đề không cho mask/cấu hình mới.",
+      "step": 25
+    },
+    {
+      "number": 35,
+      "label": "Câu 35",
+      "page": 6,
+      "chapter": 4,
+      "topic": "IPv4 subnet/CIDR",
+      "summary": "Tìm broadcast của 192.168.12.0/27.",
+      "cross_chapters": [],
+      "note": "",
+      "step": 6
+    },
+    {
+      "number": 36,
+      "label": "Câu 36",
+      "page": 6,
+      "chapter": 4,
+      "topic": "IPv4 phân mảnh",
+      "summary": "Payload 1200 bytes chia 3 mảnh, offset 0,69,138; tính payload từng mảnh.",
+      "cross_chapters": [],
+      "note": "",
+      "step": 5
+    },
+    {
+      "number": 37,
+      "label": "Câu 37",
+      "page": 6,
+      "chapter": 3,
+      "topic": "TCP congestion control",
+      "summary": "Chọn phát biểu sai về Slow Start, Fast Recovery, Congestion Avoidance, cwnd/ssthresh.",
+      "cross_chapters": [],
+      "note": "Ngoài phạm vi giữa kỳ đã chốt. Câu A diễn đạt tăng gấp đôi khi mỗi ACK mới (thay vì mỗi RTT) và C cũng đáng nghi; cần kiểm trong T3 khi chữa.",
+      "step": null
+    },
+    {
+      "number": 38,
+      "label": "Câu 38",
+      "page": 6,
+      "chapter": 5,
+      "topic": "Ethernet",
+      "summary": "Node nhận Ethernet frame phát hiện lỗi phải xử lý thế nào.",
+      "cross_chapters": [],
+      "note": "",
+      "step": 26
+    },
+    {
+      "number": 39,
+      "label": "Câu 39",
+      "page": 6,
+      "chapter": 5,
+      "topic": "MAC/IP qua router",
+      "summary": "A gửi B qua router R; xác định MAC đích khi A đóng frame.",
+      "cross_chapters": [
+        4
+      ],
+      "note": "Cặp C39–40; hình gần T5 tr48–53.",
+      "step": 25
+    },
+    {
+      "number": 40,
+      "label": "Câu 40",
+      "page": 6,
+      "chapter": 5,
+      "topic": "MAC/IP qua router",
+      "summary": "Cùng hình C39, xác định MAC nguồn khi R đóng lại frame trước gửi B.",
+      "cross_chapters": [
+        4
+      ],
+      "note": "Cặp C39–40.",
+      "step": 25
+    }
+  ]
+}

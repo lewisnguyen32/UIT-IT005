@@ -1,0 +1,110 @@
+[
+  {
+    "id": "CK01",
+    "source": "Cuối kỳ/[BHTCNPM] NMMMT LostTime CK1 DE1.pdf",
+    "sha256": "4080c05fc3522de42bb222324d4175f98c7618c386dea1d8efe0e84ae5b999e6",
+    "pages": 8,
+    "question_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "type": "text",
+    "extraction": "tmp/study_audit_cuoi_ky/CK01.txt",
+    "page_chars": {
+      "1": 1964,
+      "2": 2249,
+      "3": 1261,
+      "4": 1524,
+      "5": 1843,
+      "6": 780,
+      "7": 1547,
+      "8": 260
+    },
+    "provenance": "Tài liệu tham chiếu do người học cung cấp; chưa xác minh năm/nguồn."
+  },
+  {
+    "id": "CK02",
+    "source": "Cuối kỳ/[BHTCNPM] NMMMT LostTime CK1 DE2.pdf",
+    "sha256": "8ba910405c66f872beeeffa6028845feb84a15d352b91f6ad579e8867badd28c",
+    "pages": 8,
+    "question_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "type": "scanned",
+    "extraction": null,
+    "page_chars": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0
+    },
+    "provenance": "Tài liệu tham chiếu do người học cung cấp; chưa xác minh năm/nguồn."
+  },
+  {
+    "id": "CK03",
+    "source": "Cuối kỳ/[BHTCNPM] NMMMT LostTime CK DeC1.pdf",
+    "sha256": "52f3ce571cf5b15af1d29bf159fd7cdd9433c83a94b7b3f0bf80765e0154abe3",
+    "pages": 6,
+    "question_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "type": "text",
+    "extraction": "tmp/study_audit_cuoi_ky/CK03.txt",
+    "page_chars": {
+      "1": 1496,
+      "2": 1449,
+      "3": 1409,
+      "4": 1679,
+      "5": 1620,
+      "6": 970
+    },
+    "provenance": "Tài liệu tham chiếu do người học cung cấp; chưa xác minh năm/nguồn."
+  },
+  {
+    "id": "CK04",
+    "source": "Cuối kỳ/[BHTCNPM] NMMMT 2022-2023 CK1.pdf",
+    "sha256": "7970f0425f4c015b5568899a129d8b91ceba7a6a05c5e3bfba4d07c92c91168e",
+    "pages": 6,
+    "question_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "type": "scanned",
+    "extraction": null,
+    "page_chars": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0
+    },
+    "provenance": "Tài liệu tham chiếu do người học cung cấp; chưa xác minh năm/nguồn."
+  }
+]

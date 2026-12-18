@@ -1,0 +1,496 @@
+{
+  "id": "CK03",
+  "source": "Cuối kỳ/[BHTCNPM] NMMMT LostTime CK DeC1.pdf",
+  "question_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "notes": [
+    "Đề số C1, 6 trang, 60 phút, ghi khóa 1; không xác nhận năm/độ xác thực. Màu/đánh dấu đáp án trên cùng trang bỏ qua; không dùng làm căn cứ.",
+    "Câu 12 kéo qua tr2–3. Câu 41 tự luận đồ thị tính một lượt. Các câu classful/cáp/CLI là nội dung liên quan nhưng một số chi tiết chưa thấy trong T1–T5; giữ ghi chú."
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "label": "1.",
+      "page": 1,
+      "chapter": 5,
+      "topic": "Collision domain",
+      "summary": "Chọn các thiết bị có khả năng ngăn cách collision domains.",
+      "cross_chapters": [
+        1
+      ],
+      "note": "T5 tr56,63–64,77; chọn 3.",
+      "step": 27
+    },
+    {
+      "number": 2,
+      "label": "2.",
+      "page": 1,
+      "chapter": 5,
+      "topic": "CSMA/CD Ethernet",
+      "summary": "Hỏi công nghệ LAN sử dụng CSMA/CD.",
+      "cross_chapters": [],
+      "note": "T5 tr29,39,59.",
+      "step": 22
+    },
+    {
+      "number": 3,
+      "label": "3.",
+      "page": 1,
+      "chapter": 4,
+      "topic": "Địa chỉ IP/CLI",
+      "summary": "Chọn hai câu lệnh hệ điều hành cho biết IP máy tính.",
+      "cross_chapters": [
+        1
+      ],
+      "note": "Lệnh thực hành, không thấy chi tiết T4; giữ theo chủ đề địa chỉ IP. Bước 6 là chủ đề gần nhất, chi tiết lệnh chưa được dạy trực tiếp.",
+      "step": 6
+    },
+    {
+      "number": 4,
+      "label": "4.",
+      "page": 1,
+      "chapter": 4,
+      "topic": "Subnet/mask",
+      "summary": "Mask 255.255.192.0, chọn cặp IP có thể liên thông.",
+      "cross_chapters": [],
+      "note": "Cần hiểu giả định cùng subnet, không xét router.",
+      "step": 6
+    },
+    {
+      "number": 5,
+      "label": "5.",
+      "page": 1,
+      "chapter": 1,
+      "topic": "Router tầng OSI",
+      "summary": "Hỏi router hoạt động ở lớp nào của mô hình OSI.",
+      "cross_chapters": [
+        4,
+        5
+      ],
+      "note": "T4 tr5, T5 tr77. Điều chỉnh khi rà chéo: nhận diện tầng xử lý của router thuộc kiến thức chồng tầng đã học Ch1, giao thoa Ch4/5.",
+      "step": null
+    },
+    {
+      "number": 6,
+      "label": "6.",
+      "page": 1,
+      "chapter": 4,
+      "topic": "Subnet classful",
+      "summary": "Mạng 172.17.100.0 và mask 255.255.252.0, hỏi số subnet và host mỗi subnet.",
+      "cross_chapters": [],
+      "note": "Cần giả định mạng mẹ lớp B; số subnet có thể phụ thuộc quy ước cũ. Bước 6 gần nhất theo IPv4/subnet/CIDR; quy ước classful cần kiểm riêng.",
+      "step": 6
+    },
+    {
+      "number": 7,
+      "label": "7.",
+      "page": 2,
+      "chapter": 5,
+      "topic": "Broadcast domain",
+      "summary": "Hỏi thiết bị nối các mạng và kiểm soát broadcast.",
+      "cross_chapters": [
+        4
+      ],
+      "note": "Trùng CK03 câu 17; T5 tr77,79–82. Bước 27 so sánh router/switch; liên hệ miền quảng bá bước 28.",
+      "step": 27
+    },
+    {
+      "number": 8,
+      "label": "8.",
+      "page": 2,
+      "chapter": 4,
+      "topic": "Chức năng tầng mạng",
+      "summary": "Chọn phát biểu sai về network, forwarding, routing và đơn vị dữ liệu.",
+      "cross_chapters": [
+        1
+      ],
+      "note": "",
+      "step": 1
+    },
+    {
+      "number": 9,
+      "label": "9.",
+      "page": 2,
+      "chapter": 4,
+      "topic": "IPv4 header",
+      "summary": "Hỏi địa chỉ nào trong header IP packet.",
+      "cross_chapters": [],
+      "note": "",
+      "step": 5
+    },
+    {
+      "number": 10,
+      "label": "10.",
+      "page": 2,
+      "chapter": 4,
+      "topic": "Subnet class B",
+      "summary": "Chia mạng lớp B thành 15 subnet, mỗi subnet ít nhất 1500 host, chọn mask.",
+      "cross_chapters": [],
+      "note": "Classful cũ. Bước 6 gần nhất theo IPv4/subnet/CIDR; quy ước classful cần kiểm riêng.",
+      "step": 6
+    },
+    {
+      "number": 11,
+      "label": "11.",
+      "page": 2,
+      "chapter": 5,
+      "topic": "Cáp Ethernet",
+      "summary": "Hỏi loại cáp để kết nối trực tiếp hai máy tính.",
+      "cross_chapters": [
+        1
+      ],
+      "note": "T5 tr55–60 liên quan; sơ đồ cáp crossover/MDI-X cụ thể không trình bày; phụ thuộc thiết bị. Bước 26 gần nhất; chi tiết dây chéo chưa được dạy trực tiếp.",
+      "step": 26
+    },
+    {
+      "number": 12,
+      "label": "12.",
+      "page": 2,
+      "chapter": 4,
+      "topic": "Static route",
+      "summary": "Host1 1.1.1.1/8, GW1 nối mạng 192.18.10.1/16 tới GW2 192.18.10.2/16; chọn lệnh thêm route trên GW2.",
+      "cross_chapters": [],
+      "note": "Qua tr2–3; cú pháp lệnh thực hành ngoài chi tiết slide, khái niệm route T4. Bước 3 gần nhất (bảng định tuyến/chuyển tiếp), cú pháp CLI không có trong slide.",
+      "step": 3
+    },
+    {
+      "number": 13,
+      "label": "13.",
+      "page": 3,
+      "chapter": 5,
+      "topic": "Địa chỉ MAC",
+      "summary": "Hỏi các tên gọi khác của địa chỉ tầng data link (chọn 2).",
+      "cross_chapters": [],
+      "note": "",
+      "step": 24
+    },
+    {
+      "number": 14,
+      "label": "14.",
+      "page": 3,
+      "chapter": 4,
+      "topic": "Địa chỉ IPv4",
+      "summary": "Hỏi đặc tính địa chỉ IP và phần network/host.",
+      "cross_chapters": [],
+      "note": "",
+      "step": 6
+    },
+    {
+      "number": 15,
+      "label": "15.",
+      "page": 3,
+      "chapter": 4,
+      "topic": "Broadcast class B",
+      "summary": "Chọn địa chỉ broadcast của mạng lớp B.",
+      "cross_chapters": [],
+      "note": "Lặp CK03 câu 33; một lựa chọn có 5 octet, classful cũ. Bước 6 gần nhất theo IPv4/subnet/CIDR; quy ước classful cần kiểm riêng.",
+      "step": 6
+    },
+    {
+      "number": 16,
+      "label": "16.",
+      "page": 3,
+      "chapter": 4,
+      "topic": "Địa chỉ host hợp lệ",
+      "summary": "Mask 255.255.255.224, chọn IP có thể dùng cho host.",
+      "cross_chapters": [],
+      "note": "",
+      "step": 6
+    },
+    {
+      "number": 17,
+      "label": "17.",
+      "page": 3,
+      "chapter": 5,
+      "topic": "Broadcast domain",
+      "summary": "Hỏi thiết bị nối các mạng/kiểm soát broadcast.",
+      "cross_chapters": [
+        4
+      ],
+      "note": "Trùng CK03 câu 7. Bước 27 so sánh router/switch; liên hệ miền quảng bá bước 28.",
+      "step": 27
+    },
+    {
+      "number": 18,
+      "label": "18.",
+      "page": 3,
+      "chapter": 5,
+      "topic": "Switch forwarding",
+      "summary": "Hỏi switch quyết định chuyển dữ liệu dựa trên thông tin nào.",
+      "cross_chapters": [],
+      "note": "T5 tr67.",
+      "step": 27
+    },
+    {
+      "number": 19,
+      "label": "19.",
+      "page": 3,
+      "chapter": 4,
+      "topic": "Subnet classful",
+      "summary": "Hỏi lớp địa chỉ có thể mượn 15 bit chia subnet.",
+      "cross_chapters": [],
+      "note": "Mô hình classful cũ, cần quy ước bit host. Bước 6 gần nhất theo IPv4/subnet/CIDR; quy ước classful cần kiểm riêng.",
+      "step": 6
+    },
+    {
+      "number": 20,
+      "label": "20:",
+      "page": 3,
+      "chapter": 5,
+      "topic": "Độ dài MAC",
+      "summary": "Hỏi số bit địa chỉ MAC.",
+      "cross_chapters": [],
+      "note": "T5 tr41–42.",
+      "step": 24
+    },
+    {
+      "number": 21,
+      "label": "21.",
+      "page": 4,
+      "chapter": 4,
+      "topic": "Subnet membership",
+      "summary": "Mask 255.255.224.0, chọn IP không cùng mạng con.",
+      "cross_chapters": [],
+      "note": "Đề ghi 'bốn địa chỉ còn lại' nhưng chỉ có 4 lựa chọn.",
+      "step": 6
+    },
+    {
+      "number": 22,
+      "label": "22.",
+      "page": 4,
+      "chapter": 5,
+      "topic": "Collision domain",
+      "summary": "Hỏi cách điều chỉnh số lượng/kích thước collision domain để mạng hiệu quả.",
+      "cross_chapters": [],
+      "note": "",
+      "step": 27
+    },
+    {
+      "number": 23,
+      "label": "23.",
+      "page": 4,
+      "chapter": 4,
+      "topic": "Classful IPv4",
+      "summary": "Nhận diện địa chỉ lớp A trong các chuỗi 32 bit.",
+      "cross_chapters": [],
+      "note": "Chia lớp địa chỉ kiểu cũ, T4 ưu tiên CIDR. Bước 6 gần nhất theo IPv4/subnet/CIDR; quy ước classful cần kiểm riêng.",
+      "step": 6
+    },
+    {
+      "number": 24,
+      "label": "24.",
+      "page": 4,
+      "chapter": 5,
+      "topic": "CDMA",
+      "summary": "Nhận diện tên đầy đủ của CDMA.",
+      "cross_chapters": [
+        1
+      ],
+      "note": "T5 tr21,39 đề cập phân hoạch theo mã; thuật toán chi tiết không ở T5. Bước 20 gần nhất; chữ viết tắt không có mô tả trực tiếp.",
+      "step": 20
+    },
+    {
+      "number": 25,
+      "label": "25.",
+      "page": 4,
+      "chapter": 5,
+      "topic": "Ethernet connector",
+      "summary": "Hỏi các đầu nối dùng cho cable Ethernet.",
+      "cross_chapters": [
+        1
+      ],
+      "note": "T5 tr60 liên quan môi trường vật lý; chi tiết RJ45/AUI/BNC không được trình bày đầy đủ. Bước 26 gần nhất, chi tiết đầu nối chưa có trong T5.",
+      "step": 26
+    },
+    {
+      "number": 26,
+      "label": "26.",
+      "page": 4,
+      "chapter": 4,
+      "topic": "Router prefix",
+      "summary": "Hỏi phần của địa chỉ IP router dùng khi tìm đường đi.",
+      "cross_chapters": [],
+      "note": "",
+      "step": 3
+    },
+    {
+      "number": 27,
+      "label": "27.",
+      "page": 4,
+      "chapter": 4,
+      "topic": "DHCP",
+      "summary": "Hỏi giao thức cấp phát động địa chỉ IP.",
+      "cross_chapters": [],
+      "note": "T4 tr58–64.",
+      "step": 7
+    },
+    {
+      "number": 28,
+      "label": "28.",
+      "page": 4,
+      "chapter": 2,
+      "topic": "HTTPS port",
+      "summary": "Hỏi cổng chuẩn HTTPS.",
+      "cross_chapters": [
+        3
+      ],
+      "note": "",
+      "step": null
+    },
+    {
+      "number": 29,
+      "label": "29.",
+      "page": 4,
+      "chapter": 2,
+      "topic": "FTP",
+      "summary": "Hỏi dịch vụ chuyển file giữa các trạm.",
+      "cross_chapters": [],
+      "note": "",
+      "step": null
+    },
+    {
+      "number": 30,
+      "label": "30.",
+      "page": 5,
+      "chapter": 4,
+      "topic": "RIP",
+      "summary": "Hỏi thuật toán tìm đường của RIP.",
+      "cross_chapters": [],
+      "note": "Biến thể CK02 câu 6.",
+      "step": 12
+    },
+    {
+      "number": 31,
+      "label": "31.",
+      "page": 5,
+      "chapter": 4,
+      "topic": "Subnet mask",
+      "summary": "Mạng con lớp A cần ít nhất 255 host, hỏi mask phù hợp.",
+      "cross_chapters": [],
+      "note": "Classful cũ. Bước 6 gần nhất theo IPv4/subnet/CIDR; quy ước classful cần kiểm riêng.",
+      "step": 6
+    },
+    {
+      "number": 32,
+      "label": "32.",
+      "page": 5,
+      "chapter": 3,
+      "topic": "UDP/TCP",
+      "summary": "So sánh ưu điểm UDP so với TCP.",
+      "cross_chapters": [],
+      "note": "",
+      "step": null
+    },
+    {
+      "number": 33,
+      "label": "33.",
+      "page": 5,
+      "chapter": 4,
+      "topic": "Broadcast class B",
+      "summary": "Chọn địa chỉ broadcast của mạng lớp B.",
+      "cross_chapters": [],
+      "note": "Lặp câu 15; lựa chọn có 5 octet. Bước 6 gần nhất theo IPv4/subnet/CIDR; quy ước classful cần kiểm riêng.",
+      "step": 6
+    },
+    {
+      "number": 34,
+      "label": "34.",
+      "page": 5,
+      "chapter": 5,
+      "topic": "Ethernet PDU",
+      "summary": "Hỏi đơn vị dữ liệu cơ sở của chuẩn Ethernet.",
+      "cross_chapters": [],
+      "note": "",
+      "step": 26
+    },
+    {
+      "number": 35,
+      "label": "35.",
+      "page": 5,
+      "chapter": 1,
+      "topic": "Wi-Fi",
+      "summary": "Hỏi bản chất thuật ngữ Wi-Fi.",
+      "cross_chapters": [
+        5
+      ],
+      "note": "T1 công nghệ truy cập, T5 tr18 liên quan 802.11; không phải bài chi tiết MAC.",
+      "step": null
+    },
+    {
+      "number": 36,
+      "label": "36.",
+      "page": 5,
+      "chapter": 1,
+      "topic": "OSI",
+      "summary": "Hỏi thứ tự các tầng của mô hình tham chiếu OSI.",
+      "cross_chapters": [],
+      "note": "Mô hình OSI đầy đủ 7 tầng là nội dung chưa học đầy đủ giữa kỳ; cần kiểm đúng T1 khi ôn, không xem đã thành thạo.",
+      "step": null
+    },
+    {
+      "number": 37,
+      "label": "37.",
+      "page": 5,
+      "chapter": 5,
+      "topic": "Ethernet 10BASE-T",
+      "summary": "Hỏi ý nghĩa ký tự T trong 10BASE-T.",
+      "cross_chapters": [
+        1
+      ],
+      "note": "T5 tr60 đề cập chuẩn Ethernet và môi trường; ký tự cụ thể có thể là kiến thức ngoài chi tiết slide. Bước 26 gần nhất; chi tiết tên ký hiệu chưa trình bày trực tiếp.",
+      "step": 26
+    },
+    {
+      "number": 38,
+      "label": "38 .",
+      "page": 6,
+      "chapter": 5,
+      "topic": "Duplex",
+      "summary": "Hỏi phương thức trong đó hai bên đồng thời gửi dữ liệu.",
+      "cross_chapters": [],
+      "note": "T5 tr8.",
+      "step": 17
+    },
+    {
+      "number": 39,
+      "label": "39.",
+      "page": 6,
+      "chapter": 5,
+      "topic": "RJ45/10BASE-T",
+      "summary": "Hỏi kiến trúc mạng dùng đầu nối RJ45.",
+      "cross_chapters": [
+        1
+      ],
+      "note": "Chi tiết connector có thể ngoài slide; biến thể chủ đề câu 25,37. Bước 26 gần nhất; chi tiết đầu nối chưa có trong T5.",
+      "step": 26
+    },
+    {
+      "number": 40,
+      "label": "40.",
+      "page": 6,
+      "chapter": 3,
+      "topic": "Chức năng transport",
+      "summary": "Chọn hai chức năng tầng vận chuyển.",
+      "cross_chapters": [],
+      "note": "",
+      "step": null
+    },
+    {
+      "number": 41,
+      "label": "41.",
+      "page": 6,
+      "chapter": 4,
+      "topic": "Dijkstra đồ thị",
+      "summary": "Đồ thị 11 router và giá liên kết; điền chi phí tối thiểu từ D tới A,B,C,E,F,G,H,K,L,M.",
+      "cross_chapters": [],
+      "note": "Tự luận 1 lượt, bảng có hai giá trị in sẵn; không dùng đánh dấu làm đáp án.",
+      "step": 10
+    }
+  ]
+}

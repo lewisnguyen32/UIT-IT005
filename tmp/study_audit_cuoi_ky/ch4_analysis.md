@@ -1,5 +1,7 @@
 # Chương 4 – Tầng Network
 
+Bản đối chiếu lý thuyết được lập trước khi nhận bốn đề tham chiếu. Phân bố câu hỏi và ưu tiên luyện mới xem [kế hoạch cuối kỳ](<../../output/Cuối kỳ/KE_HOACH_ON_CUOI_KY.md>) và [hồ sơ nguồn](../../memory/nguon-va-pham-vi-cuoi-ky.md).
+
 ## 1. Nguồn và căn cứ
 
 - Nguồn chính: `Lý thuyết/Chương 4 - Tầng Network.pdf`, 172 trang PDF vật lý. Trang 1 là bìa, trang 2 là thông tin giáo trình Kurose–Ross, trang 3 nêu mục tiêu và trang 4 là mục lục. Toàn bộ chương được rà theo tiêu đề/trang, đối chiếu văn bản các trang quan trọng; những hình hoặc công thức có vấn đề được kiểm trực quan ở trang 26, 40, 49, 51, 94, 99, 127, 169.

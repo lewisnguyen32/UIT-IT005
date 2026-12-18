@@ -1,6 +1,6 @@
 # Thứ tự học cuối kỳ môn Nhập môn Mạng máy tính
 
-Lộ trình hiện tại bám toàn bộ hai PDF Chương 4–5 người học cung cấp, dành cho người mới học với quỹ 2–3 giờ/ngày. Do chưa có đề hoặc phạm vi thi chi tiết, thứ tự học dựa trên sự phụ thuộc giữa các kiến thức trong slide. Mọi trang dưới đây là **trang PDF tính từ 1**.
+Lộ trình hiện tại bám toàn bộ hai PDF Chương 4–5 người học cung cấp, dành cho người mới học với quỹ 2–3 giờ/ngày. Thứ tự dựa trên sự phụ thuộc giữa các kiến thức trong slide. Bốn đề cuối kỳ do người học bổ sung chưa xác minh năm/độ chính thức; xem [kế hoạch ôn theo đề tham chiếu](KE_HOACH_ON_CUOI_KY.md) để chọn câu luyện và phân bổ giờ tăng cường. Phạm vi thi chi tiết chưa chốt. Mọi trang dưới đây là **trang PDF tính từ 1**.
 
 Học Chương 4 trước Chương 5. Trong mỗi bước, chia nội dung thành các phần nhỏ, giải thích bằng ví dụ và sơ đồ, làm câu tự kiểm rồi chữa. Số phút là ước lượng học và chữa trong bước, có thể kéo dài tùy mức độ hiểu.
 
@@ -58,7 +58,7 @@ Học Chương 4 trước Chương 5. Trong mỗi bước, chia nội dung thàn
 
 Chương 4 có **16 chặng cơ sở** (bước 1–16). Chương 5 có **13 chặng cơ sở** (bước 17–29). Mỗi chặng có trọng số bằng nhau trong từng chương. Một chặng được tính hoàn thành khi đã học, làm tự kiểm và chữa. Ghi mức thành thạo, phần còn sai và câu chưa trả lời theo quy tắc trong AGENTS.md. Khi phần khó cần nhiều lượt, lưu chặng đang dừng để buổi sau học tiếp.
 
-Các bài tự kiểm trước khi có đề thi sẽ là câu tự soạn bám slide và phải ghi rõ nguồn.
+Các bài tự kiểm là câu tự soạn bám slide hoặc câu luyện từ bốn đề tham chiếu. Ghi rõ loại câu, mã đề, vị trí và trang PDF khi dùng câu thuộc đề. Khi đang chờ người học trả lời, tiếp tục theo bộ câu đã đưa.
 
 ## 3. Nhịp học tham khảo
 
@@ -77,7 +77,7 @@ Các bài tự kiểm trước khi có đề thi sẽ là câu tự soạn bám 
 | 9 | 24–26 | MAC, ARP, IP qua router và Ethernet | 110 | 120 phút |
 | 10 | 27–29 | Switch, VLAN và tổng hợp truy cập web | 110 | 120 phút |
 
-Nếu chỉ có đúng 2 giờ, có thể chuyển phần chưa học của buổi 2 hoặc 5 sang buổi tiếp theo. Nếu có thêm giờ, ưu tiên tự làm và chữa bài tính, bảng chuyển tiếp, sơ đồ Dijkstra/DV, CRC và địa chỉ IP/MAC. Ôn thêm Ch1–3 khi người học yêu cầu; bước 29 có liên hệ lại kiến thức cũ cần cho sơ đồ tổng hợp.
+Nếu chỉ có đúng 2 giờ, có thể chuyển phần chưa học của buổi 2 hoặc 5 sang buổi tiếp theo. Nếu có thêm giờ, ưu tiên tự làm và chữa bài tính subnet/CIDR, bảng MAC/switch, Dijkstra, phân mảnh IP, ARP/IP/MAC, CRC và các chủ đề trong [kế hoạch theo đề tham chiếu](KE_HOACH_ON_CUOI_KY.md). Ôn thêm Ch1–3 khi người học yêu cầu; bước 29 có liên hệ lại kiến thức cũ cần cho sơ đồ tổng hợp.
 
 ## 4. Lưu ý khi đọc nguồn
 
@@ -93,7 +93,8 @@ Nếu chỉ có đúng 2 giờ, có thể chuyển phần chưa học của bu�
 - [T5 – Chương 5 – Tầng liên kết và mạng cục bộ](<../../Lý thuyết/Chương 5 - Tầng liên kết và mạng cục bộ.pdf>)
 - [Nguồn và phạm vi cuối kỳ](../../memory/nguon-va-pham-vi-cuoi-ky.md)
 - [Dữ liệu đọc và đối chiếu cuối kỳ](../../tmp/study_audit_cuoi_ky/README.md)
+- [Kế hoạch cuối kỳ theo bốn đề tham chiếu](KE_HOACH_ON_CUOI_KY.md)
 - [Thứ tự học giữa kỳ](<../Giữa Kỳ/THU_TU_HOC_NMMMT.md>)
 - [Mốc học hiện tại](../../memory.md)
 
-Khi có đề cuối kỳ hoặc phạm vi thi do người học cung cấp, điều chỉnh lộ trình dựa trên thông tin đó và lập kế hoạch theo kết quả phân tích. Phạm vi đã chốt của giữa kỳ lưu trong hồ sơ giữa kỳ.
+Khi có thêm đề hoặc phạm vi thi do người học cung cấp, cập nhật kế hoạch theo thông tin đó. Phạm vi đã chốt của giữa kỳ lưu trong hồ sơ giữa kỳ.
