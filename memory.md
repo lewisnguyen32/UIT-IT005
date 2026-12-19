@@ -1,11 +1,12 @@
 # Mốc học — 18/12/2026
 
-**Đang học cuối kỳ — Chương 4, bước 1.** Đã lập [thứ tự học](<output/Cuối kỳ/THU_TU_HOC_CUOI_KY.md>) theo T4–T5 và [kế hoạch dựa trên 4 đề tham chiếu](<output/Cuối kỳ/KE_HOACH_ON_CUOI_KY.md>). Người học chưa xác nhận năm/độ chính thức của đề; phạm vi thi chi tiết chưa chốt.
+**Đang học cuối kỳ — Chương 4, đã tổng ôn 1–4, sẵn sàng bước 5.** Đã lập [thứ tự học](<output/Cuối kỳ/THU_TU_HOC_CUOI_KY.md>) theo T4–T5 và [kế hoạch dựa trên 4 đề tham chiếu](<output/Cuối kỳ/KE_HOACH_ON_CUOI_KY.md>). Người học chưa xác nhận năm/độ chính thức của đề; phạm vi thi chi tiết chưa chốt.
 
-- Đã giảng **bước 1 – Tổng quan tầng mạng, data plane và control plane, T4 tr. 1–12**. Đang chờ trả lời 4 câu tự kiểm [bước 1](memory/chuong-4.md#bước-1--18122026); chưa tính hoàn thành. Tiếp theo chữa các câu này rồi sang bước 2 (T4 tr. 13–21).
-- [Chương 4](memory/chuong-4.md): 0/16 chặng (0%). [Chương 5](memory/chuong-5.md): 0/13 chặng (0%). Ôn Chương 1–3 khi người học yêu cầu.
+- Bước 1–4 đã học, tự kiểm/chữa và [tổng ôn 1](memory/chuong-4.md#tổng-ôn-1--bước-14): 7/9 câu đầy đủ, 2/9 thiếu ý (C1 tên Segment, C4 lý do cần cổng vào). Đã chữa, không có câu đang chờ. Bài mới tiếp là **bước 5 – IPv4 datagram, MTU và phân mảnh (T4 tr. 47–51)**.
+- Trong tổng ôn đã làm đúng control/data plane, cập nhật bảng chuyển tiếp, LPM, HOL, buffer và Priority/RR/WFQ với dữ kiện mới. Cần củng cố cặp Segment–Transport và lý do VC Number có phạm vi theo liên kết.
+- [Chương 4](memory/chuong-4.md): 4/16 chặng (25%). [Chương 5](memory/chuong-5.md): 0/13 chặng (0%). Ôn Chương 1–3 khi người học yêu cầu.
 - Báo tiến độ trước bài mới theo số chặng đã học, tự kiểm và chữa trên tổng chặng cơ sở của từng chương. Các chặng có trọng số bằng nhau. Đánh giá mức thành thạo riêng.
-- Đã phân loại 161 lượt câu tham chiếu (75 Ch4, 50 Ch5, 36 Ch1–3); ưu tiên luyện subnet, switch, Dijkstra, phân mảnh, IP/MAC và CRC theo đúng chặng. Có 9 lượt TCP điều khiển tắc nghẽn từng ngoài phạm vi giữa kỳ, cần xác định phạm vi cuối kỳ khi có thông báo. Giữ 29 chặng và các câu tự kiểm đang chờ.
+- Đã phân loại 161 lượt câu tham chiếu (75 Ch4, 50 Ch5, 36 Ch1–3); ưu tiên luyện subnet, switch, Dijkstra, phân mảnh, IP/MAC và CRC theo đúng chặng. Có 9 lượt TCP điều khiển tắc nghẽn từng ngoài phạm vi giữa kỳ, cần xác định phạm vi cuối kỳ khi có thông báo. Giữ 29 chặng.
 
 ## Tra cứu
 
