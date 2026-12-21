@@ -1,0 +1,305 @@
+===== PDF PAGE 1 =====
+Tầng
+liên kết, LA
+N
+§Giới thiệu
+§Phát hiện lỗi, sửa lỗi
+§Cácgiao thức đa truy cập
+§Mạng LAN
+•Địa chỉ MAC, ARP
+•Ethernet
+•Switch
+•VLAN
+§Ngữ cảnh của một yêu cầu 
+dịch vụ web
+1
+
+===== PDF PAGE 2 =====
+Yêu cầu dịchvụweb: kịch bản
+mạng ISP Viettel/FPT
+68.80.0.0/13
+Mạng của Google
+64.233.160.0/1964.233.169.105
+máy chủ web Google
+máy chủ DNS
+mạng UIT
+68.80.2.0/24
+trình duyệt
+trang web
+§Máy khách di 
+động đến gắn 
+vào mạng…
+§Yêu cầu trang 
+web: 
+www.google.com
+Kịch bản :
+Đơn giản 
+như đang 
+giỡn :D
+2
+
+===== PDF PAGE 3 =====
+Yêu cầu dịchvụweb: kết nối với Internet
+bộ định tuyến có
+DHCP server
+điện thoại di động đến:
+máy khách DHCP
+§Laptop của bạn kết nối mạngcần cóđịa chỉ 
+IP cho nó, IPcủa default gateway, IPcủa 
+máy chủ DNS: sử dụng DHCP
+DHCP
+UDP
+địa chỉ IP
+Eth
+Phy
+DHCP
+DHCP
+DHCP
+DHCP
+DHCP
+DHCP
+UDP
+địa chỉ IP
+Eth
+Phy
+DHCP
+DHCP
+DHCP
+DHCPDHCP
+§Yêu cầu DHCP được đóng góitrong gói 
+tin UDP -> được đóng gói tiếp trong gói 
+tinIP -> tiếp theo là được đóng gói trong 
+Ethernet 802.3
+§Gửi quảng báEthernet frame(đích: 
+FFFFFFFFFFFF) trên mạng LAN, được 
+nhận tại bộ định tuyến chạy máy chủ 
+DHCP
+§Tiếp theo Ethernet frameđược tách 
+thành gói IP, gói IP được tách thành gói 
+UDP, gói UDP được tách thành DHCP3
+
+===== PDF PAGE 4 =====
+Yêu cầu dịchvụweb: kết nối với Internet
+bộ định tuyến có
+DHCP server
+điện thoại di động đến:
+máy khách DHCP
+DHCP
+UDP
+địa chỉ IP
+Eth
+Phy
+DHCP
+UDP
+địa chỉ IP
+Eth
+Phy
+§Tại Máy chủ DHCP:tạo góiDHCP 
+ACK chứa địa chỉ IP cấp chomáy 
+khách, địa chỉ IP của default gateway,
+tên & địa chỉ IP của máy chủ DNS
+DHCP
+DHCP
+DHCP
+DHCP
+DHCP
+DHCP
+DHCP
+DHCP
+DHCP
+§Đóng gói tại máy chủ DHCP, chuyển 
+tiếp frame(qua bảng chuyển đổi của 
+switch) qua mạng LAN, giải mã tại 
+máy khách
+Máy khách hiện có địa chỉ IP, biết tên và địa chỉ của máy chủ DNS,
+địa chỉ IP của default gateway của nó.
+§Máy khách DHCP nhận gói tinphản 
+hồi DHCP ACK
+4
+
+===== PDF PAGE 5 =====
+Yêu cầu dịchvụweb … ARP (trước DNS
+và
+trước HTTP)
+bộ định tuyến có
+máy chủ ARP
+điện thoại di động đến:
+ứng dụng khách ARP
+DNS
+UDP
+địa chỉ IP
+Eth
+Phy
+Eth
+Phy
+ARP
+§Trước khi gửi yêu cầuHTTP, cần địa chỉ 
+IP của www.google.com: thông qua DNSDNS
+DNS
+DNS
+§Truy vấn DNS được tạo và đóng gói trong 
+UDP -> tiếp theo đónggói trong IP -> tiếp 
+theo là đóng gói trong Eth. Để gửi frametới 
+bộ định tuyến (default gateway), cần có địa 
+chỉ MAC của default gateway: thông qua ARP
+§Bản tin ARP Requestđược quảng bá, được bộ 
+định tuyến nhận vàtrả lời bằng ARP Replysẽ 
+cung cấp địa chỉ MAC của cổng default 
+gateway
+§Máy khách giờ đãbiết địa chỉ MAC của 
+cổng default gateway, vì vậy bây giờ có thể 
+gửi framechứa truy vấn DNS
+ARP Request
+ARP
+ARP Reply
+5
+
+===== PDF PAGE 6 =====
+Yêu cầu dịchvụweb… sử dụng DNS
+DNS
+UDP
+địa chỉ IP
+Eth
+Phy
+mạng ISP
+68.80.0.0/13
+DNS
+máy chủ
+DNS
+DNS
+DNS
+DNS
+DNS
+§Gói dữ liệu IP chứa 
+truy vấn DNS được 
+chuyển tiếp qua switch 
+của mạng LAN từ máy 
+khách đến cổng của 
+default gateway
+§Gói dữ liệu IP được chuyển tiếp từ mạng UIT
+vào mạng ISP (viettle hoặc FPT), được định 
+tuyến (các bảng được tạo bởi các giao thức 
+định tuyến RIP, OSPF, IS-IS và/hoặc BGP ) đến 
+máy chủ DNS
+§Trích xuất bản tin 
+DNS
+§DNS trả lời khách 
+hàng bằng địa chỉ IP 
+của www.google.com
+DNS
+UDP
+địa chỉ IP
+Eth
+Phy
+DNS
+DNS
+DNS
+DNS
+DNS
+UIT
+6
+
+===== PDF PAGE 7 =====
+Yêu cầu dịchvụweb …Kết nối TCP 
+cho
+HTTP
+mạng ISP
+68.80.0.0/13
+64.233.169.105
+máy chủ web của Google
+HTTP
+TCP
+địa chỉ IP
+Eth
+Phy
+HTTP
+§Để gửi yêu cầu HTTP, trước 
+tiên, máy khách sẽ mở TCP 
+sockettới máy chủ web
+§Gói tin TCP SYN (bước 1 
+trong bắt tay 3 bước TCP) được 
+định tuyến đến máy chủ web
+§Kết nối TCP được thiết lập!
+đồng bộ hóa
+đồng bộ hóa
+đồng bộ hóa
+đồng bộ hóa
+TCP
+địa chỉ IP
+Eth
+Phy
+đồng bộ hóa
+đồng bộ hóa
+đồng bộ hóa
+TỔNG HỢP
+TỔNG HỢP
+TỔNG HỢP
+TỔNG HỢP
+TỔNG HỢP
+TỔNG HỢP
+TỔNG HỢP
+§Máy chủ web phản hồi 
+với TCP SYNACK (bước 
+2 trong quá trình bắt tay 3 
+bước của TCP)
+UIT
+7
+
+===== PDF PAGE 8 =====
+Yêu cầu dịchvụweb … Yêu cầu/trả lời HTTP
+mạng ISP (Viettel,FPT)
+68.80.0.0/13
+64.233.169.105
+máy chủ web của Google
+HTTP
+TCP
+địa chỉ IP
+Eth
+Phy
+HTTP
+TCP
+địa chỉ IP
+Eth
+Phy
+HTTP
+§HTTP Requestđược 
+gửi vào TCP socket
+§Gói dữ liệu IP chứa yêu 
+cầu HTTP được định tuyến 
+tới www.google.com
+§Gói dữ liệu IP chứa phản 
+hồi HTTP được định tuyến 
+trở lại máy khách
+§Máy chủ web phản hồi 
+bằng HTTP Reply(chứa 
+trang web)
+HTTP
+HTTP
+HTTP
+HTTP
+HTTP
+HTTP
+HTTP
+HTTP
+HTTP
+HTTP
+HTTP
+HTTP
+HTTP
+§trang web cuối cùng 
+đã hiển thị tại Laptop
+8
+
+===== PDF PAGE 9 =====
+Chương 
+5
+: Tóm tắt
+§Nguyên lý của các dịch vụ tầng liên kết dữ liệu như:
+•Phát hiện lỗi, sửa lỗi
+•Chia sẻ một kênh quảng bá: đa truy cập
+•Địa chỉ lớp liên kết
+§Khởi tạo, triển khai các công nghệ lớp liên kết khác nhau
+•Ethernet
+•LAN Switch, VLAN
+§Tổng hợp: việc thường ngày yêu cầu một trang Web
+9

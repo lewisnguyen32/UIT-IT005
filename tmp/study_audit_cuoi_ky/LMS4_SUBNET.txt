@@ -1,0 +1,145 @@
+===== PDF PAGE 1 =====
+ĐẠI HỌC QUỐC GIA THÀNH PHỐ HỒ CHÍ MINH
+TRƯỜNG ĐẠI HỌC CÔNG NGHỆ THÔNG TIN
+NHẬP MÔN MẠNG MÁY TÍNH
+Chương 4: Tầng Network
+1
+
+===== PDF PAGE 2 =====
+Chương 4: Nội dung
+4.1 Tổng quan
+o Mức dữ liệu
+o Mức điều khiển
+4.2 Virtual circuit network và datagram 
+network
+o Các mạch ảo
+o Mạng datagram
+4.3 Cấu trúc bên trong router
+o Cổng đầu vào, chuyển đổi, cổng đầu ra
+o Quản lý bộ đệm, lập kế hoạch
+4.4 IP: Internet Protocol
+o Định dạng datagram
+o IPv4 addressing
+o DHCP
+o NAT
+o ICMP
+o IPV6
+4.5 Các thuật toán routing
+o Link state
+o Distance vector
+4.6 Routing trong Internet
+o Hierarchical routing
+o RIP, OSPF, BGP
+o SDN
+o Quản lý mạng
+4.7 Broadcast và Multicast routing
+2
+
+===== PDF PAGE 3 =====
+Chia mạng con: mục đích và kỹ thuật chia mạng con
+3
+
+===== PDF PAGE 4 =====
+Mục đích
+4
+o Mục đích của việc chia 
+mạng con: phân chia 
+một mạng lớn thành 
+nhiều mạng nhỏ hơn:
+▪ Tiết kiệm, tận dụng địa 
+chỉ IP.
+▪ Phân hoạch thành các 
+mạng riêng biệt.
+
+===== PDF PAGE 5 =====
+Vai trò của Subnet Mask
+5
+Subnet Mask ngầm định của các mạng lớp A, lớp B, lớp C
+
+
+===== PDF PAGE 6 =====
+Vai trò của Subnet Mask
+6
+Xác định địa chỉ mạng của một địa chỉ IP dựa trên Subnet Mask
+
+
+===== PDF PAGE 7 =====
+Vai trò của Subnet Mask
+7
+Xác định Subnet ID của một địa chỉ IP dựa trên Subnet Mask
+255255 248
+
+===== PDF PAGE 8 =====
+Kỹ thuật chia mạng con
+8
+Mượn một số bit trong phần host_id ban đầu để đặt cho các mạng con 
+Cấu trúc của địa chỉ IP sẽ gồm 3 phần: network_id, subnet_id và host_id.
+8 24-x x
+Network Subnet Host Class A
+16 16-x x
+Network Subnet Host Class B
+24 8-x x
+Network Subnet Host Class C
+
+===== PDF PAGE 9 =====
+Kỹ thuật chia mạng con
+9
+o Số bit dùng trong subnet_id tuỳ thuộc vào chiến lược chia 
+mạng con.
+o Subnet_id <= host_id - 2.
+o Số lượng bit tối đa có thể mượn:
+▪ Lớp A: 22 (= 24 – 2) bit; 
+▪ Lớp B: 14 (= 16 – 2) bit; 
+▪ Lớp C: 06 (= 8 – 2) bit.
+
+===== PDF PAGE 10 =====
+Kỹ thuật chia mạng con
+10
+o Số bit trong phần subnet_id xác định số lượng mạng 
+con. Với số bit là x thì 2x là số lượng mạng con có được.
+o Từ số lượng mạng con cần thiết theo nhu cầu, tính 
+được phần subnet_id cần bao nhiêu bit. Nếu muốn chia 
+6 mạng con thì cần 3 bit (23=8), chia 12 mạng con thì 
+cần 4 bit (24>=12).
+
+===== PDF PAGE 11 =====
+Kỹ thuật chia mạng con
+11
+o Thực hiện 3 bước:
+▪ Bước 1: Xác định lớp (class) của địa chỉ và Subnet Mask 
+ngầm định.
+▪ Bước 2: Xác định số bit cần mượn và Subnet Mask mới, 
+tính số lượng mạng con, số host thực sự có được.
+▪ Bước 3: Xác định các vùng địa chỉ host và chọn mạng con 
+muốn dùng.
+
+===== PDF PAGE 12 =====
+Kỹ thuật chia mạng con
+12
+Mạng lớp 
+C (/24) 
+trường 
+hợp mượn 
+3 bit để 
+chia mạng 
+con
+Mạng lớp C (/24) trường hợp mượn một số
+bit để chia mạng con
+Mạng lớp 
+C (/24) 
+trường 
+hợp chia 
+nhỏ mạng 
+đã chia 
+trước
+
+===== PDF PAGE 13 =====
+Kỹ thuật chia mạng con
+13
+Mạng lớp C (/24) trường hợp mượn một số bit để chia mạng con
+
+===== PDF PAGE 14 =====
+Kỹ thuật chia mạng con
+14
+Mạng lớp C (/24) trường hợp mượn một số bit để chia mạng con
+

@@ -1,0 +1,597 @@
+[
+  {
+    "id": "LMS5_1",
+    "path": "Lý thuyết/LMS/5.1 - Tang Lien ket - Gioi thieu.pdf",
+    "sha256": "f9cc9f36facbbcd42165d11abdcceba825b1dbded9bb61dff61642cb8f220a24",
+    "pages": 9,
+    "extraction": "tmp/study_audit_cuoi_ky/LMS5_1.txt",
+    "chars": 4669,
+    "status": "extracted",
+    "page_stats": [
+      {
+        "page": 1,
+        "chars": 137,
+        "images": 3
+      },
+      {
+        "page": 2,
+        "chars": 935,
+        "images": 2
+      },
+      {
+        "page": 3,
+        "chars": 203,
+        "images": 10
+      },
+      {
+        "page": 4,
+        "chars": 452,
+        "images": 27
+      },
+      {
+        "page": 5,
+        "chars": 757,
+        "images": 5
+      },
+      {
+        "page": 6,
+        "chars": 573,
+        "images": 14
+      },
+      {
+        "page": 7,
+        "chars": 477,
+        "images": 17
+      },
+      {
+        "page": 8,
+        "chars": 413,
+        "images": 9
+      },
+      {
+        "page": 9,
+        "chars": 498,
+        "images": 14
+      }
+    ]
+  },
+  {
+    "id": "LMS5_2",
+    "path": "Lý thuyết/LMS/5.2 - Tang Lien ket - Phat hien va sua loi.pdf",
+    "sha256": "58922288951dc52ef08124fd1675334f81979bedffa3cca2b84ac531ea2056b4",
+    "pages": 6,
+    "extraction": "tmp/study_audit_cuoi_ky/LMS5_2.txt",
+    "chars": 3043,
+    "status": "extracted",
+    "page_stats": [
+      {
+        "page": 1,
+        "chars": 184,
+        "images": 5
+      },
+      {
+        "page": 2,
+        "chars": 469,
+        "images": 4
+      },
+      {
+        "page": 3,
+        "chars": 631,
+        "images": 5
+      },
+      {
+        "page": 4,
+        "chars": 606,
+        "images": 3
+      },
+      {
+        "page": 5,
+        "chars": 556,
+        "images": 4
+      },
+      {
+        "page": 6,
+        "chars": 448,
+        "images": 4
+      }
+    ]
+  },
+  {
+    "id": "LMS5_3",
+    "path": "Lý thuyết/LMS/5.3 - Tang Lien ket - Giao thuc da truy cap.pdf",
+    "sha256": "6fc765ff2e95881708a118cd8bb5837438ece7c0daa9e33bc15126dff8e24264",
+    "pages": 19,
+    "extraction": "tmp/study_audit_cuoi_ky/LMS5_3.txt",
+    "chars": 8412,
+    "status": "extracted",
+    "page_stats": [
+      {
+        "page": 1,
+        "chars": 174,
+        "images": 11
+      },
+      {
+        "page": 2,
+        "chars": 525,
+        "images": 53
+      },
+      {
+        "page": 3,
+        "chars": 506,
+        "images": 11
+      },
+      {
+        "page": 4,
+        "chars": 452,
+        "images": 15
+      },
+      {
+        "page": 5,
+        "chars": 432,
+        "images": 10
+      },
+      {
+        "page": 6,
+        "chars": 409,
+        "images": 10
+      },
+      {
+        "page": 7,
+        "chars": 412,
+        "images": 8
+      },
+      {
+        "page": 8,
+        "chars": 556,
+        "images": 9
+      },
+      {
+        "page": 9,
+        "chars": 460,
+        "images": 9
+      },
+      {
+        "page": 10,
+        "chars": 521,
+        "images": 11
+      },
+      {
+        "page": 11,
+        "chars": 543,
+        "images": 12
+      },
+      {
+        "page": 12,
+        "chars": 360,
+        "images": 12
+      },
+      {
+        "page": 13,
+        "chars": 140,
+        "images": 10
+      },
+      {
+        "page": 14,
+        "chars": 685,
+        "images": 8
+      },
+      {
+        "page": 15,
+        "chars": 315,
+        "images": 11
+      },
+      {
+        "page": 16,
+        "chars": 457,
+        "images": 12
+      },
+      {
+        "page": 17,
+        "chars": 299,
+        "images": 12
+      },
+      {
+        "page": 18,
+        "chars": 255,
+        "images": 12
+      },
+      {
+        "page": 19,
+        "chars": 427,
+        "images": 8
+      }
+    ]
+  },
+  {
+    "id": "LMS5_4",
+    "path": "Lý thuyết/LMS/5.4 - Tang Lien ket - Mang LAN.pdf",
+    "sha256": "eba372838eaf2adc1396ee592a048271f9923dd55b84897c250a86c015102b5c",
+    "pages": 33,
+    "extraction": "tmp/study_audit_cuoi_ky/LMS5_4.txt",
+    "chars": 14592,
+    "status": "extracted",
+    "page_stats": [
+      {
+        "page": 1,
+        "chars": 176,
+        "images": 13
+      },
+      {
+        "page": 2,
+        "chars": 563,
+        "images": 10
+      },
+      {
+        "page": 3,
+        "chars": 300,
+        "images": 10
+      },
+      {
+        "page": 4,
+        "chars": 543,
+        "images": 15
+      },
+      {
+        "page": 5,
+        "chars": 519,
+        "images": 18
+      },
+      {
+        "page": 6,
+        "chars": 462,
+        "images": 14
+      },
+      {
+        "page": 7,
+        "chars": 368,
+        "images": 15
+      },
+      {
+        "page": 8,
+        "chars": 581,
+        "images": 15
+      },
+      {
+        "page": 9,
+        "chars": 522,
+        "images": 16
+      },
+      {
+        "page": 10,
+        "chars": 544,
+        "images": 18
+      },
+      {
+        "page": 11,
+        "chars": 560,
+        "images": 17
+      },
+      {
+        "page": 12,
+        "chars": 591,
+        "images": 18
+      },
+      {
+        "page": 13,
+        "chars": 413,
+        "images": 15
+      },
+      {
+        "page": 14,
+        "chars": 174,
+        "images": 10
+      },
+      {
+        "page": 15,
+        "chars": 410,
+        "images": 12
+      },
+      {
+        "page": 16,
+        "chars": 332,
+        "images": 10
+      },
+      {
+        "page": 17,
+        "chars": 627,
+        "images": 14
+      },
+      {
+        "page": 18,
+        "chars": 175,
+        "images": 11
+      },
+      {
+        "page": 19,
+        "chars": 438,
+        "images": 9
+      },
+      {
+        "page": 20,
+        "chars": 411,
+        "images": 13
+      },
+      {
+        "page": 21,
+        "chars": 503,
+        "images": 13
+      },
+      {
+        "page": 22,
+        "chars": 331,
+        "images": 12
+      },
+      {
+        "page": 23,
+        "chars": 308,
+        "images": 11
+      },
+      {
+        "page": 24,
+        "chars": 273,
+        "images": 13
+      },
+      {
+        "page": 25,
+        "chars": 575,
+        "images": 20
+      },
+      {
+        "page": 26,
+        "chars": 175,
+        "images": 11
+      },
+      {
+        "page": 27,
+        "chars": 338,
+        "images": 13
+      },
+      {
+        "page": 28,
+        "chars": 504,
+        "images": 13
+      },
+      {
+        "page": 29,
+        "chars": 437,
+        "images": 19
+      },
+      {
+        "page": 30,
+        "chars": 520,
+        "images": 13
+      },
+      {
+        "page": 31,
+        "chars": 558,
+        "images": 10
+      },
+      {
+        "page": 32,
+        "chars": 336,
+        "images": 12
+      },
+      {
+        "page": 33,
+        "chars": 177,
+        "images": 13
+      }
+    ]
+  },
+  {
+    "id": "LMS5_4B",
+    "path": "Lý thuyết/LMS/5.4 - Tang Lien ket - Mang LAN2.pdf",
+    "sha256": "eba372838eaf2adc1396ee592a048271f9923dd55b84897c250a86c015102b5c",
+    "pages": 33,
+    "extraction": "tmp/study_audit_cuoi_ky/LMS5_4.txt",
+    "duplicate_of": "LMS5_4"
+  },
+  {
+    "id": "LMS5_5",
+    "path": "Lý thuyết/LMS/5.5 - Tang Lien ket - Dich vu web.pdf",
+    "sha256": "5f0da4dfb4d488737242211aac0d10fa1efa41f18e874bfb6a6d7a36c5a418bd",
+    "pages": 9,
+    "extraction": "tmp/study_audit_cuoi_ky/LMS5_5.txt",
+    "chars": 4711,
+    "status": "extracted",
+    "page_stats": [
+      {
+        "page": 1,
+        "chars": 174,
+        "images": 12
+      },
+      {
+        "page": 2,
+        "chars": 299,
+        "images": 22
+      },
+      {
+        "page": 3,
+        "chars": 684,
+        "images": 19
+      },
+      {
+        "page": 4,
+        "chars": 615,
+        "images": 20
+      },
+      {
+        "page": 5,
+        "chars": 741,
+        "images": 21
+      },
+      {
+        "page": 6,
+        "chars": 564,
+        "images": 20
+      },
+      {
+        "page": 7,
+        "chars": 589,
+        "images": 22
+      },
+      {
+        "page": 8,
+        "chars": 523,
+        "images": 23
+      },
+      {
+        "page": 9,
+        "chars": 298,
+        "images": 10
+      }
+    ]
+  },
+  {
+    "id": "LMS4_SUBNET",
+    "path": "Lý thuyết/LMS/IT005 - Chương 4 - Chia mạng con (sx).pdf",
+    "sha256": "087c90eff93ede2cc02fccc8a6e8fd4a4d1603b1384ceb29b6381bf6fe91a3d6",
+    "pages": 14,
+    "extraction": "tmp/study_audit_cuoi_ky/LMS4_SUBNET.txt",
+    "chars": 2993,
+    "status": "extracted",
+    "page_stats": [
+      {
+        "page": 1,
+        "chars": 121,
+        "images": 3
+      },
+      {
+        "page": 2,
+        "chars": 518,
+        "images": 2
+      },
+      {
+        "page": 3,
+        "chars": 51,
+        "images": 2
+      },
+      {
+        "page": 4,
+        "chars": 173,
+        "images": 3
+      },
+      {
+        "page": 5,
+        "chars": 81,
+        "images": 3
+      },
+      {
+        "page": 6,
+        "chars": 88,
+        "images": 3
+      },
+      {
+        "page": 7,
+        "chars": 95,
+        "images": 3
+      },
+      {
+        "page": 8,
+        "chars": 277,
+        "images": 2
+      },
+      {
+        "page": 9,
+        "chars": 243,
+        "images": 2
+      },
+      {
+        "page": 10,
+        "chars": 319,
+        "images": 2
+      },
+      {
+        "page": 11,
+        "chars": 290,
+        "images": 2
+      },
+      {
+        "page": 12,
+        "chars": 210,
+        "images": 5
+      },
+      {
+        "page": 13,
+        "chars": 86,
+        "images": 3
+      },
+      {
+        "page": 14,
+        "chars": 87,
+        "images": 3
+      }
+    ]
+  },
+  {
+    "id": "LMS4_SUBNET_BT",
+    "path": "Lý thuyết/LMS/IT005 - Chương 4 - Ví dụ và bài tập Chia mạng con (sx).pdf",
+    "sha256": "9dd226ff62bdaf269efe62e21aafb6690a5b5b591f374faaa8e8fe3292bac604",
+    "pages": 12,
+    "extraction": "tmp/study_audit_cuoi_ky/LMS4_SUBNET_BT.txt",
+    "chars": 4025,
+    "status": "extracted",
+    "page_stats": [
+      {
+        "page": 1,
+        "chars": 121,
+        "images": 3
+      },
+      {
+        "page": 2,
+        "chars": 518,
+        "images": 2
+      },
+      {
+        "page": 3,
+        "chars": 33,
+        "images": 2
+      },
+      {
+        "page": 4,
+        "chars": 262,
+        "images": 41
+      },
+      {
+        "page": 5,
+        "chars": 261,
+        "images": 41
+      },
+      {
+        "page": 6,
+        "chars": 247,
+        "images": 41
+      },
+      {
+        "page": 7,
+        "chars": 271,
+        "images": 50
+      },
+      {
+        "page": 8,
+        "chars": 264,
+        "images": 39
+      },
+      {
+        "page": 9,
+        "chars": 263,
+        "images": 39
+      },
+      {
+        "page": 10,
+        "chars": 250,
+        "images": 39
+      },
+      {
+        "page": 11,
+        "chars": 786,
+        "images": 2
+      },
+      {
+        "page": 12,
+        "chars": 447,
+        "images": 4
+      }
+    ]
+  }
+]

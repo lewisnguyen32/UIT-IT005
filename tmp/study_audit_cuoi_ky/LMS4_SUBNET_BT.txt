@@ -1,0 +1,542 @@
+===== PDF PAGE 1 =====
+ĐẠI HỌC QUỐC GIA THÀNH PHỐ HỒ CHÍ MINH
+TRƯỜNG ĐẠI HỌC CÔNG NGHỆ THÔNG TIN
+NHẬP MÔN MẠNG MÁY TÍNH
+Chương 4: Tầng Network
+1
+
+===== PDF PAGE 2 =====
+Chương 4: Nội dung
+4.1 Tổng quan
+o Mức dữ liệu
+o Mức điều khiển
+4.2 Virtual circuit network và datagram 
+network
+o Các mạch ảo
+o Mạng datagram
+4.3 Cấu trúc bên trong router
+o Cổng đầu vào, chuyển đổi, cổng đầu ra
+o Quản lý bộ đệm, lập kế hoạch
+4.4 IP: Internet Protocol
+o Định dạng datagram
+o IPv4 addressing
+o DHCP
+o NAT
+o ICMP
+o IPV6
+4.5 Các thuật toán routing
+o Link state
+o Distance vector
+4.6 Routing trong Internet
+o Hierarchical routing
+o RIP, OSPF, BGP
+o SDN
+o Quản lý mạng
+4.7 Broadcast và Multicast routing
+2
+
+===== PDF PAGE 3 =====
+Chia mạng con: ví dụ và bài tập
+3
+
+===== PDF PAGE 4 =====
+Ví dụ 1: lớp C
+4
+Cần
+ 
+ chia
+ 
+ một
+ 
+mạng
+ 
+lớp
+ 
+C
+ 
+có
+ 
+địa
+ 
+chỉ
+ 
+ 211
+.
+77
+.
+20
+.
+0
+ 
+thành
+ 
+ ít
+ 
+ nhất
+ 
+ 7
+ 
+mạng
+ 
+ con,
+ 
+ trong
+ 
+đó
+ 
+ mạng
+ 
+ con
+ 
+ có
+ 
+nhiều
+ 
+Host
+ 
+nhất
+ 
+là
+ 
+25
+ 
+host
+.
+Xác định số bit cần mượn từ Host_ID để chia mạng con
+
+
+===== PDF PAGE 5 =====
+Ví dụ 1: lớp C
+5
+Cần
+ 
+ chia
+ 
+ một
+ 
+mạng
+ 
+lớp
+ 
+C
+ 
+có
+ 
+địa
+ 
+chỉ
+ 
+ 211
+.
+77
+.
+20
+.
+0
+ 
+thành
+ 
+ ít
+ 
+ nhất
+ 
+ 7
+ 
+mạng
+ 
+ con,
+ 
+ trong
+ 
+đó
+ 
+ mạng
+ 
+ con
+ 
+ có
+ 
+nhiều
+ 
+Host
+ 
+nhất
+ 
+là
+ 
+25
+ 
+host
+.
+Subnet Mask mới sau khi mượn 3 bit để chia mạng con
+
+
+===== PDF PAGE 6 =====
+Ví dụ 1: lớp C
+6
+Cần
+ 
+ chia
+ 
+ một
+ 
+mạng
+ 
+lớp
+ 
+C
+ 
+có
+ 
+địa
+ 
+chỉ
+ 
+ 211
+.
+77
+.
+20
+.
+0
+ 
+thành
+ 
+ ít
+ 
+ nhất
+ 
+ 7
+ 
+mạng
+ 
+ con,
+ 
+ trong
+ 
+đó
+ 
+ mạng
+ 
+ con
+ 
+ có
+ 
+nhiều
+ 
+Host
+ 
+nhất
+ 
+là
+ 
+25
+ 
+host
+.
+Địa chỉ của các mạng con sau khi chia
+
+
+===== PDF PAGE 7 =====
+Ví dụ 1: lớp C
+7
+Địa chỉ 
+của 
+các 
+host 
+trong 
+mỗi 
+mạng 
+con 
+sau khi 
+chia
+Cần
+ 
+ chia
+ 
+ một
+ 
+mạng
+ 
+lớp
+ 
+C
+ 
+có
+ 
+địa
+ 
+chỉ
+ 
+ 211
+.
+77
+.
+20
+.
+0
+ 
+thành
+ 
+ ít
+ 
+ nhất
+ 
+ 7
+ 
+mạng
+ 
+ con,
+ 
+ trong
+ 
+đó
+ 
+ mạng
+ 
+ con
+ 
+ có
+ 
+nhiều
+ 
+Host
+ 
+nhất
+ 
+là
+ 
+25
+ 
+host
+.
+
+
+===== PDF PAGE 8 =====
+Ví dụ 2: lớp B
+8
+Cần
+ 
+chia
+ 
+một
+ 
+mạng
+ 
+lớp
+ 
+ B
+ 
+ có
+ 
+ địa
+ 
+ chỉ
+ 
+166
+.
+113
+.
+0
+.
+0
+ 
+ thành
+ 
+ít
+ 
+ nhất
+ 
+ 15
+ 
+ mạng
+ 
+con,
+ 
+trong
+ 
+đó
+ 
+mạng
+ 
+con
+ 
+ có
+ 
+ nhiều
+ 
+ Host
+ 
+nhất
+ 
+là
+ 
+450
+ 
+host
+.
+Xác định số bit cần mượn từ Host_ID để chia mạng con
+
+
+===== PDF PAGE 9 =====
+Ví dụ 2: lớp B
+9
+Cần
+ 
+chia
+ 
+một
+ 
+mạng
+ 
+lớp
+ 
+ B
+ 
+ có
+ 
+ địa
+ 
+ chỉ
+ 
+166
+.
+113
+.
+0
+.
+0
+ 
+ thành
+ 
+ít
+ 
+ nhất
+ 
+ 15
+ 
+ mạng
+ 
+con,
+ 
+trong
+ 
+đó
+ 
+mạng
+ 
+con
+ 
+ có
+ 
+ nhiều
+ 
+ Host
+ 
+nhất
+ 
+là
+ 
+450
+ 
+host
+.
+Subnet Mask mới sau khi mượn 5 bit để chia mạng con
+
+
+===== PDF PAGE 10 =====
+Ví dụ 2: lớp B
+10
+Cần
+ 
+chia
+ 
+một
+ 
+mạng
+ 
+lớp
+ 
+ B
+ 
+ có
+ 
+ địa
+ 
+ chỉ
+ 
+166
+.
+113
+.
+0
+.
+0
+ 
+ thành
+ 
+ít
+ 
+ nhất
+ 
+ 15
+ 
+ mạng
+ 
+con,
+ 
+trong
+ 
+đó
+ 
+mạng
+ 
+con
+ 
+ có
+ 
+ nhiều
+ 
+ Host
+ 
+nhất
+ 
+là
+ 
+450
+ 
+host
+.
+Địa chỉ của các mạng con sau khi chia
+
+
+===== PDF PAGE 11 =====
+Bài tập
+11
+1. Để biết một địa chỉ IP thuộc lớp địa chỉ nào, ta căn cứ vào thành phần nào?
+a. Mặt nạ mạng (Subnet Mask) b. Địa chỉ của DHCP
+c. Số dấu chấm trong địa chỉ d. Giá trị của octet (byte) đầu
+2. Byte đầu tiên của một địa chỉ IP có dạng: 11100001. Vậy nó thuộc lớp nào?
+a.  Lớp B b. Lớp D c. Lớp C d.  Lớp E
+3. Một địa chỉ mạng lớp C được chia thành 5 mạng con (Subnet). Mặt nạ mạng (Subnet Mask) 
+cần dùng là?
+a. 255.255.255.252 b. 255.255.255.240 c. 255.255.255.224 d. 255.255.255.248
+4. Một mạng lớp B cần chia thành 3 mạng con. Sử dụng Subnet Mask nào sau đây? 
+a. 255.255.224.0 b.   255.255.192.0  c. 255.0.0.255 d. 255.255.255.224
+5. Cho địa chỉ IP: 192.168.5.39/28. Cho biết địa chỉ mạng của địa chỉ IP này?
+a. 192.168.5.0 b. 192.168.5.32 c. 192.168.5.39 d. Tất cả đều sai
+
+===== PDF PAGE 12 =====
+Bài tập
+12
+6. 
+Cho 2 địa chỉ IP sau
+1. 192.168.5.9/28 
+2. 192.168.5.39/28 
+a. Hãy cho biết các địa chỉ network, địa chỉ host của từng IP trên.
+b. Các máy trên có cùng mạng hay không? 
+c. Hãy liệt kê tất cả các địa chỉ IP thuộc các mạng vừa tìm được.
+7. Cho địa chỉ IP 102.16.10.10/12
+a. Tìm địa chỉ mạng con và địa chỉ host của địa chỉ IP này.
+b. Liệt kê dải địa chỉ host chứa địa chỉ IP này.
+c. Tìm địa chỉ Broadcast của mạng chứa địa chỉ IP này.

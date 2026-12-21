@@ -12,6 +12,13 @@ Tất cả trang đều trích được văn bản. T5 tr. 76 và 88 có ít hơ
 
 Rà chéo ngày 18/12/2026 xác nhận bản trích xuất khớp nội dung và số liệu kiểm kê từng trang PDF, SHA256 hai nguồn khớp bản nhận ban đầu. Hai subagent đã đối chiếu chéo 29 chặng, bổ sung mục tiêu tự kiểm về WFQ, CSMA/CD và các điểm đọc slide dễ nhầm trong hai bản phân tích.
 
+## PDF LMS bổ sung ngày 21/12/2026
+
+- `extract_lms_sources.py` dùng lại hàm trích PDF của `extract_sources.py`, lưu [lms_manifest.json](lms_manifest.json) với đường dẫn, SHA-256, trang và vị trí trích xuất. Bản `LMS5_4B` (LAN2) trùng hoàn toàn `LMS5_4`, chỉ trích một lần. Có 102 trang khác nhau trong 7 PDF riêng biệt (8 file PDF kể cả bản trùng).
+- [LMS4_SUBNET.txt](LMS4_SUBNET.txt) (14 trang) và [LMS4_SUBNET_BT.txt](LMS4_SUBNET_BT.txt) (12 trang) bổ sung classful và bài tập mượn bit. Hình tr. 5, 8, 10, 12–14 và ví dụ/bài tập đã render trong `lms_visuals/`. Các trang mục lục chung là tr. 2 của mỗi PDF.
+- [LMS5_1.txt](LMS5_1.txt) (9 tr.), [LMS5_2.txt](LMS5_2.txt) (6 tr.), [LMS5_3.txt](LMS5_3.txt) (19 tr.), [LMS5_4.txt](LMS5_4.txt) (33 tr.), [LMS5_5.txt](LMS5_5.txt) (9 tr.) là năm bộ LMS Ch5. `lms_visuals/` có các trang công thức checksum/ALOHA/CSMA, tóm tắt đa truy cập, frame Ethernet/VLAN và ví dụ DNS.
+- Một số PDF có cảnh báo xref khi trích bằng pypdf; đủ số trang và có lớp văn bản, đã kiểm hình gốc ở các trang cần công thức/bảng. Dẫn theo **trang vật lý trong PDF** (số in trên slide có thể khác). So sánh phạm vi bằng tài liệu LMS và sơ đồ, giữ nguyên phân loại đề gốc. Mã nguồn, trang và quyết định phạm vi ở [hồ sơ nguồn](../../memory/nguon-va-pham-vi-cuoi-ky.md) và [thứ tự học](<../../output/Cuối kỳ/THU_TU_HOC_CUOI_KY.md>).
+
 ## Bốn PDF đề tham chiếu cuối kỳ
 
 - `extract_exam_sources.py`: trích đúng các trang câu hỏi đã kiểm của CK01–CK04. CK01/CK03 có lớp văn bản; CK02/CK04 là bản scan. `exam_manifest.json` lưu đường dẫn, SHA256, số trang và phạm vi trang câu hỏi.

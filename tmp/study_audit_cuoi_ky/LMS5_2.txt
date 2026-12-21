@@ -1,0 +1,189 @@
+===== PDF PAGE 1 =====
+Tầng
+ liên kết, LAN
+▪ Giới thiệu
+▪ Phát hiện lỗi, sửa lỗi
+▪ Nhiều giao thức truy cập
+▪ Mạng LAN
+• Định địa chỉ, ARP
+• Ethernet
+• Switch
+• VLAN
+▪ Ngữ cảnh của một yêu cầu 
+dịch vụ web
+1
+
+===== PDF PAGE 2 =====
+Phát hiện lỗi
+EDC (error detection and correction ): các bit phát hiện và 
+sửa lỗi (ví dụ: Các bit thêm vào)
+D (data): dữ liệu được bảo vệ bằng cách kiểm tra lỗi, có thể 
+bao gồm các trường header Phát hiện lỗi không đáng tin 
+cậy 100%!
+▪ Giao thức có thể bỏ lỡ 
+một số lỗi, nhưng hiếm
+▪ Trường EDC lớn hơn 
+giúp phát hiện và hiệu 
+chỉnh lỗi tốt hơn
+gói dữ liệu
+D EDC
+d bit dữ liệu
+liên kết dễ bị lỗi
+D' EDC'
+tất cả
+bit trong D’ 
+tốt?
+No phát hiện
+lỗi
+Yes
+gói dữ liệu
+2
+
+===== PDF PAGE 3 =====
+Kiểm tra chẵn lẻ
+ (Parity checking)
+Chẵn lẻ bit đơn :
+▪ Chỉ phát hiện lỗi bit đơn
+01110001101010111
+Bit biểu thị 
+chẵn lẻ
+d bit dữ 
+liệu
+Chẵn lẻ bit hai chiều:
+▪phát hiện và sửa lỗi bit đơn
+0 1 1 1 0 1
+1 0 1 0 1 1
+1 1 1 1 0 0
+1 0 1 0 1 0
+không có lỗi:
+0 1 1 1 0 1
+1 0 1 0 1 1
+1 0 1 1 0 0
+1 0 1 0 1 0
+Cột có bit lỗi
+Hàng có bit lỗi
+phát hiện
+Và
+sửa chữa 
+được
+bit đơn
+lỗi:
+Kiểm tra (Parity) chẵn : 
+- 1: Tổng số bit 1 trong 
+d là lẻ
+- 0: Tổng số bit 1 trong 
+d là chẵn
+d 1,1
+d 2,1
+. . .
+d 1,j+1
+d 
+2,j+1
+d 
+i,j+1
+. . .
+. . .
+d 1,j
+d 2,j
+d i, j
+. . .
+d 
+i+1,j+1
+d i+1,j
+. . .
+. . .
+. . .
+. . .
+chẵn lẻ hàng
+Chẵn lẻ cột
+di,1
+di+1,1
+3
+
+
+===== PDF PAGE 4 =====
+Internet checksum
+Bên gửi :
+▪ Xử lý nội dung của segment 
+UDP (bao gồm các trường 
+header UDP và IP) dưới 
+dạng chuỗi các số nguyên 
+16 bit
+▪ Checksum: Cộng ( tổng bù 
+1) của các đoạn nội dung 
+của segment.
+▪ Giá trị checksum được ghi
+vào trường checksum của 
+UDP
+Bên nhận :
+▪ Tính toán checksum của 
+segment nhận được
+▪ Kiểm tra xem checksum tính 
+toán được có bằng giá trị trong 
+trường checksum không:
+• Nếu không bằng - đã phát hiện lỗi
+• Nếu bằng - không phát hiện lỗi. 
+Nhưng có thể có lỗi khác…
+Mục tiêu : phát hiện lỗi (là các bit bị đảo lộn 0 thành 1 và 
+ngược lại) trong phân đoạn được truyền.
+4
+
+
+===== PDF PAGE 5 =====
+Cyclic Redundancy Check (CRC)
+▪ Phương pháp phát hiện lỗi tốt hơn
+▪ D: bit dữ liệu (coi đây là dữ liệu nhị phân)
+▪ G: mẫu bit (bộ tạo), có độ dài r+1 bit (độ dài r là số bit lỗi có thể 
+được phát hiện)
+Mục tiêu: chọn r bit CRC, R , sao cho <D,R> chia hết cho G (mod 
+2: chia nhị phân)
+• Bên nhận biết G, chia <D,R> cho G. Nếu phần dư khác 0: phát hiện lỗi!
+• Có thể phát hiện số lượng các lỗi bit nhỏ hơn r+1 bit
+• Được sử dụng rộng rãi trong thực tế (Ethernet, WiFi 802.11 )
+r bit CRC
+d bit dữ liệu
+D r
+<D,R> = D*2 r XOR R
+mẫu bit
+công thức cho mẫu bit
+5
+
+
+===== PDF PAGE 6 =====
+Cyclic Redundancy Check (CRC)
+ : ví dụ
+Chúng ta muốn:
+D * 2 r XOR R = nG
+D *2 r
+G
+R = chia lấy dư [ ------]
+tương đương với:
+D * 2 r = nG XOR R
+hoặc tương đương với việc:
+chúng ta chia D * 2 r cho G, 
+được phần dư R thỏa mãn:
+1 0 0 1
+1 0 1 0
+1 0 1
+0 0 0
+1 0 0 1
+1 0 0 1
+1 0 0 1
+0 0 0
+1 1 0
+1 1 0 0
+1 0 1 0
+0 1 1
+0 1 1
+D*
+R
+1 0 0 1
+G
+0 0 01 0 1 1 1 0
+2r
+1 0 1 Kết quả
+Phần dư
+Chú ý:
+D * 2 r = là phép dịch chuyển nhị phân dữ liệu D qua trái r bit
+6
+

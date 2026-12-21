@@ -1,0 +1,839 @@
+===== PDF PAGE 1 =====
+Tầng
+liên kết, 
+L
+AN
+§Giới thiệu
+§Phát hiện lỗi, sửa lỗi
+§Nhiều giao thức truy cập
+§Mạng LAN
+•Định địa chỉ, ARP
+•Ethernet
+•Switch
+•VLAN
+§Ngữ cảnh của một yêu cầu 
+dịch vụ web
+1
+
+===== PDF PAGE 2 =====
+Đ
+ịa chỉ MAC
+(Media Access Control)
+§Địa chỉ IP 32 bit:
+•Địa chỉ tầngmạng cho các cổng
+•Được sử dụng để chuyển tiếp tầng 3 (tầngmạng)
+•Ví dụ: 128.119.40.136
+§Địa chỉ MAC (hoặc địa chỉLAN, địa chỉ vật lý hoặc địa chỉ 
+Ethernet):
+•Chức năng:được sử dụng “cục bộ” để chuyển frametừ một 
+cổng vật lý này sang một cổngkhác có kết nối vật lý với nó 
+(cùng mạng IP)
+•Địa chỉ MAC 48 bit (hầu hết các mạng LAN) được ghi trong 
+ROM củaNIC, đôi khi cũng có thể cài đặt bằngphần mềm
+ký hiệu thập lục phân (hệ 16 )
+(mỗi “ ký tự” đại diện cho 4 bit)
+•Ví dụ: 1A-2F-BB-76-09-AD
+2
+
+===== PDF PAGE 3 =====
+Đ
+ịa chỉ MAC
+Mỗi cổng trên mạng LAN có:
+§Địa chỉ MAC 48 bit duy nhất
+§Có địa chỉ IP cục bộ 32 bit duy nhất (như ví dụ dưới đây)
+1A-2F-BB-76-09-AD
+58-23-D7-FA-20-B0
+0C-C4-11-6F-E3-98
+71-65-F7-2B-08-53
+mạng LAN
+(có dây hoặc 
+không dây)
+137.196.7/24
+137.196.7.78
+137.196.7.14
+137.196.7.88
+137.196.7.23
+3
+
+===== PDF PAGE 4 =====
+ARP
+(address resolution protocol)
+: giao thức phân giải địa chỉ
+Bảng ARP: mỗi nút IP (máy chủ, 
+bộ định tuyến) trên mạng LAN có 
+một bảng để:
+Câu hỏi:cách nào đểxác định địa chỉ MAC của một cổng, khibiết địa 
+chỉ IP của nó?
+1A-2F-BB-76-09-AD
+58-23-D7-FA-20-B0
+0C-C4-11-6F-E3-98
+71-65-F7-2B-08-53
+mạng LAN
+137.196.7.78
+137.196.7.14
+137.196.7.88
+137.196.7.23
+ARP
+ARP
+ARP
+ARP •Ánh xạ địa chỉ IP/MAC cho một số nút mạng LAN:
+< địa chỉ IP; Địa chỉ MAC; TTL>
+•TTL (Time To Live): thời gian sau 
+đó dòngánh xạ địa chỉ sẽ bị xóa 
+(thường là 20 phút)
+4
+
+===== PDF PAGE 5 =====
+Cách
+thức
+hoạt
+động
+của
+g
+iao thức ARP
+58-23-D7-FA-20-B0
+137.196.7.14
+B
+C
+D
+71-65-F7-2B-08-53
+137.196.7.23
+MỘTBảng ARP trong A
+địa chỉ địa chỉ TTL
+Ví dụ: A muốn gửi datagram cho B
+•MAC của B không có trong bảng ARP của A nên A sử dụng ARP để tìm 
+địa chỉ MAC của B
+A gửi ARP quảng bá, chứa địa chỉ IP của B
+•địa chỉ MAC đích = FF-FF-FF-FF-FF-FF
+•tất cả các nút trên mạng LAN nhận truy 
+vấn ARP
+1
+MAC nguồn: 71-65-F7-2B-08-53
+IP nguồn: 137.196.7.23
+IP đích: 137.196.7.14
+…
+1
+Ethernet frame(gửi tới FF-FF-FF-FF-FF-FF)
+A
+5
+
+===== PDF PAGE 6 =====
+Cách
+thức
+hoạt
+động
+Giao thức ARP
+58-23-D7-FA-20-B0
+137.196.7.14
+B
+C
+D
+TTL
+71-65-F7-2B-08-53
+137.196.7.23
+A
+Bảng ARP trong A
+địa chỉ địa chỉ TTL
+Ví dụ: A muốn gửi datagram cho B
+•MAC của B không có trong bảng ARP của A nên A sử dụng ARP để tìm địa 
+chỉ MAC của B
+B trả lời A bằng phản hồi ARP, 
+cung cấp địa chỉ MAC của nó2
+Địa chỉ IP đích: 137.196.7.14
+Địa chỉ MAC đich: 58-23-D7-FA-20-B0
+…
+2
+Thông báo ARP vào Ethernet frame
+(được gửi tới 71-65-F7-2B-08-53 )
+6
+
+===== PDF PAGE 7 =====
+Cách
+thức
+hoạt
+động
+g
+iao thức ARP
+58-23-D7-FA-20-B0
+137.196.7.14
+B
+C
+D
+TTL
+71-65-F7-2B-08-53
+137.196.7.23
+A
+Bảng ARP trong A
+địa chỉ địa chỉ TTL
+Ví dụ: A muốn gửi datagram cho B
+•MAC của B không có trong bảng ARP của A nên A sử dụng ARP để tìm địa 
+chỉ MAC của B
+A nhận được trả lời của B, 
+thêm mục B vào bảng ARP 
+cục bộ của nó
+3
+137.196. 7.1458-23-D7-FA-20-B0500
+7
+
+===== PDF PAGE 8 =====
+Định tuyến đến 
+nút
+khác
+mạng con: 
+gán
+địa chỉ
+Ngữ cảnh: gửi một datagram từ A đến B qua bộ định tuyến R
+§Tập trung vào địa chỉ-ở cấp độ IP (datagram) và lớp MAC (frame)
+§Giả sử:
+•A biết địa chỉ IP của B
+•A biết địa chỉ IP của cổng bộ định tuyến Rkết nối với mạng của A(làm 
+thế nào?)
+•A biết địa chỉ MAC của cổng bộ định tuyến R kết nối với mạng của A 
+(bằng cách nào?)
+R
+A B
+1A-23-F9-CD-06-9B
+222.222.222.220
+111.111.111.110
+E6-E9-00-17-BB-4BCC-49-DE-D0-AB-7D
+111.111.111.112
+111.111.111.111
+74-29-9C-E8-FF-55 222.222.222.22249-BD-D2-C7-56-2A
+222.222.222.221
+88-B2-2F-54-1A-0F
+8
+
+===== PDF PAGE 9 =====
+Định tuyến đến 
+nút
+khác
+mạng con khác: 
+gán
+địa chỉ
+R
+1A-23-F9-CD-06-9B
+222.222.222.220
+111.111.111.110
+E6-E9-00-17-BB-4BCC-49-DE-D0-AB-7D
+111.111.111.112
+111.111.111.111
+74-29-9C-E8-FF-55
+A
+222.222.222.222
+49-BD-D2-C7-56-2A
+222.222.222.221
+88-B2-2F-54-1A-0F
+B
+địa chỉ IP
+Eth
+Phy
+IP src: 111.111.111.111
+IP đích: 222.222.222.222
+§A tạo IP datagram với IP nguồn A, đích B
+§A tạo framelớp liên kết chứa gói dữ liệu IP A-đến-B
+•Địa chỉ MAC của R là đích đến của frame
+MAC src: 74-29-9C-E8-FF-55
+MAC đích: E6-E9-00-17-BB-4B
+9
+
+===== PDF PAGE 10 =====
+Định tuyến đến 
+nút
+khác
+mạng con: 
+gán
+địa chỉ
+r
+1A-23-F9-CD-06-9B
+222.222.222.220
+111.111.111.110
+E6-E9-00-17-BB-4BCC-49-DE-D0-AB-7D
+111.111.111.112
+111.111.111.111
+74-29-9C-E8-FF-55
+A
+222.222.222.222
+49-BD-D2-C7-56-2A
+222.222.222.221
+88-B2-2F-54-1A-0F
+B
+địa chỉ IP
+Eth
+Phy
+§Frameđược gửi từ A đến R
+IP
+Eth
+Phy
+§Framenhận được tại R, datagram được tách ra, được 
+chuyển tới tầng IP tại R
+MAC src: 74-29-9C-E8-FF-55
+MAC đích: E6-E9-00-17-BB-4B
+IP src: 111.111.111.111
+IP đích: 222.222.222.222IP src: 111.111.111.111
+IP đích: 222.222.222.222
+10
+
+===== PDF PAGE 11 =====
+IP
+Eth
+Phy
+Định tuyến đến 
+nút
+khác
+mạng con: 
+gán
+địa chỉ
+R
+1A-23-F9-CD-06-9B
+222.222.222.220
+111.111.111.110
+E6-E9-00-17-BB-4BCC-49-DE-D0-AB-7D
+111.111.111.112
+111.111.111.111
+74-29-9C-E8-FF-55
+A
+222.222.222.222
+49-BD-D2-C7-56-2A
+222.222.222.221
+88-B2-2F-54-1A-0F
+B
+IP nguồn: 111.111.111.111
+IP đích: 222.222.222.222
+MAC nguồn: 1A-23-F9-CD-06-9B
+MAC đích: 49-BD-D2-C7-56-2A
+§R xác định cổng gửi đi, chuyển datagram với IP nguồn A, đích B 
+tới tầngliên kết
+§R tạo frametầng liên kết chứa gói dữ liệu IP A-đến-B. Địa chỉ 
+đích của frame là địa chỉ MAC của B
+11
+
+===== PDF PAGE 12 =====
+IP
+Eth
+Phy
+Định tuyến đến 
+nút
+khác
+mạng con: 
+gán
+địa chỉ
+R
+1A-23-F9-CD-06-9B
+222.222.222.220
+111.111.111.110
+E6-E9-00-17-BB-4BCC-49-DE-D0-AB-7D
+111.111.111.112
+111.111.111.111
+74-29-9C-E8-FF-55
+A
+222.222.222.222
+49-BD-D2-C7-56-2A
+222.222.222.221
+88-B2-2F-54-1A-0F
+B
+IP
+Eth
+Phy
+IP src: 111.111.111.111
+IP đích: 222.222.222.222
+MAC src: 1A-23-F9-CD-06-9B
+MAC đích: 49-BD-D2-C7-56-2A§Truyền framelớp liên kết
+§R xác định cổng gửi đi, chuyển datagram với IP nguồn A, đích B 
+tới lớp liên kết
+§R tạo frametầngliên kết chứa gói dữ liệu IP A-đến-B. Địa chỉ 
+đích của frame là địa chỉ MAC của B
+12
+
+===== PDF PAGE 13 =====
+IP
+Eth
+Phy
+Định tuyến đến mạng con khác: 
+gán
+địa chỉ
+R
+1A-23-F9-CD-06-9B
+222.222.222.220
+111.111.111.110
+E6-E9-00-17-BB-4BCC-49-DE-D0-AB-7D
+111.111.111.112
+74-29-9C-E8-FF-55 222.222.222.22249-BD-D2-C7-56-2A
+222.222.222.221
+88-B2-2F-54-1A-0F
+B
+§B nhận frame, trích xuất địa chỉ IP datagram B
+§B chuyển datagram lên tầng giao thức IP
+111.111.111.111
+A
+IP
+Eth
+Phy
+IP src: 111.111.111.111
+IP đích: 222.222.222.222
+13
+
+===== PDF PAGE 14 =====
+Lớp liên kết, LAN
+§Giới thiệu
+§Phát hiện lỗi, sửa lỗi
+§Nhiều giao thức truy cập
+§Mạng LAN
+•Định địa chỉ, ARP
+•Ethernet
+•Switch
+•VLAN
+§Ngữ cảnh của một yêu cầu dịch 
+vụ web
+14
+
+===== PDF PAGE 15 =====
+Ethernet: 
+Các
+cấu trúc liên kết vật lý
+§Bus: phổ biến đến giữa những năm 90
+•Tất cả các nút cùng một miền xung đột(có thể xung độtvới nhau khi 
+nhiều hơn một nút truyền đồng thời)
+Bus: cáp đồng trục
+ Chuyển mạch
+§Chuyển mạch: chiếm ưu thế ngày nay
+•Thiết bị chuyển mạch (switch)tầng2 hoạt độngở trung tâm mạng
+•Mỗi “ kết nối ” chạy một giao thức Ethernet riêng biệt (vì vậy các nút 
+không xung độtvới nhau)
+15
+
+===== PDF PAGE 16 =====
+Cấu trúc Ethernet
+frame
+Giao diện gửi đóng gói gói dữ liệu IP (hoặc gói giao thức lớp mạng 
+khác) trong Ethernet frame.
+Địa chỉ đích Địa chỉ nguồn dữ liệu (tải trọng) CRCTrường mở đầu
+kiểu
+Trườngmở đầu: (preamble)
+§Được sử dụng để đồng bộ hóa xung đồng hồ của người nhận, 
+người gửi
+§7 byte 10101010 theo sau là một byte 10101011
+16
+
+===== PDF PAGE 17 =====
+Cấu trúc Ethernet
+frame
+(t
+iếp
+theo
+)
+§Địa chỉ: địa chỉ MAC nguồn và MAC đích có 6 byte
+•Nếu một adapter nhận được framecó địa chỉ đích phù hợp hoặc địa chỉ đích 
+là địa chỉquảng bá (ví dụ: gói ARP), nó sẽ chuyển dữ liệu trong frametới giao 
+thức lớp mạng
+•Ngược lại, adapter sẽloại bỏ frame
+§Kiểu: biểu thị giao thức lớp cao hơn
+•Chủ yếu là kiểuIP nhưng cũng có thể có những thứ khác, ví dụ: Novell IPX, 
+AppleTalk
+•Được sử dụng để phân kênh trêntại máy thu
+§CRC (cyclic redundancy check): kiểm tra mã CRC tại máy thu.
+•Nếu phát hiện lỗi: framebị loại bỏ
+Địa chỉ đích Địa chỉ nguồn dữ liệu (tải trọng) CRCTrường mở đầu
+kiểu
+17
+
+===== PDF PAGE 18 =====
+Tầng
+liên kết, LAN
+§Giới thiệu
+§Phát hiện lỗi, sửa lỗi
+§Nhiều giao thức truy cập
+§Mạng LAN
+•Định địa chỉ, ARP
+•Ethernet
+•Switch
+•VLAN
+§Ngữ cảnh của một yêu cầu dịch 
+vụ web
+18
+
+===== PDF PAGE 19 =====
+C
+huyển mạch Ethernet
+§Switch là thiết bị tầng liên kết : đóng vai trò tích cực trong việc:
+•Lưu trữ, chuyển tiếp frame
+•Kiểm tra địa chỉ MAC của frameđến, chuyển tiếp framecó chọn lọc tới 
+một hoặc nhiều liên kết ra khi frameđược chuyển tiếp trên phân đoạn, 
+sử dụng CSMA/CD để truy cập phân đoạn
+§Trong suốt: máy chủ không biết về sự hiện diện của thiết bị 
+switch
+§Plug-and-play, tự học
+•Switch không cần phải cấu hình, cắm là chạy.
+19
+
+===== PDF PAGE 20 =====
+Switch: nhiều 
+kết
+nối
+đồng thời
+Switch với 6 cổng ( 
+1,2,3,4,5,6 )
+A
+A'
+B
+B ' C
+C '
+12
+3
+45
+6
+§Các máy chủ kết nối trực tiếp đến 
+switch
+§Switchđệm các gói tin
+§Giao thức Ethernet được sử dụng 
+trên mỗi liên kết đến switch, vì vậy:
+•Không xung đột; truyền hai chiều hoàn 
+toàn
+•Mỗi liên kết là một miền xung đột riêng 
+của nó
+§Chuyển mạch: A-đến-A' và B-đến-B ' có thể 
+truyền đồng thời mà không có xung đột
+20
+
+===== PDF PAGE 21 =====
+Bảng
+chuyển tiếp
+trong
+switch
+B
+B ' C
+C '
+12
+3
+45
+6
+Hỏi:làm cách nào để switch biết A' có thể 
+truy cập qua cổng 4, B' có thể truy cập 
+qua cổng 5?
+Đáp:mỗi switch có một bảng 
+chuyển đổi, trong đó có nhiều mục, 
+mỗi mục có:
+§Địa chỉ MAC của máy chủ, cổng của 
+switch nối với máy chủ, nhãnthời gian)
+§Nógiống như một bảng định tuyến!
+Hỏi:các mục được tạo, duy trì trong 
+bảng chuyển đổi như thế nào?
+§Nguyên tắc hoạt động có giống như 
+một giao thức định tuyến?
+A
+A’
+Switch với 6 cổng ( 
+1,2,3,4,5,6 )
+21
+
+===== PDF PAGE 22 =====
+Switch
+: tự học
+A
+A'
+b
+B ' C
+C '
+12
+3
+45
+6
+§Switch tựhọcđể biết máy nào 
+kết nối tới cổng nào của nó AA '
+Nguồn: A
+Đích: A '
+Địa chỉ MAC Cổng  TTLBảng Chuyển tiếp(ban đầu trống rỗng)
+A 1 60
+•Khi nhận được frame, switch 
+sẽ biết được vị trí của máy 
+gửi ở phân đoạn mạng LAN 
+nào
+•Ghi lại cặp máygửi – số 
+cổngvàobảng chuyển tiếp
+22
+
+===== PDF PAGE 23 =====
+A
+A'
+b
+B ' C
+C '
+12
+3
+45
+6
+Tự học, chuyển tiếp: ví dụ
+AA '
+Nguồn: A
+Đích: A '
+Cổng           MAC TTL
+bảng chuyển đổi
+(ban đầu trống rỗng)
+1 A 60
+AA 'AA 'AA 'AA 'AA '
+A' A
+4 A’ 60
+§Đích đến frame là A', vị trí 
+không xác định:gửi ﬂood
+§Điểm đến A,vị trí đã được 
+biết:gửi có chọn lọc chỉ trên 
+một liên kết
+23
+
+===== PDF PAGE 24 =====
+K
+ết nối
+nhiều
+Switch
+Các Switchtự học có thể được kết nối với nhau:
+Hỏi:gửi từ A đến G -làm thế nào để S 1 biết chuyển tiếp frameđến 
+G thông qua S 4 và S 3 ?
+§Trả lời:tự học! (hoạt động giống hệt như trong trường hợp một 
+Switch!)
+A
+B
+S 1
+C
+ D
+E
+F
+S2 _
+S4 _
+S3 _
+h
+I
+G
+24
+
+===== PDF PAGE 25 =====
+Switch
+so với bộ định tuyến
+(router)
+25
+Cả hai đều là lưu trữ và chuyển 
+tiếp:
+§Bộ định tuyến : thiết bị tầngmạng 
+(kiểm tra header tầngmạng)
+§Switch: thiết bị tầngliên kết (kiểm tra 
+header tầngliên kết)
+Cả hai đều có bảng chuyển tiếp:
+§Bộ định tuyến: tính toán bảng bằng 
+thuật toán định tuyến, địa chỉ IP
+§Switch: học và tạo bảng chuyển tiếp 
+bằng cách tràn ngập (flooding), tự 
+học, ghi nhận địa chỉ MAC
+application
+transport
+network
+link
+physical
+network
+link
+physical
+link
+physical
+switch
+datagram
+application
+transport
+network
+link
+physical
+frame
+frame
+frame
+datagram
+
+
+===== PDF PAGE 26 =====
+Tầng
+liên kết, LAN
+§Giới thiệu
+§Phát hiện lỗi, sửa lỗi
+§Nhiều giao thức truy cập
+§Mạng LAN
+•Định địa chỉ, ARP
+•Ethernet
+•Switch
+•VLAN
+§Ngữ cảnh của một yêu cầu dịch 
+vụ web
+26
+
+===== PDF PAGE 27 =====
+Mạng LAN ảo (VLAN): 
+nhu
+cầu
+thực
+tế
+CS
+EE
+Hỏi: điều gì xảy ra khi mở rộng kích thước mạng LAN, người dùng 
+thay đổi vị trí ( port ) gắn vào mạng LAN ?
+Miền quảng bá duy nhất:
+§Kích thước mở rộng: tất cả lưu 
+lượng quảng bá tầng 2 (ARP , 
+DHCP, MAC chưa biết ) phải 
+gửi qua toàn bộ mạng LAN
+§Vấn đề hiệu quả, bảo mật , 
+quyền riêng tư
+27
+
+===== PDF PAGE 28 =====
+Mạng LAN ảo (VLAN): 
+nhu
+cầu
+thực
+tế
+Những vấn đề quản trị:
+§Người dùng phòng CS chuyển văn 
+phòng sang EE -được kết nốivật lý 
+vào switch của phòng EE, nhưng 
+muốn duy trì kết nối logic với switch 
+tạiCS
+CS EE
+Hỏi: điều gì xảy ra khi mở rộng kích thước mạng LAN, người dùng 
+thay đổi vị trí ( port ) gắn vào mạng LAN ?
+Miền quảng bá duy nhất:
+§Kích thước mở rộng:tất cả lưu 
+lượng quảng bá tầng 2 (ARP, DHCP, 
+MAC chưa biết ) phải gửi qua toàn 
+bộ mạng LAN
+§Vấn đề hiệu quả, bảo mật , quyền 
+riêng tư
+28
+
+===== PDF PAGE 29 =====
+1
+số 82
+7 9
+1610
+15
+VLAN 
+tạo
+theo
+cổng
+(
+port-based VLAN)
+(các) Switchcó khả 
+năng hỗtrợ cấu hình 
+để tạo ranhiềumạng 
+LAN ảotừ mộtLAN 
+vật lý.
+Mạng cục bộ ảo 
+(VLAN)
+port-based VLAN: các cổng của switch 
+có thểđược nhóm lại (bằng phần mềm 
+quản lý Switch) như là mộtSwitchvật lý
+…
+EE (cổng VLAN 1-8) CS (cổng VLAN 9-15)
+…
+1
+số 82
+7
+EE (cổng VLAN 1-8)
+…
+9
+1610
+15
+…
+CS (cổng VLAN 9-15)
+single physical switch
+multiple virtual switches29
+
+===== PDF PAGE 30 =====
+1
+số 82
+7 9
+1610
+15
+VLAN 
+tạo
+theo
+cổng
+(
+port-based VLAN)
+…
+EE (cổng VLAN 1-8) CS (cổng VLAN 9-15)
+…
+§Cách ly lưu lượng: các frame
+đến/từ cổng 1-8 chỉ có thể đến 
+cổng 1-8
+•Cũng có thể xác định Vlan dựa trên 
+địa chỉ MAC của đầu cuối, thay vì 
+cổng của switch 
+§Thành viên động : các cổng có thể 
+được gán động (bằng lệnh)giữa 
+các Vlan
+§Chuyển tiếp giữa các Vlan: được 
+thực hiện thông qua định tuyến 
+(giống như với các Switchriêng 
+biệt)
+•Trong thực tế, các nhà cung cấp bán 
+switch kết hợp chungvới bộ định tuyến
+30
+
+===== PDF PAGE 31 =====
+1
+số 82
+7 9
+1610
+15
+VLAN mở rộng trên nhiều 
+switch
+…
+EE (cổng VLAN 1-8) CS (cổng VLAN 9-15)
+…
+5
+số 82
+7
+…
+16
+1
+6
+3
+4
+Port 2,3,5 thuộc EE VLAN
+Các cổng 4,6,7,8 thuộc CS VLAN
+Trunk port: cho phép các framecủa các Vlan khác nhautrên 
+nhiều thiết bị switch vật lý khác nhau đi qua
+§Các frameđược chuyển tiếp trong Vlan giữa các thiết bị switch vật lý 
+không thể là framechuẩn 802.1 (do phải mang thông tin Vlan ID để 
+phân biệt frame nào thuộc vlan nào)
+§Giao thức 802.1q thêm các trường bổ sung trong header của các frame
+được chuyển tiếp qua các cổng Trunk.31
+
+===== PDF PAGE 32 =====
+Định dạng 
+frame
+VLAN 802.1Q
+Ethernet frame802.1
+Địa chỉ đích Địa chỉ nguồn dữ liệu (tải trọng) CRCpreamble
+kiểu
+Mã định danh giao thức - 2 byte
+(giá trị: 81-00)Thông tin kiểm soát
+(Trường ID Vlan -12 bit, trường ưu tiên-3 bit 
+như IP TOS)
+tính toán lại
+CRC
+frame802.1Q
+Địa chỉ nguồn dữ liệu (tải trọng) CRCpreamble
+kiểu
+Địa chỉ đích
+32
+
+===== PDF PAGE 33 =====
+Tầng
+liên kết, 
+L
+AN
+§Giới thiệu
+§Phát hiện lỗi, sửa lỗi
+§Nhiều giao thức truy cập
+§Mạng LAN
+•Định địa chỉ, ARP
+•Ethernet
+•Switch
+•VLAN
+§Ngữ cảnh của một yêu cầu 
+dịch vụ web
+33

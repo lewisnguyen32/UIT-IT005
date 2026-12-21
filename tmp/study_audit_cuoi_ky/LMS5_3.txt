@@ -1,0 +1,364 @@
+===== PDF PAGE 1 =====
+Tầng
+liên kết, LAN
+§Giới thiệu
+§Phát hiện lỗi, sửa lỗi
+§Cácgiao thức đa truy 
+cập
+§Mạng LAN
+•Định địa chỉ, ARP
+•Ethernet
+•Switch
+•VLAN
+§Ngữ cảnh của một yêu cầu 
+dịch vụ web1
+
+===== PDF PAGE 2 =====
+Các
+L
+iên kết
+và
+giao
+thức
+đa
+truy cập
+Có hai loại “liên kết”:
+§Điểm-điểm
+•Liên kết điểm-điểm giữa bộ chuyển mạch Ethernet, thiết bị đầu cuối 
+•PPP cho truy cập quay số
+§Quảng bá (qua mạng có dây hoặc môi trường dùng chung)
+•Các công nghệ Ethernet đời cũ
+•Hybrid fiber-coaxial trong mạng truy cập dựa trên cáp đồng trục
+•Mạng LAN không dây 802.11, 4G/4G. vệ tinh
+dây dùng chung
+(ví dụ: cáp Ethernet) đài chia sẻ: WiFiradio dùng chung:vệ tinh
+con người tại một bữa tiệc 
+cocktail
+(không khí chung, âm học)
+đài chia sẻ: 4G/5G
+2
+
+===== PDF PAGE 3 =====
+Giao 
+thức 
+đa
+truy cập
+§Một kênh broadcast được chia sẻ cho nhiều thiết bị
+§Hai hoặc nhiều phiên truyền đồng thời bởi các nút: xảy ra chồng 
+lấn.
+•Sự xung đột là khi mộtnút nhận được hai hoặc nhiều tín hiệu cùng một lúc
+§Là thuật toán phân phốinhằm xác định cách thức đểcác 
+nút chia sẻ kênh truyền, hay gọi cách kháclà xác định khi 
+nào nút có thể truyền
+§Giao tiếp giữa các nút để chia sẻ kênh phải sử dụng chính 
+kênh đó!
+•không sử dụng thêmkênh truyềnkhác để phối hợp hoạt động
+Giao thức đa truy cập
+3
+
+===== PDF PAGE 4 =====
+Các
+g
+iao thức 
+đa
+truy
+cập
+(MAC)
+: phân loại
+Được chia ra ba lớp:
+§Phân hoạchkênh
+•Là chia kênh thành các “ kênh nhỏ ” (vd: khe thời gian, tần số, 
+mã)
+•Phân bổ các kênh nhỏ đã chia cho các nút để sử dụng độc 
+quyền
+§Truy cập ngẫu nhiên
+•Kênh không bị chia nhỏ, cho phép có đụng độ khi truyền
+•truyền lại nếu có đụng độ xảy ra
+§Truyền luân phiên
+•Các nút truyền luânphiên nhau, tuy nhiên các nút muốn gửi 
+nhiều thì cần phải có nhiều lượt truyền hơn
+5
+
+===== PDF PAGE 5 =====
+Giao thức MAC phân 
+hoạch
+kênh: TDMA
+TDMA (time division multiple access): đa truy cập phân 
+chia theo thời gian
+§Truy cập vào kênh lần lượt theo vòng
+§Mỗi trạm sở hữu mộtslotđộ dài cố định (độ dài = thời gian 
+truyền gói) trong mỗi vòng
+§Các trạm không truyền trong slotcủa mình thì các trạm khác 
+cũng không được sử dụng slot đó.
+ví dụ: LAN 6 trạm, 1,3,4 có gói để gửi, các khe 2,5,6 nhàn rỗi
+1 3 4 1 3 4
+6 khe
+frame
+6 khe
+frame
+6
+
+===== PDF PAGE 6 =====
+Các giao thức MAC phân 
+hoạch
+kênh: FDMA
+FDMA (frequency division multiple access): đa truy cập phân chia 
+theo tần số
+§Toàn bộkênh được chia thành các dải tần số riêng biệt
+§Mỗi trạm được gán một dảitần cố định
+§Các trạm không truyền trong dải tần sốcủa mình thì các trạm khác cũng 
+không được sử dụng dải tần sốđó
+§Ví dụ: LAN 6 trạm, 1,3,4 có gói để gửi, băng tần 2,5,6 nhàn rỗi
+băng tần
+thời gian
+cáp FDM
+7
+
+===== PDF PAGE 7 =====
+Giao thức truy cập ngẫu nhiên
+§Khi nút có gói để gửi
+•Truyền ở tốc độ dữ liệu toàn kênh R.
+•Không có sự phối hợp trước giữa các nút
+§Nếu hai hoặc nhiều nút truyền đồng thời: “xung đột”
+§Giao thức MAC truy cập ngẫu nhiên chỉ định:
+•Cách phát hiện xung đột
+•Cách khôi phục sau xung đột (ví dụ: trì hoãn việctruyền lại)
+§ví dụ về các giao thức MAC truy cập ngẫu nhiên:
+•ALOHA, slottedALOHA
+•CSMA, CSMA/CD, CSMA/CA
+8
+
+===== PDF PAGE 8 =====
+Slotted 
+ALOHA
+Giả định :
+§Tất cả các framecó cùng 
+kích thước
+§Thời gian chia thành các 
+slotcó kích thước bằng 
+nhau (thời gian truyền 1 
+frame)
+§Các nút bắt đầu truyền ở 
+đầu mỗi slot
+§Các nút được đồng bộ hóa
+§Nếu 2 hoặc nhiều nút truyền 
+trong slot, tất cả các nút 
+phát hiện xung đột
+Hoạt động:
+§Khi nút nhận được frame
+mới, truyền trong slottiếp 
+theo
+•Nếu không có xung đột: nút có 
+thể gửi framemới trong slot
+tiếp theo
+•Nếu xung đột: nút truyền lại 
+frametrong mỗi slottiếp theo 
+với xác suất p cho đến khi 
+thành công
+ngẫu nhiên hóa -tại sao ?
+9
+
+===== PDF PAGE 9 =====
+Slotted 
+ALOHA
+Ưu điểm:
+§Nếu chỉ 1 nút hoạt động, nó có 
+thể truyền liên tục ở tốc độ cực 
+đại của kênh
+§Phi tập trung cao: chỉ các khe 
+(slot) ở các nút cần được đồng 
+bộ hóa
+§Đơn giản
+Nhược điểm:
+§Có xung đột: lãng phí slot
+§Nhiều slotnhàn rỗi
+§Cácnút có thể phát hiện xung đột 
+trong thời gian ngắn hơn thời gian  
+truyền toàn bộ gói tin
+§Phải đồng bộ hóa đồng hồ
+1 1 1 1
+2
+3
+2 2
+3 3
+nút 1
+nút 2
+nút 3
+C C CS SSe e e
+C : xung đột
+S : thành công
+E : trống
+10
+
+===== PDF PAGE 10 =====
+Slotted 
+ALOHA: 
+độ
+hiệu quả
+Hiệu quả: tầnsuấtcủa các slotthành công (nhiều nút, tất cả đều 
+có nhiều frameđể gửi)
+§Giả định:cóN nút có nhiều frameđể gửi, mỗi frametruyền 
+trong slotvới xác suất p
+•Xácsuấtnút thành công trong một slot= p(1-p) N-1
+•Xácsuấtbất kỳ nút nào cũng thành công = Np(1-p) N-1
+•Hiệu quả tối đa: tìm p* đểtối đa hóa Np(1-p) N-1
+•Đối với nhiều nút, lấy giới hạn Np*(1-p*) N-1 khi N tiến tới vô cùng
+hiệu quả tối đa = 1/e = .37
+§Trườnghợptốt nhất: kênh được sử dụng để truyền hữu ích 37% thời gian!
+11
+
+===== PDF PAGE 11 =====
+CSMA
+:
+đa truy 
+cập
+cảm biến sóng mang
+Đơn giản : lắng nghe trước khi truyền:
+•Nếu kênh truyền nhàn rỗi: truyền toàn bộ frame
+•Nếu kênh truyền bận: trì hoãn truyền
+§Tương tự con người : không ngắt lời người khác!
+CSMA/CD (collision detection): CSMA với kỹ thuậtphát hiện 
+xung đột
+•Xung đột được phát hiện trong thời gian ngắn
+•Nếu đang truyền gặp xung đột thì ngừng truyền, giảm lãng phí kênh
+•Xung đột dễ dàng được phát hiện với đường truyền có dây, khó phát 
+hiện với đường truyền không dây
+§Tương tự con người : người đối thoại lịch sự.
+13
+
+===== PDF PAGE 12 =====
+CSMA: 
+xung
+đột
+§Xung đột vẫn có thể xảy ra với 
+cảm biến sóng mang:
+•Do có độ trễ trong lan truyền, đó 
+là 2 node bắt đầu truyền nhưng 
+không phát hiện ra tín hiệu của 
+nhau
+§Xung đột xảy ra: toàn bộ thời 
+gian truyền gói bị lãng phí
+•khoảng cách và độ trễ lan truyền 
+đóng vai trò chính trong việc xác 
+định xác suất xung đột
+bố trí không gian của các nút
+14
+
+===== PDF PAGE 13 =====
+CSMA/CD:
+§CSMA/CDgiảm lượng thời 
+gian lãng phí khi xung đột
+•Việc truyền bị hủy bỏ khi phát hiện 
+xung đột
+bố trí không gian của các nút
+15
+
+===== PDF PAGE 14 =====
+Thuật toán CSMA/CD Ethernet
+1.NIC (network interface card) nhận datagram từ tầng mạng, tạo frame
+2.Nếu NIC cảm nhận được kênh:
+nếu nhàn rỗi: bắt đầu truyền frame.
+nếu bận: đợi cho đến khi kênh nhàn rỗi, sau đó truyền
+3.Nếu NIC truyền toàn bộ frame mà không có xung đột, thì NIC đã hoàn thành 
+việc truyền frame !
+4.Nếu NIC phát hiện một đường truyền khác trong khi gửi: hủy bỏ truyền, gửi 
+tín hiệu tắc nghẽn
+5.Sau khi hủy bỏ truyền, NIC nhập backoff nhị phân (cấp số nhân) :
+•sau lần xung độtthứ m , NIC chọn ngẫu nhiên K từ {0,1,2, …, 2 m -1} . 
+NIC đợi một khoảng thời gian K *512*( thời gian truyền 1 bit), và quay lại 
+Bước 2
+•nhiều xung độthơn: khoảng thời gian đợi sẽ dài hơn
+16
+
+===== PDF PAGE 15 =====
+Độ
+hiệu quả
+của
+CSMA/CD
+§tprop = độ trễ lan truyền tối đa giữa 2 nút trong mạng LAN
+§ttrans = thời gian để truyền max-size của frame 
+§Hiệu quả tăng lên 1
+•Khi t prop tiến về 0
+•Khi t trans tiến đến vô cùng
+§Hiệu suất CSMA/CD tốt hơn ALOHA, hơn nữa nóđơn giản, rẻ, 
+phi tập trung !
+tr ansprop/ttefficiency 51 1+=
+17
+
+===== PDF PAGE 16 =====
+Các giao thức MAC “
+luân
+phiên
+”
+(Taking turns)
+§Giao thức MAC phân hoạchkênh:
+•Chia sẻ kênh hiệu quả và công bằng khi tải cao
+•Không hiệu quả khi tải thấp: độ trễ trong truy cập kênh, băng 
+thông 1/N được phân bổ ngay cả khi chỉ có 1 nút hoạt động!
+§Giao thức MAC truy cập ngẫu nhiên
+•Hiệu quả ở mức tải thấp: nút đơn có thể sử dụng đầy đủ 
+kênh
+•Tải cao: xung độttăngcao
+§Các giao thức “ luân phiên”
+•Kết hợp những điểm tốt nhất của hai giao thức trên!
+18
+
+===== PDF PAGE 17 =====
+Các giao thức MAC “
+luân
+phiên
+”
+Kiểm soát vòng:
+§Nút điều khiển “mời” các nút 
+khác (máy khách) lần lượt 
+truyền
+§Thường được sử dụng với các 
+thiết bị "câm"
+§Mối quan tâm:
+•Chi phí kiểm soát vòng
+•Độ trễ
+•Điểm lỗi duy nhất (bộ kiểm 
+soát)
+bộ điều khiển
+khách hàng
+thăm dò ý kiến
+dữ liệu
+dữ liệu
+19
+
+===== PDF PAGE 18 =====
+Các giao thức MAC “
+luân
+phiên
+”
+Quá trình chuyển Token:
+§Điều khiển quá trình chuyển 
+Token tuần tự từ nút này 
+sang nút khác.
+§Bản tin token
+§Mối quan tâm:
+•Chi phí token
+•Độ trễ
+•Tồn tại một điểm lỗi (chính là 
+token)
+t
+dữ liệu
+(Không có gì
+đểgửi)
+t
+20
+
+===== PDF PAGE 19 =====
+Tóm tắt các giao thức 
+§Phân hoạchkênh, theo thời gian, tần sốhoặc mã
+•Phân chiathời gian, Phân chiatần số
+§Truy cập ngẫu nhiên (động),
+•ALOHA, S-ALOHA, CSMA, CSMA/CD
+•Cảm biến sóng mang: dễ dàng trong một số công nghệ (có 
+dây), khó trong các công nghệ khác (không dây)
+•CSMA/CD được sử dụng trong Ethernet
+•CSMA/CA được sử dụng trong 802.11
+§Luân phiên
+•Phân chia phiên tập trung,Token passing
+•Bluetooth, FDDI, Token ring
+23

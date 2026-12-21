@@ -68,3 +68,87 @@
 Kết quả 7/9 đầy đủ, 2/9 thiếu ý. C1 trả lời Transport, thiếu Segment; đã nhắc datagram gỡ Network Header tạo Segment và đưa lên Transport. C2 đúng cả ba plane. C3 đúng kết nối tầng Network, thay đổi thông tin chuyển tiếp và Best Effort. C4 đúng (3,29), (4,31), thiếu lý do VC Number cục bộ trên từng link, có thể trùng trên hai link khác nhau; đã chữa. C5 đúng A→2 B→1 C→0 D→3 E→4 và chọn prefix dài nhất. C6 đúng cả ba ý. C7 đúng 20/5 Mbit và tail drop. C8 đúng cả ba thứ tự gồm Priority P3 P5 P1 P2 P6 P4 P7 và RR P3 P1 P4 P5 P2 P7 P6. C9 đúng 40/60/100 Mbps. Đã kiểm lại được những điểm yếu Priority, WFQ, control/data plane và LPM ở dạng cơ bản.
 
 Mốc ôn hoàn thành, không tăng số chặng; Ch4 hiện 4/16 (25%). Không có câu đang chờ.
+
+## Bước 5
+
+- T4 tr. 47–51: đã giảng vai trò IP/ICMP/routing, IPv4 header, Total Length, payload, TTL, Protocol, ID/MF/offset; MTU, phân mảnh và ghép tại đích. Kiểm ảnh tr. 51 (4000 byte, MTU 1500, H=20; data 1480/1480/1020; length 1500/1500/1040; offset 0/185/370; MF 1/1/0). Giải thích chọn bội 8 lớn nhất ≤ MTU−H cho mảnh chưa cuối, mỗi mảnh có header riêng, offset dựa trên payload đã gửi.
+- 4 câu tự kiểm tự soạn đã trả lời/chữa:
+  1. IPv4 total length 1020 byte, header 20 byte, payload bao nhiêu? TTL=5 qua một router còn bao nhiêu? Trường nào nhận biết TCP/UDP?
+  2. Datagram được phép phân mảnh và lớn hơn MTU; ghép tại đâu? Vì sao các mảnh có cùng ID? MF mảnh cuối bằng bao nhiêu?
+  3. Datagram total length 2500 byte, header 20 byte, MTU 1000 byte, ID=42, được phép phân mảnh và mỗi mảnh có header 20 byte. Tính số mảnh và bảng payload/total length/ID/MF/offset.
+  4. Mảnh thứ hai offset=175, mảnh đầu dài đúng MTU (header 20 byte). Suy payload mảnh đầu và MTU.
+- C1 đúng (1000 byte, TTL 4, Protocol). C2 đúng máy đích và MF=0, thiếu lý do cùng ID để nhận diện các mảnh của một datagram gốc; đã chữa. C3 đúng toàn bộ (976/996/42/1/0; 976/996/42/1/122; 528/548/42/0/244). C4 đúng (payload 1400, MTU 1420 byte).
+- Tiến độ 5/16 (31,25%), bước 5 hoàn thành học/tự kiểm/chữa.
+- Theo yêu cầu, thêm 1 câu luyện tự soạn: IPv4 total length 3800 byte, header 20 byte, MTU 1200 byte, ID=71, được phép phân mảnh; header mỗi mảnh 20 byte. Tính số mảnh và bảng payload, total length, ID, MF, offset. Đã trả lời/chữa: đúng 4 mảnh, 3 payload đầu 1176, length 1196 và ID/MF; offset mảnh 2–4 trả lời 22/44/66, đúng là 147/294/441; payload cuối trả lời 256, đúng 252, total length 272. Đã nhắc kiểm 1176×3+252=3780 và offset chỉ dùng payload tích lũy. Chưa kiểm lại lỗi này, không đổi tiến độ cơ sở. Không có câu chờ.
+
+## Bước 6
+
+- T4 tr. 52–57: đã giảng IPv4 32 bit/interface, octet và đổi nhị phân, subnet và router phân tách các subnet, CIDR /x, mask gồm x bit 1, h=32−x. Từ prefix suy địa chỉ mạng (host bits 0), broadcast (host bits 1), số địa chỉ, số host dùng được trong subnet thông thường; phương pháp bước nhảy ở octet mask cắt dở. Ví dụ tự soạn 192.168.1.70/26; ví dụ prefix slide 200.23.16.0/23 với dải địa chỉ; chọn h nhỏ nhất để đủ host.
+- 5 câu tự kiểm tự soạn đã trả lời/chữa:
+  1. IPv4 dài bao nhiêu bit, gắn với thành phần nào? Đổi 200 thành 8 bit nhị phân. Với /20 có bao nhiêu bit mạng và host, mask bao nhiêu?
+  2. IP 192.168.10.77/27. Tính subnet mask, network, broadcast, dải host dùng được và số host.
+  3. IP 10.20.33.100/21. Tính subnet mask, network, broadcast; so sánh 10.20.39.254/21 và 10.20.40.1/21 có cùng subnet với IP trên không.
+  4. Sơ đồ LAN A — R1 — R2 — LAN B, LAN mỗi bên và một liên kết trực tiếp giữa hai router. Có bao nhiêu subnet?
+  5. Một subnet IPv4 thông thường cần tối thiểu 50 host. Hỏi prefix dài nhất đáp ứng, mask và số host dùng được.
+- Kết quả: C1 đúng 32 bit/interface/200=11001000, mask /20=255.255.240.0 và 20 bit mạng; nhầm 8 bit host, đúng 12. C2 đúng mask 255.255.255.224, network .64, broadcast .95, host .65–.94, 30 host. C3 đúng mask 255.255.248.0, net 10.20.32.0, broadcast 10.20.39.255, chỉ 10.20.39.254 cùng subnet. C4 đoán 2, đúng 3 gồm hai LAN và liên kết R1–R2; đã chữa. C5 đúng /26, 255.255.255.192, 62 host. 3/5 đầy đủ, 1 thiếu ý, 1 sai.
+- Tiến độ 6/16 (37,5%), bước 6 hoàn thành học/tự kiểm/chữa. Chưa kiểm lại số bit host và đếm subnet; không có câu đang chờ.
+- Cập nhật 21/12/2026: đã nhận LMS4_SUBNET tr. 4–14, LMS4_SUBNET_BT tr. 4–12 và sơ đồ Ch4. Phần T4 cũ đã được học và kiểm lại; phần mới về classful A/B/C, loopback, multicast lớp D, network/subnet/host ID, mượn bit (2^s subnet, 2^h−2 host), chọn mask đồng thời theo số subnet/host và chia cấp tiếp **chưa học, chưa có tự kiểm**. Học và chữa phần bổ sung trước bước 10, giữ nguyên lịch sử kết quả bước 6 cũ.
+
+## Bước 7
+
+- T4 tr. 58–69: đã giảng cấp IP tĩnh/động, DHCP DORA, UDP 67 server/68 client, broadcast 0.0.0.0→255.255.255.255 trong ví dụ cấp lần đầu, lease và có thể lược Discover/Offer khi dùng lại IP; DHCP cung cấp IP/mask/gateway/DNS. Chia /20 của ISP thành 8 /23 theo ví dụ slide 200.23.16.0; route aggregation, tuyến cụ thể hơn dùng LPM, ICANN/RIR và giới hạn IPv4.
+- 5 câu tự kiểm tự soạn, đã phản hồi/chữa:
+  1. Bốn thông điệp DHCP theo thứ tự và vai trò mỗi thông điệp.
+  2. Client mới chưa có IP gửi DHCP Discover: giao thức vận chuyển, IP nguồn/đích, port nguồn/đích. Server Offer sử dụng port nguồn/đích nào ở ví dụ slide?
+  3. Ngoài IP được cấp, DHCP cung cấp ba thông tin cấu hình nào?
+  4. ISP có khối 172.16.32.0/20 chia đều thành /22. Tính số khối con, số địa chỉ mỗi khối và liệt kê các địa chỉ mạng con.
+  5. ISP A quảng bá 172.16.32.0/20, ISP B quảng bá 172.16.40.0/22. Datagram đích 172.16.41.10 và 172.16.37.10 sẽ tới ISP nào? Giải thích.
+- Kết quả: C1 đúng DORA và mục đích, nhưng nói offer/request IP server; đã nhắc địa chỉ được đề xuất là IP riêng cấp cho client. C2 đúng UDP, 0.0.0.0→255.255.255.255, 68→67 rồi 67→68; giải đáp port theo vai trò cố định của DHCPv4 trong mô hình slide. C3 nhớ subnet mask, gateway, quên DNS, đã chữa. C4 đúng 4 khối và hai dải đầu, bước nhảy 4; nói 2^10 host khả thi và còn 6 khối; đã sửa 1024 địa chỉ, 1022 host dùng được thông thường, còn 2 khối .40.0/22 và .44.0/22. C5 chưa tự làm, yêu cầu hướng dẫn; đã giải /20 bao .32–.47, /22 bao .40–.43; đích .41.10 khớp cả hai chọn B, .37.10 chỉ khớp A. C2 đầy đủ, C1/C3/C4 thiếu ý, C5 chưa tự làm; không tự chấm C5.
+- Tiến độ 7/16 (43,75%), bước 7 học/tự kiểm/chữa xong; giữ LPM trên dải CIDR để luyện. Không có câu đang chờ.
+- Người học xác nhận hiểu C5 và yêu cầu bài khác. Bài tự soạn bổ sung: ISP A quảng bá 10.50.64.0/19, ISP B quảng bá 10.50.80.0/21; xác định dải IP mỗi prefix và ISP cho đích 10.50.83.150, 10.50.72.15. Đã làm đúng cả hai dải (10.50.64.0–10.50.95.255, 10.50.80.0–10.50.87.255) và chọn B (giải thích prefix dài hơn), A (đã nhắc chỉ khớp A). Kiểm lại thành công LPM dạng CIDR thập phân cơ bản. Không đổi 7/16 chặng; không còn câu chờ.
+
+## Bước 8
+
+- T4 tr. 70–74: đã giảng NAT chia sẻ IP WAN, ba dải private, bảng ánh xạ (IP/port LAN)↔(IP/port WAN), gói đi sửa nguồn, gói về sửa đích, ví dụ tr. 73; lợi ích tiết kiệm IP/chuyển địa chỉ hoặc ISP, tranh luận sửa trường tầng Transport và khó truy cập trực tiếp host sau NAT.
+- 5 câu tự kiểm tự soạn đã trả lời/chữa:
+  1. NAT giải quyết vấn đề chính gì và vì sao nhiều máy có thể dùng chung một IP công cộng?
+  2. Trong 10.5.1.2, 172.20.3.4, 172.40.3.4, 192.168.1.5, địa chỉ nào thuộc dải private trong slide?
+  3. Bảng NAT: LAN 192.168.1.10:4200↔WAN 198.51.100.25:51001; LAN 192.168.1.11:4200↔WAN 198.51.100.25:51002. A (192.168.1.10:4200) gửi tới server 203.0.113.8:443; nêu S và D trước/sau NAT.
+  4. Server 203.0.113.8:443 trả lời tới 198.51.100.25:51002. Nêu S/D sau NAT và lý do NAT phân biệt hai máy dù cùng port LAN 4200.
+  5. NAT sửa cả trường nào thuộc tầng Transport? Vì sao kết nối trực tiếp từ Internet vào máy bên trong thường khó nếu chưa có ánh xạ?
+- Kết quả: C1 hiểu chuyển IP nội bộ ra ngoài, thiếu tiết kiệm IP công cộng và phân biệt bằng port/bảng NAT. C2 đúng chỉ 172.40.3.4 ngoài ba dải private, ba IP còn lại thuộc dải private. C3 đúng cả bốn vị trí đi/về của máy 192.168.1.10 với WAN port 51001. C4 trả lời khác IP private, chưa nêu S/D; đã chữa lookup đích WAN 198.51.100.25:51002 → LAN 192.168.1.11:4200, S vẫn 203.0.113.8:443, phân biệt bằng WAN port. C5 nhớ có thay port nguồn/đích nhưng chưa rõ lý do khó chủ động kết nối; đã giải IP ở Network, port ở Transport, nếu không có ánh xạ đích WAN phù hợp thì NAT chưa biết chuyển gói cho host nào. Kết quả 2/5 đầy đủ, 3 thiếu ý.
+- Tiến độ 8/16 (50%), bước 8 hoàn thành học/tự kiểm/chữa. Giữ lỗi tra bảng NAT khi nhận gói, chưa kiểm lại. Không có câu đang chờ.
+
+## Bước 9
+
+- T4 tr. 75–82: đã giảng ICMP báo lỗi/echo trực tiếp trong IP, các Type/Code chính; UDP traceroute với TTL tăng dần, ICMP 11/0 từ router, 3/3 từ đích, đo RTT; IPv6 128 bit, header cơ sở cố định 40 byte, Next Header, Hop Limit, Flow Label, không có checksum và trường phân mảnh trong header cơ sở (slide diễn đạt rút gọn); tunnel IPv6 trong IPv4, địa chỉ trong và ngoài độc lập.
+- 5 câu tự kiểm tự soạn, đã phản hồi/chữa:
+  1. ICMP có chức năng gì, được mang trong đơn vị dữ liệu nào? Type/Code của Echo Request và Echo Reply?
+  2. UDP traceroute theo A→R1→R2→R3→B. TTL=2 gói bị hủy ở đâu, ICMP Type/Code? TTL tối thiểu nào đến B, nếu port UDP đích không mở thì B trả Type/Code nào?
+  3. IPv6 được phát triển vì lý do chính gì? Địa chỉ IPv4/IPv6 dài bao nhiêu bit, header cơ sở IPv6 dài bao nhiêu byte?
+  4. Trong IPv6, trường nào tương ứng TTL của IPv4? Header cơ sở IPv6 có checksum và trường phân mảnh như IPv4 không?
+  5. Tunnel A IPv6 → B đầu tunnel → vùng IPv4 → E cuối tunnel → F IPv6. Trong vùng IPv4, nêu src/dst của IPv6 datagram bên trong và IPv4 datagram bên ngoài; E làm gì?
+- Kết quả: C1 đúng chức năng và Echo Request 8/0, Reply 0/0; thiếu ICMP được mang trong IP datagram. C2 đúng R2, 11/0, TTL=4 và đích UDP 3/3. C3 đúng thiếu IPv4 public, 32/128 bit, header cơ sở IPv6 40 byte. C4 đúng Hop Limit, không có checksum/fragment fields ở header cơ sở. C5 báo không rõ, chưa tự làm; đã giải kỹ B đóng gói IPv6 A→F trong IPv4 B→E, E bỏ header ngoài rồi tiếp tục chuyển IPv6 tới F. Không chấm C5 như đã làm.
+- Hỏi về dạng thi và cần nhớ Type/Code: đối chiếu tập 4 đề tham chiếu có CK01 C19 (tr. 4, ghép ipconfig/ping/tracert/arp với công dụng) gán chính bước 9, CK01 C7 (tr. 2, IPv6 16 byte/IPv4 32 bit giao thoa bước 6). Chưa thấy câu hỏi trực tiếp mã ICMP trong tập này; ưu tiên 8/0, 0/0, 11/0, 3/3 theo ping/traceroute trong T4, chưa xác định phạm vi thi. Không đổi phân loại.
+- Tiến độ 9/16 (56,25%), bước 9 học/tự kiểm/chữa xong; chưa tự làm tunnel. Đến mốc tổng ôn 5–9, chưa thực hiện; không còn câu đang chờ.
+
+## Tổng ôn 2 — bước 5–9
+
+10 câu tự soạn bám T4 tr. 47–82, đã trả lời/chữa:
+
+1. IPv4 total length=1240, header=20 byte, TTL=3. Tính payload và TTL sau một router; trường chỉ giao thức tầng trên; các mảnh cùng datagram có cùng ID và dùng trường nào xác định vị trí?
+2. IPv4 total length=3503, header=20, MTU=1102 byte, ID=95, được phép phân mảnh, mỗi header mảnh 20. Lập bảng payload/total length/ID/MF/offset, kiểm tổng payload.
+3. Mảnh thứ ba offset=300, hai mảnh đầu có payload bằng nhau và total length mỗi mảnh bằng đúng MTU, header=20. Suy payload mỗi mảnh đầu và MTU.
+4. IP 172.18.45.190/22: số bit host, subnet mask, network, broadcast, dải host dùng được, số host.
+5. Sơ đồ LAN A—R1—R2—R3—LAN B, mỗi liên kết giữa router là một mạng IP. Đếm subnet. Với subnet cần 120 host, chọn prefix dài nhất, mask và số host sử dụng được.
+6. DORA theo thứ tự và mục đích từng bước; DHCP Discover client mới: UDP, IP/port nguồn/đích và ba thông tin DHCP cấp ngoài IP.
+7. ISP A có 10.20.64.0/18 chia đều /20: số khối, số địa chỉ mỗi khối, địa chỉ mạng các khối. Nếu A quảng bá /18 và B quảng bá 10.20.96.0/20, chọn ISP cho đích 10.20.100.5 và 10.20.90.5.
+8. NAT LAN 192.168.0.12:3500↔198.51.100.8:6001; 192.168.0.13:3500↔198.51.100.8:6002. Máy .13 gửi tới server 203.0.113.9:80: nguồn/đích trước/sau NAT. Server trả về 198.51.100.8:6001: nguồn/đích sau NAT. Vì sao NAT phân biệt được hai máy, chuyện gì nếu không có ánh xạ?
+9. ICMP được mang trong đơn vị dữ liệu nào? Type/Code ping request/reply. Traceroute UDP A→R1→R2→B: TTL=2 bị hủy ở đâu, ICMP Type/Code; TTL tối thiểu đến B, phản hồi khi cổng UDP không mở?
+10. IPv6: kích thước địa chỉ bit/byte, header cơ sở, Hop Limit/Checksum. Tunnel H→X→vùng IPv4→Y→K: cặp nguồn/đích hai datagram, Y làm gì?
+
+Chữa lượt 1: C1 đúng 1220, TTL2, Protocol, ID/offset. C2 đúng toàn bộ 4 mảnh (1080/1100×3, payload cuối 243/length263, offset 0/135/270/405, ID95, MF1/1/1/0). C3 trả lời payload1180, MTU1200; đúng tổng payload trước mảnh 3=300×8=2400 byte, mỗi mảnh đầu 1200 byte, MTU1220. Đã chữa offset chỉ tính payload. C4 đúng cả 6 ý (10 bit host, 255.255.252.0, network 172.18.44.0, broadcast 172.18.47.255, host .44.1–.47.254, 1022). C5 đúng 4 subnet và /25, mask 255.255.255.128, 126 host. C6 đúng DORA, UDP, IP/port, mask/gateway/DNS; nhắc rõ Offer đề xuất IP cho client, Request yêu cầu sử dụng IP được đề xuất. 5/6 câu đúng, C3 sai. Người học yêu cầu chữa trước rồi tự làm tiếp C7–10, chưa đưa đáp án các câu này.
+
+Chữa lượt 2: C7 đúng 4 khối, 4096 địa chỉ/khối, hai dải đầu và LPM B/A; thiếu hai địa chỉ mạng còn lại, nhầm tên octet (bước nhảy 16 ở octet thứ 3), đã ghi đủ .64/.80/.96/.112 /20. C8 đúng IP nguồn trước/sau chiều đi, IP nguồn/đích chiều về và lý do port WAN khác nhau; thiếu port và đích chiều đi, không nêu tình huống thiếu ánh xạ. Đã bổ sung .13:3500→198.51.100.8:6002, đích 203.0.113.9:80; chiều về 203.0.113.9:80→192.168.0.12:3500; nếu chưa có ánh xạ phù hợp thì NAT chưa biết host đích. C9 quên ICMP được mang trong IP datagram, các mã Ping 8/0,0/0, R2/11/0, TTL=3, 3/3 đều đúng. C10 đúng 128 bit/16 byte, 40 byte, Hop Limit, không checksum; đúng outer X→Y, inner H→K và Y khôi phục IPv6, đã nhắc gỡ IPv4 Header.
+
+Tổng kết 6/10 đúng đầy đủ, 3 thiếu ý (C7/C8/C9), 1 sai (C3), đã chữa. Không có câu đang chờ. Tổng ôn hoàn thành, không tăng số chặng; Ch4 hiện 9/16 (56,25%).

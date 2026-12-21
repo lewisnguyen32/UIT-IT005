@@ -1,0 +1,225 @@
+===== PDF PAGE 1 =====
+ĐẠI HỌC QUỐC GIA THÀNH PHỐ HỒ CHÍ MINH
+TRƯỜNG ĐẠI HỌC CÔNG NGHỆ THÔNG TIN
+CHƯƠNG 5
+TẦNG LIÊN KẾT VÀ MẠNG CỤC BỘ 
+NHẬP MÔN MẠNG MÁY TÍNH
+1
+
+===== PDF PAGE 2 =====
+Computer Networking: 
+A Top-Down Approach 
+8th edition 
+Jim Kurose, Keith Ross
+Pearson, 2020
+A note on the use of these PowerPoint slides:
+We’re making these slides freely available to all (faculty, students, 
+readers). They’re in PowerPoint form so you see the animations; 
+and can add, modify, and delete slides  (including this one) and 
+slide content to suit your needs. They obviously represent a lot of 
+work on our part. In return for use, we only ask the following:
+▪ If you use these slides (e.g., in a class) that you mention their 
+source (after all, we’d like people to use our book!)
+▪ If you post any slides on a www site, that you note that they 
+are adapted from (or perhaps identical to) our slides, and note 
+our copyright of this material.
+For a revision history, see the slide note for this page. 
+Thanks and enjoy!  JFK/KWR
+     All material copyright 1996-2020
+     J.F Kurose and K.W. Ross, All Rights Reserved
+2
+
+===== PDF PAGE 3 =====
+Tầng
+ liên kết
+, 
+LAN: 
+nội
+ dung 
+chính
+Giới thiệu
+▪ Phát hiện lỗi, sửa lỗi
+▪ Các giao thức đa truy cập
+▪ Mạng LAN
+• Địa chỉ MAC, ARP
+• Ethernet
+• Switch
+• VLAN
+▪ Ngữ cảnh của một yêu cầu dịch 
+vụ web
+3
+
+===== PDF PAGE 4 =====
+Tầng
+ liên kết: giới thiệu
+Các thuật ngữ:
+▪ Host và router: các nút (node)
+▪ Liên kết (links): Các kênh liên lạc  
+kết nối các nút lân cận với nhau. 
+• Kết nối có dây
+• Kết nối không dây 
+• LANs
+▪ Gói tin thuộc lớp 2: frame hoặc 
+“encapsulate datagram”
+mạng điện thoại di động
+mạng doanh nghiệp
+ISP – nhà 
+cung cấp kết 
+nối mạng
+trung tâm 
+dữ liệu
+lớp liên kết có nhiệm vụ chuyển datagram
+từ một nút đến một nút liền kề vật lý qua 
+một đường liên kết
+4
+
+===== PDF PAGE 5 =====
+Tầng
+ liên kết: ngữ cảnh
+ hoạt
+ động
+▪ Datagram được truyền bởi 
+các giao thức liên kết khác 
+nhau qua các liên kết khác 
+nhau:
+• ví dụ: Đoạn đầu liên kết qua 
+WiFi, đoạn tiếp theo liên kết 
+qua Ethernet 
+▪ Mỗi giao thức liên kết có thể
+cung cấp nhiều dịch vụ khác 
+nhau
+• ví dụ: một giao thức liên kết có 
+thể cung cấp dịch vụ truyền dữ 
+liệu tin cậy hoặc dịch vụ truyền 
+không tin cậy
+Tương tự như hệ thống giao 
+thông vận tải:
+▪ Chuyến đi từ Princeton đến 
+Lausanne có thể sử dụng các 
+phương tiện:
+• xe limo: Princeton đến JFK
+• máy bay: JFK đến Geneva
+• xe lửa: Geneva đến Lausanne
+▪ Khách du lịch = datagram
+▪ Các đoạn vận chuyển = liên kết 
+truyền thông
+▪ Cách thức vận chuyển = giao 
+thức lớp liên kết
+▪ Đại lý du lịch = các thuật toán 
+định tuyến
+5
+
+===== PDF PAGE 6 =====
+Tầng
+ liên kết: 
+ các
+ dịch vụ
+▪ Framing, Truy cập kênh. đóng gói 
+datagram vào frame, thêm header và trailer
+▪ Các liên kết truy cập : 
+• Truy cập kênh truyền (chọn kênh) nếu là môi 
+trường dùng chung.
+• Địa chỉ “MAC” trong header của frame được 
+dùng để xác định nguồn gửi, đích tới ( khác 
+với địa chỉ IP!)
+▪ Truyền tin cậy giữa các nút liền kề
+• chúng ta đã biết làm thế nào để làm điều 
+này!
+• hiếm khi được sử dụng trên các liên kết có 
+lỗi bit thấp
+• liên kết không dây: tỷ lệ lỗi cao
+• Hỏi: tại sao cần cả độ tin cậy ở cấp độ 
+liên kết và ở cấp độ end-to-end?
+…
+…
+6
+
+===== PDF PAGE 7 =====
+Tầng
+ liên kết: 
+ Các
+ dịch vụ (t
+iếp
+ theo
+)
+▪ Kiểm soát lưu lượng:
+• tạo sự đồng bộ giữa các nút gửi và nút
+nhận liền kề
+▪ Phát hiện lỗi:
+• lỗi do suy giảm tín hiệu, nhiễu.
+• Bên nhận phát hiện lỗi; quá trình truyền 
+lại tín hiệu hoặc bỏ dữ liệu
+▪ Sửa lỗi:
+• Bên nhận xác định lỗi và sửa (các) bit lỗi 
+mà không cần truyền lại
+▪ Truyền bán song công và song công :
+• với truyền bán song công , các nút ở cả 
+hai đầu của liên kết đều có thể truyền 
+nhưng không đồng thời
+…
+…
+7
+
+===== PDF PAGE 8 =====
+bộ điều khiển
+Vật lý 
+Tầng
+ liên kết được triển khai ở đâu?
+▪ Trong mỗi host
+▪ Lớp liên kết được triển khai trong 
+card mạng (NIC) hoặc trên các chip
+• Ethernet, card WiFi hoặc chip
+• Triển khai trong liên kết, lớp vật lý
+▪ Gắn vào các bus hệ thống của host
+▪ Hoặc tổ hợp của hardware, 
+software, firmware
+CPU Bộ nhớ
+xe buýt chủ 
+nhà
+(ví dụ: PCI)
+giao diện mạng
+ứng dụng
+chuyên chở
+mạng
+liên kết
+liên kết
+Vật lý
+8
+
+===== PDF PAGE 9 =====
+liên kết h
+ bộ điều khiển
+Vật lý
+ký ức CPU
+G
+iao diện giao tiếp
+bộ điều khiển
+Vật lý
+CPU ký ức
+ứng dụng
+chuyên chở
+mạng
+liên kết
+liên kết
+Vật lý
+Bên gửi:
+▪ Đóng gói datagram vào frame
+▪ Thêm các bit kiểm tra lỗi, truyền 
+dữ liệu đáng tin cậy, kiểm soát 
+luồng, v.v.
+Bên nhận:
+▪ Tìm lỗi, truyền dữ liệu đáng tin 
+cậy, kiểm soát luồng, v.v.
+▪ Trích xuất datagram và chuyển 
+lên lớp trên (lớp network)
+gói dữ liệu
+gói dữ liệu
+liên kết h
+ gói dữ liệu
+ứng dụng
+chuyên chở
+mạng
+liên kết
+liên kết
+Vật lý
+9

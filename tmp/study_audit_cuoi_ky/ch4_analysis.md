@@ -1,6 +1,6 @@
 # Chương 4 – Tầng Network
 
-Bản đối chiếu lý thuyết được lập trước khi nhận bốn đề tham chiếu. Phân bố câu hỏi và ưu tiên luyện mới xem [kế hoạch cuối kỳ](<../../output/Cuối kỳ/KE_HOACH_ON_CUOI_KY.md>) và [hồ sơ nguồn](../../memory/nguon-va-pham-vi-cuoi-ky.md).
+Bản đối chiếu T4 đầy đủ được lập trước khi nhận bốn đề tham chiếu và các PDF LMS bổ sung. Phạm vi học đang dùng từ 21/12/2026, ký hiệu `*`/`**`, thời lượng và phần bổ sung classful xem [thứ tự học](<../../output/Cuối kỳ/THU_TU_HOC_CUOI_KY.md>), [kế hoạch cuối kỳ](<../../output/Cuối kỳ/KE_HOACH_ON_CUOI_KY.md>) và [hồ sơ nguồn](../../memory/nguon-va-pham-vi-cuoi-ky.md). Nội dung dưới đây là bản tra slide T4 đầy đủ.
 
 ## 1. Nguồn và căn cứ
 
