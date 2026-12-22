@@ -160,12 +160,46 @@ Chữa lượt 2: C7 đúng 4 khối, 4096 địa chỉ/khối, hai dải đầu
 
 Tổng kết 6/10 đúng đầy đủ, 3 thiếu ý (C7/C8/C9), 1 sai (C3), đã chữa. Không có câu đang chờ. Tổng ôn hoàn thành, không tăng số chặng; Ch4 hiện 9/16 (56,25%).
 
-## Bước 10
+## Bước 10 — cập nhật 22/12/2026
 
 - T4 tr. 83–97: đã giảng định tuyến và Link-State, mỗi router biết đồ thị/chi phí nhờ quảng bá trạng thái liên kết và tự tính đường ngắn nhất; LS toàn cục, DV trao đổi với láng giềng. Dijkstra: N', D(v), p(v), c(a,b); khởi tạo từ nguồn, mỗi vòng chọn D nhỏ nhất ngoài N', cập nhật láng giềng bằng min(D(v), D(w)+c(w,v)) và p(v) nếu giảm, xử lý cùng chi phí chọn theo giả thiết; truy ngược p(v) dựng cây, lấy cạnh đầu từ nguồn làm next hop. Ví dụ bảng/đồ thị T4 tr. 93–94 từ u, thứ tự u,x,y,v,w,z; bảng chuyển tiếp theo next hop. Tóm tắt O(n²) cách cơ bản và dao động khi cost phụ thuộc lưu lượng (tr. 96–97). Dijkstra có 9 lượt câu gán chính trong 4 đề, CK01 C32–34 và CK02 C23–25 gồm khởi tạo, cây và bảng chuyển tiếp.
-- Đã đặt 4 câu tự kiểm tự soạn, **chưa trả lời/chữa**. Đồ thị chung C2–4, nguồn A, các liên kết hai chiều (cost): AB=5, AC=2, AD=4, BC=1, BE=3, CD=6, CF=9, DE=1, DF=4, EF=2.
+- 4 câu tự kiểm tự soạn (đồ thị chung C2–4, nguồn A, các liên kết hai chiều: AB=5, AC=2, AD=4, BC=1, BE=3, CD=6, CF=9, DE=1, DF=4, EF=2):
   1. Với Link-State, mỗi router biết thông tin gì, nhận thông tin bằng cách nào, dùng Dijkstra để tính gì?
   2. Khởi tạo N' và các cặp (D(v),p(v)) của B,C,D,E,F từ A.
   3. Lập bảng Dijkstra từng vòng từ A, ghi N' và các cặp (D,p) của các nút chưa chốt.
   4. Đường đi và chi phí từ A đến E,F; liệt kê các cạnh cây đường chi phí thấp nhất và bảng chuyển tiếp của A (đích, next hop, cost) tới B,C,D,E,F.
-- Tiến độ chính 6/11 (54,55%) do bước 10 mới giảng; tự kiểm/chữa rồi học bước 11** (Distance Vector/Bellman–Ford).
+- Kết quả: **C1 đã trả lời và chữa** — đúng ý cốt lõi (biết chi phí toàn mạng, dùng Dijkstra tìm đường đi chi phí thấp nhất); thiếu cơ chế nhận thông tin qua *link-state broadcast* (quảng bá trạng thái liên kết), bổ sung thêm biết cả cấu trúc đồ thị mạng và tính từ nguồn đến tất cả các nút khác để lập bảng chuyển tiếp. **C2–4: người học xác nhận đã học phần tìm đường đi ngắn nhất và yêu cầu bỏ qua, chưa trả lời/chữa** (giữ câu để luyện dạng bảng/cây/next hop theo đề tham chiếu nếu cần).
+- Tiến độ chính Ch4 giữ nguyên **6/11 (54,55%)** (chưa tính hoàn thành tự kiểm đủ bước 10 do bỏ qua C2–4); không còn câu đang chờ ở bước 10.
+
+## Bước 11** — tạm bỏ qua 22/12/2026
+
+- Người học yêu cầu **tạm bỏ qua Distance Vector và Bellman–Ford**, nhắc học lại sau khi hoàn thành hết các bước quan trọng. Chưa giảng/tự kiểm.
+
+## Bước 12 — 22/12/2026
+
+- T4 tr. 119–128: đã giảng nhu cầu mở rộng và hệ thống tự quản AS (intra-AS nội miền, inter-AS liên miền, gateway router); liệt kê giao thức nội miền (RIP, EIGRP, OSPF); giao thức RIP (DV, metric số hop tối đa 15, vô hạn = 16 hop, quảng cáo định kỳ 30 giây gồm tối đa 25 subnet, cập nhật bảng theo `hop qua hàng xóm + 1`, ví dụ bảng D nhận quảng cáo từ A cập nhật đích z từ B/7 thành A/5; timeout 180 giây phát hiện liên kết/hàng xóm chết và poison reverse).
+- 3 câu tự kiểm tự soạn đã trả lời và chữa (23/12/2026):
+  1. Phân biệt định tuyến intra-AS và inter-AS; vai trò và vị trí của router cổng (gateway router).
+  2. Nêu 4 thông số/đặc điểm của RIP: thuật toán nền, metric & giới hạn hop/vô hạn, chu kỳ quảng cáo, và thời gian xác định hàng xóm chết.
+  3. Cập nhật bảng định tuyến RIP của `R1` (hiện có `Net1: R3/3`, `Net2: --/1`, `Net3: R3/6`) khi nhận quảng cáo từ hàng xóm `R2` (`Net1: 2`, `Net2: 1`, `Net3: 3`, `Net4: 2`) và giải thích ngắn từng dòng.
+- Kết quả: C1 đúng đầy đủ ý chính (bổ sung cùng AS chạy chung giao thức nội miền). C2 đúng 3/4 ý (hop/15/16, 30s, 180s), ý 1 mô tả đúng nguyên lý nhưng thiếu tên **Distance Vector**. C3 đúng 3/4 dòng (`Net1` giữ `R3/3`, `Net2` giữ `--/1`, `Net3` đổi `R2/4`), sót dòng đích mới `Net4` (thêm `R2/3`); đã chữa. (1/3 đầy đủ, 2/3 thiếu ý nhỏ.)
+- Tiến độ chính Ch4 đạt **7/11 (63,64%)** (lịch sử 10/16 = 62,5%); không còn câu đang chờ.
+
+## Bước 13 — 23/12/2026
+
+- T4 tr. 129–133 (và nhận diện tên BGP ở LMS5_5 tr. 6): đã giảng OSPF (nội miền, chuẩn mở, Link-State/Dijkstra, gói tin chạy trực tiếp trên IP thay vì TCP/UDP, chi phí linh hoạt như băng thông/độ trễ, có xác thực bảo mật) và OSPF phân cấp 2 cấp (local area, backbone; giới hạn phạm vi flood, router ranh giới khu vực tóm tắt khoảng cách, router ranh giới nối AS khác). Giới thiệu BGP ở mức nhận diện (liên miền, nối các AS, quảng bá khả năng tiếp cận và ưu tiên chính sách); chi tiết eBGP/iBGP và chính sách chuyên sâu ghi nhận đọc thêm (`*`). So sánh RIP, OSPF, BGP và lý do intra-AS (ưu tiên hiệu suất) khác inter-AS (ưu tiên chính sách).
+- 3 câu tự kiểm tự soạn đã trả lời và chữa (23/12/2026):
+  1. Nêu 4 đặc điểm của OSPF: phạm vi (nội/liên miền), thuật toán nền, chạy trên giao thức nào (IP/TCP/UDP), và chi phí (metric).
+  2. OSPF phân cấp gồm mấy cấp (kể tên) và lợi ích của việc phân cấp so với flood toàn AS?
+  3. Phân biệt nhanh RIP, OSPF và BGP theo phạm vi (nội/liên miền) và tiêu chí ưu tiên (hiệu suất hay chính sách).
+- Kết quả lượt 1 (1/3 đầy đủ, 2/3 còn sai/thiếu): C1 đúng nội miền và chạy trực tiếp trên IP; nhầm thuật toán sang Distance Vector (đúng: **Link-State / Dijkstra**) và chưa nhớ metric (đúng: linh hoạt theo băng thông, độ trễ...). C2 đúng đầy đủ 2 cấp (local area, backbone) và lợi ích tránh quá tải băng thông/tài nguyên khi flood toàn AS. C3 đúng RIP/OSPF nội miền và BGP liên miền; nhầm lý do ưu tiên chính sách theo số lượng router/AS (đúng theo T4 tr. 133: nội miền cùng 1 nhà quản trị nên tối ưu hiệu suất; liên miền nhiều tổ chức nên kiểm soát ai đi qua mạng mình → chính sách quan trọng hơn hiệu suất).
+- Bộ luyện thêm **7 câu trắc nghiệm** (4 câu nguồn đề tham chiếu + 3 câu tự soạn) củng cố Bước 12–13 đã trả lời và chữa (23/12/2026):
+  - Câu 1 (Nguồn đề `CK02 C6`, tr. 2): ghép cặp đúng RIP/OSPF với thuật toán.
+  - Câu 2 (Nguồn đề `CK03 C30`, tr. 5): thuật toán tìm đường của RIP.
+  - Câu 3 (Nguồn đề `CK04 C17`, tr. 3): đồ thị A–E (`AB=2, AC=3, BC=2, BD=4, CD=1, CE=5, DE=2`), đường ngắn nhất A→E theo OSPF.
+  - Câu 4 (Nguồn đề `CK04 C18`, tr. 3): cùng đồ thị A–E, đường ngắn nhất A→E theo RIP (chi phí các liên kết bằng nhau).
+  - Câu 5 (Tự soạn): tầng/giao thức mang gói tin OSPF và tính năng bảo mật (T4 tr. 129).
+  - Câu 6 (Tự soạn): vai trò router ranh giới khu vực trong OSPF phân cấp (T4 tr. 130).
+  - Câu 7 (Tự soạn): lý do định tuyến inter-AS (BGP) khác intra-AS (RIP/OSPF) về chính sách và hiệu suất (T4 tr. 133).
+- Kết quả lượt 2: **7/7 đúng hoàn toàn** (`1A, 2A, 3A, 4A, 5B, 6C, 7B`), đã khắc phục tốt phần phân biệt RIP (DV, số hop) vs OSPF (Link-State/Dijkstra, chi phí cạnh, chạy trên IP) và lý do chính sách ở inter-AS.
+- Tiến độ chính Ch4 đạt **8/11 (72,73%)** (lịch sử 11/16 = 68,75%); đã đi hết lượt học chính Chương 4 (bỏ qua 14\*–16\*, tạm hoãn 11\*\*), không còn câu đang chờ. Sẵn sàng tổng ôn Chương 4 hoặc chuyển sang **Chương 5 (bước 17)**.
