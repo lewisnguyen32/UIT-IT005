@@ -92,7 +92,14 @@ Mốc ôn hoàn thành, không tăng số chặng; Ch4 hiện 4/16 (25%). Không
   5. Một subnet IPv4 thông thường cần tối thiểu 50 host. Hỏi prefix dài nhất đáp ứng, mask và số host dùng được.
 - Kết quả: C1 đúng 32 bit/interface/200=11001000, mask /20=255.255.240.0 và 20 bit mạng; nhầm 8 bit host, đúng 12. C2 đúng mask 255.255.255.224, network .64, broadcast .95, host .65–.94, 30 host. C3 đúng mask 255.255.248.0, net 10.20.32.0, broadcast 10.20.39.255, chỉ 10.20.39.254 cùng subnet. C4 đoán 2, đúng 3 gồm hai LAN và liên kết R1–R2; đã chữa. C5 đúng /26, 255.255.255.192, 62 host. 3/5 đầy đủ, 1 thiếu ý, 1 sai.
 - Tiến độ 6/16 (37,5%), bước 6 hoàn thành học/tự kiểm/chữa. Chưa kiểm lại số bit host và đếm subnet; không có câu đang chờ.
-- Cập nhật 21/12/2026: đã nhận LMS4_SUBNET tr. 4–14, LMS4_SUBNET_BT tr. 4–12 và sơ đồ Ch4. Phần T4 cũ đã được học và kiểm lại; phần mới về classful A/B/C, loopback, multicast lớp D, network/subnet/host ID, mượn bit (2^s subnet, 2^h−2 host), chọn mask đồng thời theo số subnet/host và chia cấp tiếp **chưa học, chưa có tự kiểm**. Học và chữa phần bổ sung trước bước 10, giữ nguyên lịch sử kết quả bước 6 cũ.
+- Cập nhật 21/12/2026, phần bổ sung: đã giảng theo LMS4_SUBNET tr. 4–14, LMS4_SUBNET_BT tr. 4–12 và sơ đồ Ch4: classful A/B/C/D và loopback, default mask và ưu tiên prefix đã cho, network/subnet/host ID, mượn s bit (2^s subnet, 2^h−2 host, h≥2 theo slide), chọn đồng thời đủ subnet và host, có thể có nhiều mask hợp lệ, và chia cấp tiếp. Ví dụ trong LMS: 211.77.20.0 cho ≥7 subnet/≥25 host, 166.113.0.0 cho ≥15 subnet/≥450 host. Ví dụ tự soạn chia tiếp 211.77.20.64/27 thành hai /28.
+- Đã đặt 5 câu tự kiểm tự soạn, **người học yêu cầu bỏ qua, chưa trả lời/chữa** (đã nhận ra cách chia tương tự CIDR ở bước 7, giữ câu để ôn nếu cần):
+  1. Xác định lớp và prefix mặc định (nếu có) của 23.17.2.9, 165.30.10.7, 201.17.5.3, IP có octet đầu nhị phân 11100101; cho biết 127.0.0.1 dùng để làm gì.
+  2. Mạng 192.168.40.0 lớp C cần ít nhất 5 subnet, mỗi subnet ít nhất 26 host dùng được. Tính số bit mượn nhỏ nhất, số bit host còn lại, prefix/mask mới, số subnet, số host dùng được mỗi subnet, network/broadcast của subnet thứ 3 (đếm từ 1).
+  3. Mạng 172.20.0.0 lớp B cần ít nhất 20 subnet, mỗi subnet ít nhất 500 host dùng được. Tìm tất cả số bit có thể mượn. Nếu mượn ít nhất thì mask mới, số subnet và số host mỗi subnet là bao nhiêu?
+  4. IP 10.35.20.7/12. Xác định lớp và prefix mặc định; bao nhiêu bit mượn và bit host; network và broadcast của subnet hiện tại.
+  5. Chia 192.168.80.128/27 thành 4 subnet bằng nhau. Tìm số bit mượn thêm, prefix mới, 4 địa chỉ mạng và số host dùng được mỗi subnet.
+- Tiến độ chính Ch4 vẫn 6/11 (54,55%); chuyển bước 10 theo yêu cầu, không còn câu đang chờ ở bước 6. Giữ nguyên lịch sử 9/16 chặng đã hoàn thành theo nguồn cũ.
 
 ## Bước 7
 
@@ -152,3 +159,13 @@ Chữa lượt 1: C1 đúng 1220, TTL2, Protocol, ID/offset. C2 đúng toàn b�
 Chữa lượt 2: C7 đúng 4 khối, 4096 địa chỉ/khối, hai dải đầu và LPM B/A; thiếu hai địa chỉ mạng còn lại, nhầm tên octet (bước nhảy 16 ở octet thứ 3), đã ghi đủ .64/.80/.96/.112 /20. C8 đúng IP nguồn trước/sau chiều đi, IP nguồn/đích chiều về và lý do port WAN khác nhau; thiếu port và đích chiều đi, không nêu tình huống thiếu ánh xạ. Đã bổ sung .13:3500→198.51.100.8:6002, đích 203.0.113.9:80; chiều về 203.0.113.9:80→192.168.0.12:3500; nếu chưa có ánh xạ phù hợp thì NAT chưa biết host đích. C9 quên ICMP được mang trong IP datagram, các mã Ping 8/0,0/0, R2/11/0, TTL=3, 3/3 đều đúng. C10 đúng 128 bit/16 byte, 40 byte, Hop Limit, không checksum; đúng outer X→Y, inner H→K và Y khôi phục IPv6, đã nhắc gỡ IPv4 Header.
 
 Tổng kết 6/10 đúng đầy đủ, 3 thiếu ý (C7/C8/C9), 1 sai (C3), đã chữa. Không có câu đang chờ. Tổng ôn hoàn thành, không tăng số chặng; Ch4 hiện 9/16 (56,25%).
+
+## Bước 10
+
+- T4 tr. 83–97: đã giảng định tuyến và Link-State, mỗi router biết đồ thị/chi phí nhờ quảng bá trạng thái liên kết và tự tính đường ngắn nhất; LS toàn cục, DV trao đổi với láng giềng. Dijkstra: N', D(v), p(v), c(a,b); khởi tạo từ nguồn, mỗi vòng chọn D nhỏ nhất ngoài N', cập nhật láng giềng bằng min(D(v), D(w)+c(w,v)) và p(v) nếu giảm, xử lý cùng chi phí chọn theo giả thiết; truy ngược p(v) dựng cây, lấy cạnh đầu từ nguồn làm next hop. Ví dụ bảng/đồ thị T4 tr. 93–94 từ u, thứ tự u,x,y,v,w,z; bảng chuyển tiếp theo next hop. Tóm tắt O(n²) cách cơ bản và dao động khi cost phụ thuộc lưu lượng (tr. 96–97). Dijkstra có 9 lượt câu gán chính trong 4 đề, CK01 C32–34 và CK02 C23–25 gồm khởi tạo, cây và bảng chuyển tiếp.
+- Đã đặt 4 câu tự kiểm tự soạn, **chưa trả lời/chữa**. Đồ thị chung C2–4, nguồn A, các liên kết hai chiều (cost): AB=5, AC=2, AD=4, BC=1, BE=3, CD=6, CF=9, DE=1, DF=4, EF=2.
+  1. Với Link-State, mỗi router biết thông tin gì, nhận thông tin bằng cách nào, dùng Dijkstra để tính gì?
+  2. Khởi tạo N' và các cặp (D(v),p(v)) của B,C,D,E,F từ A.
+  3. Lập bảng Dijkstra từng vòng từ A, ghi N' và các cặp (D,p) của các nút chưa chốt.
+  4. Đường đi và chi phí từ A đến E,F; liệt kê các cạnh cây đường chi phí thấp nhất và bảng chuyển tiếp của A (đích, next hop, cost) tới B,C,D,E,F.
+- Tiến độ chính 6/11 (54,55%) do bước 10 mới giảng; tự kiểm/chữa rồi học bước 11** (Distance Vector/Bellman–Ford).
