@@ -203,3 +203,8 @@ Tổng kết 6/10 đúng đầy đủ, 3 thiếu ý (C7/C8/C9), 1 sai (C3), đã
   - Câu 7 (Tự soạn): lý do định tuyến inter-AS (BGP) khác intra-AS (RIP/OSPF) về chính sách và hiệu suất (T4 tr. 133).
 - Kết quả lượt 2: **7/7 đúng hoàn toàn** (`1A, 2A, 3A, 4A, 5B, 6C, 7B`), đã khắc phục tốt phần phân biệt RIP (DV, số hop) vs OSPF (Link-State/Dijkstra, chi phí cạnh, chạy trên IP) và lý do chính sách ở inter-AS.
 - Tiến độ chính Ch4 đạt **8/11 (72,73%)** (lịch sử 11/16 = 68,75%); đã đi hết lượt học chính Chương 4 (bỏ qua 14\*–16\*, tạm hoãn 11\*\*), không còn câu đang chờ. Sẵn sàng tổng ôn Chương 4 hoặc chuyển sang **Chương 5 (bước 17)**.
+
+## Cập nhật cách tính tiến độ — 24/12/2026
+
+- Người học yêu cầu **tính bước 6 và 10 đã xong**. 5 câu bổ sung bước 6 và C2–4 bước 10 vẫn chưa trả lời/chữa, giữ để ôn khi cần; chưa xác nhận thành thạo.
+- Tiến độ chính Ch4 đạt **10/11 (90,91%)** (lịch sử 12/16 = 75%); còn bước 11\*\* tạm hoãn.
