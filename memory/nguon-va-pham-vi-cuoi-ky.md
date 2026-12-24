@@ -2,7 +2,7 @@
 
 Ngày 18/12/2026 đã nhận T4–T5. Ngày 21/12/2026 người học bổ sung các mục LMS, sơ đồ Ch4–5, hai PDF chia mạng con và sáu file PDF Ch5 từ LMS (một file trùng). Các mốc dưới đây tính từ đầu PDF. Phạm vi thi được xác định trước hết theo giới hạn ôn tập nhận ngày 24/12/2026 ngay dưới đây; các nguồn còn lại dùng để học nội dung.
 
-**Cấu trúc đề thi do người học cung cấp ngày 24/12/2026:** 40 câu, 75 phút; Ch1–3 có 10–15 câu, Ch4–5 có 25–30 câu. Thông tin này không đổi thống kê 161 lượt của bốn đề tham chiếu. Đề CK05 có phân bố khác (xem dưới).
+**Cấu trúc đề thi chuẩn, người học chốt ngày 24/12/2026:** 40 câu, 75 phút; Ch1–3 có 10–15 câu, Ch4–5 có 25–30 câu. Thông tin này không đổi thống kê 161 lượt của bốn đề tham chiếu. Đề CK05 có phân bố khác (xem dưới) nhưng không thay cấu trúc này.
 
 ## Giới hạn ôn tập được thầy cô xác nhận
 
@@ -53,7 +53,7 @@ Mỗi câu gán một chương chính, thống kê riêng, không cộng vào 16
 | Ch5 – switch (bước 27) | 15 | 1 |
 | **Tổng** | Ch1: 1, Ch2: 4, Ch3: 18, Ch4: 13, Ch5: 4 | **40** |
 
-- **Lệch cần nhớ:** CK05 có 23/40 câu (57,5%) thuộc Ch1–3, trong khi cấu trúc người học cung cấp là 10–15 câu Ch1–3 và 25–30 câu Ch4–5. Giữ cả hai, không tự kết luận bên nào đúng với đề thật.
+- **Không dùng phân bố chương của CK05 để chia thời gian:** CK05 có 23/40 câu (57,5%) thuộc Ch1–3, trong khi cấu trúc chuẩn người học đã chốt là 10–15 câu Ch1–3 và 25–30 câu Ch4–5. Theo cấu trúc chuẩn; CK05 dùng để nhận diện dạng bài và luyện đề.
 - **Câu cần làm rõ khi chữa:** C5 có thể có hơn một phương án đúng; C12 số lớp phụ thuộc mô hình 4 hay 5 tầng; C13 không có phương án khớp quy ước 2^s của LMS4_SUBNET tr. 10, phải xét quy ước “usable” cũ; C22 dùng đúng danh sách chi phí in trong đề, không suy cạnh từ hình; C30 phương án B ghi “địa chỉ” của server, trong khi CK01 C20 ghi “tên miền”, cần đọc kỹ cách dùng từ.
 - **Câu trùng hoặc gần trùng với đề đã có:** C28 với CK01 C1, C18 với CK03 C9, C15 với CK03 C18, C11 với CK03 C11 (cùng câu hỏi); C30 với CK01 C20 (khác chữ ở phương án B); C13 với CK01 C13 (cùng câu dẫn, khác phương án); C38–40 với CK01 C28–30 và CK02 C26–28 (cùng dạng đồ thị Reno). C9 và C17 đã gặp trong E02 giữa kỳ. Đây là đối chiếu nhanh, chưa phải danh sách đầy đủ.
 

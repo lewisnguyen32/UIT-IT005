@@ -2,7 +2,7 @@
 
 > **Cập nhật 24/12/2026 – căn cứ ưu tiên số một:** [đề tham khảo CK05](<../../Cuối kỳ/CK-ThamKhao.pdf>) và [giới hạn ôn tập](<../../Cuối kỳ/IT005 - Giới hạn ôn tập cuối kỳ.jpg>), người học cho biết đã được thầy cô xác nhận. [Bảng phạm vi và phân loại câu](../../memory/nguon-va-pham-vi-cuoi-ky.md#giới-hạn-ôn-tập-được-thầy-cô-xác-nhận). CK05 thống kê riêng ở mục 1a; các bảng 161 lượt bên dưới vẫn chỉ gồm CK01–CK04.
 
-Người học cung cấp bốn PDF đề cuối kỳ và cho biết chưa rõ năm/tính chính thức (CK01–CK04). Dùng chúng để nhận diện dạng bài và chọn câu luyện. Cập nhật ngày 21/12/2026 theo các bài và sơ đồ LMS, hai PDF chia mạng con Ch4 và các PDF LMS Ch5. Ưu tiên T4 cùng phần subnet LMS ở Ch4 và bộ PDF LMS Ch5; tra T5 bản đầy đủ khi cần. Xem [hồ sơ nguồn và phạm vi](../../memory/nguon-va-pham-vi-cuoi-ky.md). Cấu trúc đề người học cung cấp ngày 24/12/2026: **40 câu, 75 phút; Ch1–3 10–15 câu, Ch4–5 25–30 câu**.
+Người học cung cấp bốn PDF đề cuối kỳ và cho biết chưa rõ năm/tính chính thức (CK01–CK04). Dùng chúng để nhận diện dạng bài và chọn câu luyện. Cập nhật ngày 21/12/2026 theo các bài và sơ đồ LMS, hai PDF chia mạng con Ch4 và các PDF LMS Ch5. Ưu tiên T4 cùng phần subnet LMS ở Ch4 và bộ PDF LMS Ch5; tra T5 bản đầy đủ khi cần. Xem [hồ sơ nguồn và phạm vi](../../memory/nguon-va-pham-vi-cuoi-ky.md). Cấu trúc đề chuẩn người học chốt ngày 24/12/2026: **40 câu, 75 phút; Ch1–3 10–15 câu, Ch4–5 25–30 câu**.
 
 - **`*` = kiến thức tham khảo / đọc thêm / không thi theo phạm vi ôn hiện tại.** Dấu sau số bước áp dụng cả bước, dấu sau tên chủ đề áp dụng riêng phần đó. Bước 2\* và 4\* đã được học, giữ số bước và kết quả; bước 14\*–16\* và 29\* bỏ qua trong lượt học chính.
 - **`**` = có trên LMS nhưng chưa có câu được gán chính trong bốn đề tham chiếu.** Vẫn học và tính tiến độ: bước 11\*\*, 28\*\*. Các dấu chỉ định phạm vi/ưu tiên học; không làm thay đổi mã bước, số lượt câu hay hồ sơ đề.
@@ -31,7 +31,7 @@ CK04 ghi năm 2022–2023 trong tên bản PDF. CK01, CK02, CK03 chưa rõ năm.
 | Ch4 | 13 | 32,5% | **10 câu địa chỉ IP/subnet**, router, IP header, Dijkstra |
 | Ch5 | 4 | 10% | MAC, ARP, switch, cáp chéo |
 
-Thứ tự luyện rút ra: (1) IP/lớp/mask/subnet kể cả đổi nhị phân, (2) TCP điều khiển tắc nghẽn, (3) dịch vụ vận chuyển và mux/demux, (4) phần còn lại theo giới hạn. CK05 không có câu CSMA, VLAN, NAT, DHCP, IPv6, ICMP hay CRC, nhưng giới hạn vẫn có các mục này nên không bỏ.
+Phân bố chương ở bảng này không thay cấu trúc chuẩn (Ch1–3 10–15 câu, Ch4–5 25–30 câu). Thứ tự luyện: (1) Ch4–5 theo giới hạn, trước hết là IP/lớp/mask/subnet kể cả đổi nhị phân, (2) TCP điều khiển tắc nghẽn, (3) dịch vụ vận chuyển và mux/demux, (4) phần Ch1–3 còn lại. CK05 không có câu CSMA, VLAN, NAT, DHCP, IPv6, ICMP hay CRC, nhưng giới hạn vẫn có các mục này nên không bỏ.
 
 ## 2. Phân bố theo chương chính
 
@@ -133,7 +133,7 @@ Quỹ cơ sở 2–3 giờ/ngày. Kế hoạch mới ước tính 910 phút cho 
 - Ch4 đã đi hết lượt học chính (bước 11\*\* tạm hoãn), có thể chọn một lượt 30–45 phút làm các câu về IP/subnet/forwarding/routing, sau đó chữa các lỗi. Sau Ch5, chọn một lượt 30–45 phút về MAC/ARP, switch và kiểm lỗi. Có thể ghép các lượt vào giờ tăng cường thay vì đặt thêm ngày cố định.
 - Khi có yêu cầu luyện đề tổng hợp, dùng thời gian in trong đề làm mốc tham khảo, chọn đề chưa xem nhiều và không công bố đáp án trước khi người học làm. CK03 có cả câu tự luận và đáp án đánh dấu trên nguồn, phù hợp tra câu hỏi riêng hơn để tự luyện.
 
-Đề thi có 40 câu trong 75 phút, trung bình khoảng 1 phút 52 giây/câu; Ch1–3 chiếm 10–15 câu (25–37,5%), Ch4–5 chiếm 25–30 câu (62,5–75%). Khi luyện đề, bấm giờ 75 phút cho 40 câu và dành một lượt ôn Ch1–3 trước khi thi. CK05 lại có 23/40 câu Ch1–3, nên chuẩn bị cho cả hai khả năng. Hiện chưa có ngày thi; khi biết thì cân lại thời gian.
+Đề thi có 40 câu trong 75 phút, trung bình khoảng 1 phút 52 giây/câu; Ch1–3 chiếm 10–15 câu (25–37,5%), Ch4–5 chiếm 25–30 câu (62,5–75%). Khi luyện đề, bấm giờ 75 phút cho 40 câu và dành một lượt ôn Ch1–3 trước khi thi. Chia thời gian ôn theo cấu trúc này, không theo phân bố chương của CK05. Hiện chưa có ngày thi; khi biết thì cân lại thời gian.
 
 ## 6. Câu đề cần đọc hoặc làm rõ trước khi chữa
 

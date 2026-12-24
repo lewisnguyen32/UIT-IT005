@@ -1,6 +1,6 @@
 # Thứ tự học cuối kỳ môn Nhập môn Mạng máy tính
 
-Lộ trình cập nhật ngày 21/12/2026 theo tài liệu và sơ đồ LMS người học bổ sung, T4–T5 và bốn đề cuối kỳ tham chiếu. Quỹ học 2–3 giờ/ngày. T4 vẫn là nguồn chính cho Ch4, hai PDF chia mạng con LMS bổ sung bước 6. Với Ch5, ưu tiên các PDF LMS 5.1–5.5 và tra T5 bản đầy đủ khi cần hình hoặc chi tiết luyện đề. Nguồn, mã tệp và căn cứ phạm vi xem [hồ sơ cuối kỳ](../../memory/nguon-va-pham-vi-cuoi-ky.md). Cấu trúc đề người học cung cấp ngày 24/12/2026: 40 câu, 75 phút; Ch1–3 10–15 câu, Ch4–5 25–30 câu. CK01–CK04 chưa xác minh năm/độ chính thức. Mọi trang dưới đây là **trang PDF tính từ 1**.
+Lộ trình cập nhật ngày 21/12/2026 theo tài liệu và sơ đồ LMS người học bổ sung, T4–T5 và bốn đề cuối kỳ tham chiếu. Quỹ học 2–3 giờ/ngày. T4 vẫn là nguồn chính cho Ch4, hai PDF chia mạng con LMS bổ sung bước 6. Với Ch5, ưu tiên các PDF LMS 5.1–5.5 và tra T5 bản đầy đủ khi cần hình hoặc chi tiết luyện đề. Nguồn, mã tệp và căn cứ phạm vi xem [hồ sơ cuối kỳ](../../memory/nguon-va-pham-vi-cuoi-ky.md). Cấu trúc đề chuẩn người học chốt ngày 24/12/2026: 40 câu, 75 phút; Ch1–3 10–15 câu, Ch4–5 25–30 câu. CK01–CK04 chưa xác minh năm/độ chính thức. Mọi trang dưới đây là **trang PDF tính từ 1**.
 
 > **Cập nhật 24/12/2026:** phạm vi theo [giới hạn ôn tập và đề tham khảo CK05](../../memory/nguon-va-pham-vi-cuoi-ky.md#giới-hạn-ôn-tập-được-thầy-cô-xác-nhận), người học cho biết đã được thầy cô xác nhận. Khi có chỗ khác nhau thì theo giới hạn này. Thi 1.4–1.5, 2.1–2.4, hết Ch3 (3.1–3.6), Ch4 và 5.2–5.4 theo ghi chú. Phần Ch1–3 ở [mục 6](#6-ôn-chương-13-theo-giới-hạn-được-xác-nhận).
 
@@ -80,7 +80,7 @@ Buổi 1–3 đã đi qua, trừ bước 11\*\* chuyển xuống cuối. Giữ s
 | Sau các bước quan trọng | 11\*\* | Distance vector và Bellman–Ford | 55 | 65 phút |
 | **Tổng còn lại** | | | **345** | **385 phút** |
 
-Tổng ôn Ch4 theo phạm vi chính làm khi người học yêu cầu. Ưu tiên thực hành subnet/CIDR, bảng MAC/switch, Dijkstra, phân mảnh IP, ARP/IP/MAC, CRC theo [kế hoạch đề tham chiếu](KE_HOACH_ON_CUOI_KY.md). Ch1–3 chiếm 10–15/40 câu theo cấu trúc đã nhận và 23/40 câu trong CK05, nên cần dành buổi riêng theo mục 6, thời điểm do người học chọn.
+Tổng ôn Ch4 theo phạm vi chính làm khi người học yêu cầu. Ưu tiên thực hành subnet/CIDR, bảng MAC/switch, Dijkstra, phân mảnh IP, ARP/IP/MAC, CRC theo [kế hoạch đề tham chiếu](KE_HOACH_ON_CUOI_KY.md). Ch1–3 chiếm 10–15/40 câu theo cấu trúc chuẩn, nên cần dành buổi riêng theo mục 6 nhưng ưu tiên Ch4–5 (25–30 câu), thời điểm do người học chọn.
 
 ## 4. Lưu ý khi đọc nguồn
 
