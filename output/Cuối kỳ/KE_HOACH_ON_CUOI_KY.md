@@ -36,7 +36,7 @@ Trong tập tham chiếu, Ch4–5 chiếm 125/161 lượt (77,6%), Ch1–3 chi�
 
 Giữ [thứ tự 29 ID bước](THU_TU_HOC_CUOI_KY.md), học chính 24 bước (11 Ch4, 13 Ch5), ưu tiên thực hành các chủ đề xuất hiện nhiều hoặc đòi hỏi nhiều thao tác:
 
-- **IPv4, subnet, CIDR, địa chỉ hợp lệ** (bước 6, 39 lượt): tính mask/prefix, network/broadcast, nhận diện cùng mạng; bổ sung phân lớp A/B/C, loopback, multicast, mượn bit, chia theo đồng thời số subnet và số host theo hai PDF LMS. Trong 39 lượt đã phân loại có ít nhất 13 lượt hỏi trực tiếp hoặc cần biết quy ước classful. Phần bổ sung cần hoàn thành trước bước 10.
+- **IPv4, subnet, CIDR, địa chỉ hợp lệ** (bước 6, 39 lượt): tính mask/prefix, network/broadcast, nhận diện cùng mạng; bổ sung phân lớp A/B/C, loopback, multicast, mượn bit, chia theo đồng thời số subnet và số host theo hai PDF LMS. Trong 39 lượt đã phân loại có ít nhất 13 lượt hỏi trực tiếp hoặc cần biết quy ước classful. Phần bổ sung đã giảng ngày 21/12/2026, bỏ qua 5 câu tự kiểm; cần luyện thêm khi ôn.
 - **Switch, bảng MAC và broadcast/collision domain** (bước 27, 15 lượt): theo dõi bảng qua từng frame, chọn cổng, flood/forward/filter; phân biệt switch/router và miền quảng bá/va chạm.
 - **Dijkstra** (bước 10, 9 lượt): khởi tạo, cập nhật bảng, dựng cây, xác định chi phí/next hop, có câu tự luận CK03 C41.
 - **IPv4 header, MTU/phân mảnh** (bước 5, 8 lượt): tính payload, total length, MF, offset; đọc giả thiết hai mảnh đầu đầy MTU khi suy ngược MTU.
@@ -49,7 +49,7 @@ Giữ [thứ tự 29 ID bước](THU_TU_HOC_CUOI_KY.md), học chính 24 bước
 | Bước/phần | Bằng chứng LMS, sơ đồ và đề | Quyết định ôn |
 |---|---|---|
 | 2\*, 4\* | Người học xác nhận VC và switching fabric không có trong bài LMS; sơ đồ không nêu; 0 lượt gán chính mỗi bước | Đã học trước khi đổi phạm vi, giữ trong lịch sử, bỏ khỏi ôn tập chính. |
-| 6 | LMS4_SUBNET tr. 4–14; LMS4_SUBNET_BT tr. 4–12; sơ đồ Ch4; 39 lượt | Học bổ sung classful và chia subnet. Có ít nhất 13 lượt liên quan classful trong số 39, gồm CK01 C13/C22/C35, CK02 C16, CK03 C6/C10/C15/C19/C23/C31/C33, CK04 C2/C8. |
+| 6 | LMS4_SUBNET tr. 4–14; LMS4_SUBNET_BT tr. 4–12; sơ đồ Ch4; 39 lượt | Đã giảng bổ sung classful và chia subnet, chưa tự kiểm. Có ít nhất 13 lượt liên quan classful trong số 39, gồm CK01 C13/C22/C35, CK02 C16, CK03 C6/C10/C15/C19/C23/C31/C33, CK04 C2/C8. |
 | 11\*\* | LMS và sơ đồ nêu Distance Vector/Bellman–Ford; 0 lượt gán chính, liên quan RIP | Vẫn học, cần làm bài cập nhật vector. |
 | 12–13 | Sơ đồ nêu RIP và OSPF; CK02 C6, CK03 C30, CK04 C17–18. CK04 C17 hỏi **OSPF**, không phải BGP. | Học kỹ RIP/OSPF; mức giới thiệu AS, tên/vai trò BGP. Chi tiết BGP\* đọc thêm. |
 | 14\*–16\* | SDN/OpenFlow, quản lý mạng và thuật toán broadcast/multicast chưa có nội dung học cụ thể trong LMS/sơ đồ; 0 lượt gán chính từng bước. Mục lục trong PDF subnet chỉ là mục lục chung của T4. | Đọc thêm; tổng ôn Ch4 sau bước 13. Dải địa chỉ multicast/broadcast, DHCP/ARP broadcast vẫn thuộc các bước chính. |
@@ -111,10 +111,10 @@ Khi người học yêu cầu ôn Ch1–3, dùng [mốc kết thúc giữa kỳ]
 
 ## 5. Phân bổ thời gian
 
-Quỹ cơ sở 2–3 giờ/ngày. Kế hoạch mới ước tính 945 phút cho 24 chặng học chính, còn 665 phút (~11 giờ 05 phút) gồm bổ sung bước 6 và bước 10–13, 17–29. Không tính `*`, nghỉ và tổng ôn/luyện đề tăng cường riêng. Xem [nhịp học còn lại](THU_TU_HOC_CUOI_KY.md), chặng chỉ được tính hoàn thành sau học, tự kiểm và chữa nội dung chính. Số liệu phân bố đề vẫn là 161 lượt, trong đó 125 lượt Ch4–5.
+Quỹ cơ sở 2–3 giờ/ngày. Kế hoạch mới ước tính 945 phút cho 24 chặng học chính, tính đến 24/12/2026 còn khoảng 410 phút (6 giờ 50 phút) gồm bước 20–29 và bước 11\*\* tạm hoãn, chưa tính các câu tự kiểm đã bỏ qua ở bước 6 và 10. Không tính `*`, nghỉ và tổng ôn/luyện đề tăng cường riêng. Xem [nhịp học còn lại](THU_TU_HOC_CUOI_KY.md), chặng chỉ được tính hoàn thành sau học, tự kiểm và chữa nội dung chính. Số liệu phân bố đề vẫn là 161 lượt, trong đó 125 lượt Ch4–5.
 
-- Bổ sung bước 6 trước bước 10: phân lớp, mượn bit, 2^s subnet và 2^h−2 host, chia subnet theo đồng thời hai ràng buộc; làm ví dụ/bài tập từ LMS4_SUBNET_BT. Trong các buổi còn lại, dành thêm giờ làm câu về phân mảnh, Dijkstra, CRC, IP/MAC, switch và các dạng phù hợp. Luyện một bài tự soạn trước, rồi một câu thuộc đề tham chiếu hoặc chuỗi câu cùng sơ đồ.
-- Sau Ch4, có thể chọn một lượt 30–45 phút làm các câu về IP/subnet/forwarding/routing, sau đó chữa các lỗi. Sau Ch5, chọn một lượt 30–45 phút về MAC/ARP, switch và kiểm lỗi. Có thể ghép các lượt vào giờ tăng cường thay vì đặt thêm ngày cố định.
+- Khi ôn lại bước 6 (đã giảng, chưa tự kiểm phần bổ sung): phân lớp, mượn bit, 2^s subnet và 2^h−2 host, chia subnet theo đồng thời hai ràng buộc; làm ví dụ/bài tập từ LMS4_SUBNET_BT. Trong các buổi còn lại, dành thêm giờ làm câu về phân mảnh, Dijkstra, CRC, IP/MAC, switch và các dạng phù hợp. Luyện một bài tự soạn trước, rồi một câu thuộc đề tham chiếu hoặc chuỗi câu cùng sơ đồ.
+- Ch4 đã đi hết lượt học chính (bước 11\*\* tạm hoãn), có thể chọn một lượt 30–45 phút làm các câu về IP/subnet/forwarding/routing, sau đó chữa các lỗi. Sau Ch5, chọn một lượt 30–45 phút về MAC/ARP, switch và kiểm lỗi. Có thể ghép các lượt vào giờ tăng cường thay vì đặt thêm ngày cố định.
 - Khi có yêu cầu luyện đề tổng hợp, dùng thời gian in trong đề làm mốc tham khảo, chọn đề chưa xem nhiều và không công bố đáp án trước khi người học làm. CK03 có cả câu tự luận và đáp án đánh dấu trên nguồn, phù hợp tra câu hỏi riêng hơn để tự luyện.
 
 Hiện chưa có ngày thi, số câu dự kiến hay phạm vi chính thức. Khi nhận thông tin đó, cân lại thời gian và nội dung cần tập trung.

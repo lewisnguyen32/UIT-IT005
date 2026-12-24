@@ -14,7 +14,7 @@ Thư mục `NMMMT/tmp/study_audit/` chứa script, trích xuất chữ, OCR và 
 - `question_classification.json`: phân loại đủ 172 lượt câu theo chương chính, đã được ba subagent kiểm tra.
 - `ch1_analysis.md`, `ch2_analysis.md`, `ch3_analysis.md`: phân tích từng chương. Các tệp có chữ `broad_internal` hoặc `archive` lưu vết sàng lọc trước khi phạm vi thay đổi, không dùng làm căn cứ bản kế hoạch cuối.
 
-Phạm vi cuối: năm đề E01/E02/E03/E08/E10, ba tài liệu lý thuyết T1/T2/T3. E06 là bản DOCX trùng E08, không tính riêng. Không dùng đề online, training, đề mẫu, ngân hàng, tài liệu bài tập/phát triển đề hoặc các đáp án riêng. Nội dung từng được trích trước khi người dùng thu hẹp phạm vi chỉ là dữ liệu tạm, không tham gia kết luận cuối.
+Phạm vi cuối: năm đề E01/E02/E03/E08/E10, ba tài liệu lý thuyết T1/T2/T3 và T3-TCP-2023 (bổ sung ngày 02/11/2026 cho TCP ban đầu/EstimatedRTT). E06 là bản DOCX trùng E08, không tính riêng. Không dùng đề online, training, đề mẫu, ngân hàng, tài liệu bài tập/phát triển đề hoặc các đáp án riêng. Nội dung từng được trích trước khi người dùng thu hẹp phạm vi chỉ là dữ liệu tạm, không tham gia kết luận cuối.
 
 Kết quả để học: `../../output/Giữa Kỳ/KE_HOACH_ON_NMMMT_7_NGAY.md`. Trạng thái và quyết định: `../../memory.md`.
 

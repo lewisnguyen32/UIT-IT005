@@ -42,12 +42,13 @@
 
 ## Bước 20 — 23/12/2026
 
-- LMS5_3 tr. 2–6, 19 (đối chiếu T5 tr. 18–23, 39): đã giảng liên kết điểm–điểm vs quảng bá (dùng chung), khái niệm xung đột (collision) và giao thức đa truy cập (MAC — phân biệt với địa chỉ MAC); 3 nhóm lớn (phân hoạch kênh, truy cập ngẫu nhiên, truyền luân phiên); phân hoạch kênh TDMA (khe thời gian), FDMA (dải tần số) và nhận diện CDMA (Code Division Multiple Access); ưu/nhược điểm (công bằng, không xung đột khi tải cao; lãng phí khe/tần số nhàn rỗi khi tải thấp, 1 nút chỉ được `1/N` kênh).
-- Đã đặt 6 câu tự kiểm (5 trắc nghiệm gồm 1 câu nguồn đề `CK03 C24` tr. 4 + 4 tự soạn, và 1 câu ngắn tự soạn), **chưa trả lời/chữa**:
+- **Cập nhật 24/12/2026: người học xác nhận chưa học bước 20.** Bài soạn ngày 23/12 không tính là đã học; khi tiếp tục thì giảng từ đầu.
+- Nội dung cần giảng, LMS5_3 tr. 2–6, 19 (đối chiếu T5 tr. 18–23, 39): liên kết điểm–điểm vs quảng bá (dùng chung), khái niệm xung đột (collision) và giao thức đa truy cập (MAC — phân biệt với địa chỉ MAC); 3 nhóm lớn (phân hoạch kênh, truy cập ngẫu nhiên, truyền luân phiên); phân hoạch kênh TDMA (khe thời gian), FDMA (dải tần số) và nhận diện CDMA (Code Division Multiple Access); ưu/nhược điểm (công bằng, không xung đột khi tải cao; lãng phí khe/tần số nhàn rỗi khi tải thấp, 1 nút chỉ được `1/N` kênh).
+- Đã soạn sẵn 6 câu tự kiểm (5 trắc nghiệm gồm 1 câu nguồn đề `CK03 C24` tr. 4 + 4 tự soạn, và 1 câu ngắn tự soạn), **chưa trả lời/chữa**, dùng sau khi giảng:
   1. (`CK03 C24`, tr. 4) `CDMA` là viết tắt của cụm từ nào.
   2. (Tự soạn) Hiện tượng hai hoặc nhiều nút truyền đồng thời trên kênh broadcast gây chồng lấn tín hiệu.
   3. (Tự soạn) Ba nhóm lớn của giao thức đa truy cập (MAC).
   4. (Tự soạn) Trong LAN 6 trạm dùng TDMA, chỉ trạm 1, 3, 4 gửi thì khe của 2, 5, 6 xử lý thế nào.
   5. (Tự soạn) Giao thức chia kênh thành các dải tần số cố định (FDMA).
   6. (Tự soạn – ngắn) Vì sao TDMA/FDMA không hiệu quả khi tải thấp (chỉ 1 nút cần truyền)?
-- Tiến độ chính Ch5 giữ **3/13 (23,08%)** do bước 20 mới giảng; chờ trả lời/chữa rồi sang **bước 21 (ALOHA)**.
+- Tiến độ chính Ch5 giữ **3/13 (23,08%)** do bước 20 chưa học; học, tự kiểm và chữa xong rồi sang **bước 21 (ALOHA)**.

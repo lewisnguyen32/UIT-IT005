@@ -4,7 +4,7 @@
 
 - **Lý thuyết/**: Tài liệu các chương.
 - **Giữa Kỳ/**: Đề thi, câu hỏi ôn tập và đáp án qua các năm.
-- [Cuối kỳ](<Cuối kỳ/>) dành cho đề cuối kỳ khi có.
+- [Cuối kỳ](<Cuối kỳ/>) chứa bốn đề cuối kỳ tham chiếu (CK01–CK04).
 - [Output giữa kỳ](<output/Giữa Kỳ/>) lưu kế hoạch, thứ tự học và tài liệu ôn Chương 1–3.
 - [Output cuối kỳ](<output/Cuối kỳ/>) dành cho kế hoạch và tài liệu ôn mới.
 - [Nguồn giữa kỳ](memory/nguon-va-lich-su.md) và [nguồn cuối kỳ](memory/nguon-va-pham-vi-cuoi-ky.md) ghi phạm vi từng đợt.

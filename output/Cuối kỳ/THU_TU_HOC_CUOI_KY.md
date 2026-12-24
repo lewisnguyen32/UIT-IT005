@@ -19,7 +19,7 @@ Học Chương 4 trước Chương 5. Trong mỗi bước, chia nội dung thàn
 | 3 | Router và longest-prefix match | T4 22–30 | 45 | Tập trung chức năng router, forwarding, tra bảng chuyển tiếp bằng tiền tố khớp dài nhất và tuyến mặc định; luyện cả nhị phân lẫn CIDR thập phân. Chi tiết switching fabric nằm ở bước 4\*. |
 | 4\* | Switching fabric, hàng đợi và lập lịch | T4 31–46 | 35 (đã học) | Giữ bài đã học về memory/bus/interconnection, HOL, bộ đệm, FIFO, priority, RR, WFQ. Người học xác nhận switching fabric không có trong bài LMS; không ôn lại phần này. |
 | 5 | IPv4 datagram, MTU và phân mảnh | T4 47–51 | 40 | Đọc header, tính payload từ total length; chia mảnh theo MTU, ID, MF, offset, nơi ghép mảnh; luyện suy ngược từ offset. |
-| 6 | Địa chỉ IPv4, subnet, CIDR và chia mạng theo lớp | T4 52–57; LMS4_SUBNET 4–14; LMS4_SUBNET_BT 4–12; sơ đồ Ch4 | 95 (55 đã học + 40 bổ sung) | Giữ phần đã học về IP/interface, prefix, mask, network/broadcast, dải host. **Cần bổ sung trước bước 10:** phân lớp A/B/C và prefix mặc định, loopback, dải multicast lớp D; network_id/subnet_id/host_id, mượn bit và số subnet 2^s, host 2^h−2. Chọn mask thỏa đồng thời số subnet và số host, liệt kê dải, chia cấp tiếp. Làm tự kiểm mới theo hai PDF LMS. |
+| 6 | Địa chỉ IPv4, subnet, CIDR và chia mạng theo lớp | T4 52–57; LMS4_SUBNET 4–14; LMS4_SUBNET_BT 4–12; sơ đồ Ch4 | 95 (đã giảng cả phần bổ sung) | Giữ phần đã học về IP/interface, prefix, mask, network/broadcast, dải host. **Phần bổ sung (đã giảng 21/12/2026, bỏ qua tự kiểm):** phân lớp A/B/C và prefix mặc định, loopback, dải multicast lớp D; network_id/subnet_id/host_id, mượn bit và số subnet 2^s, host 2^h−2. Chọn mask thỏa đồng thời số subnet và số host, liệt kê dải, chia cấp tiếp. Còn 5 câu tự kiểm theo hai PDF LMS, làm khi ôn lại. |
 | 7 | DHCP, cấp phát địa chỉ và định tuyến phân cấp | T4 58–69 | 45 | Theo dõi DORA, IP/port, mask, gateway, DNS; giữ phần cấp phát khối, gộp tuyến và tuyến cụ thể hơn đã học làm nền LPM. |
 | 8 | NAT | T4 70–74 | 35 | Ba dải private, địa chỉ công cộng, bảng ánh xạ IP/port LAN–WAN, xác định nguồn/đích gói đi/gói về. |
 | 9 | ICMP, traceroute, IPv6 | T4 75–82 | 30 | Ping, UDP traceroute/TTL, ICMP 8/0, 0/0, 11/0, 3/3; so sánh địa chỉ/header IPv4 và IPv6. Giữ phần tunneling đã học như kiến thức nền, sơ đồ LMS chưa nêu riêng. |
@@ -52,7 +52,7 @@ Học Chương 4 trước Chương 5. Trong mỗi bước, chia nội dung thàn
 ## 2. Mốc tự kiểm và tính tiến độ
 
 - Mốc tổng ôn 1–4 đã hoàn thành, giữ kết quả đã làm. Lần ôn sau tập trung forwarding/LPM; bước 2\* và 4\* được bỏ khỏi ôn chính.
-- Mốc tổng ôn 5–9 đã hoàn thành theo nguồn cũ. Tự kiểm riêng nội dung mới ở bước 6 (phân lớp, mượn bit, chia subnet đồng thời theo số subnet/host) trước khi tiếp bước 10; không cần làm lại toàn bộ lượt tổng ôn.
+- Mốc tổng ôn 5–9 đã hoàn thành theo nguồn cũ. Nội dung mới ở bước 6 (phân lớp, mượn bit, chia subnet đồng thời theo số subnet/host) đã giảng, người học yêu cầu bỏ qua tự kiểm; giữ 5 câu để ôn khi cần, không cần làm lại toàn bộ lượt tổng ôn.
 - Sau bước 11\*\*, lập được bảng Dijkstra và cập nhật distance vector theo chi phí láng giềng.
 - Sau bước 13, tổng ôn Ch4 theo phạm vi chính: IP/subnet, phân mảnh, DHCP/NAT/ICMP/IPv6, forwarding, Dijkstra/DV, RIP/OSPF. Có thể chuyển thẳng bước 17, bỏ bước 14\*–16\*.
 - Sau bước 19, làm được bài parity/checksum/CRC từ dữ kiện bit.
@@ -60,25 +60,26 @@ Học Chương 4 trước Chương 5. Trong mỗi bước, chia nội dung thàn
 - Sau bước 25, điền được IP và MAC đúng theo từng link khi có router.
 - Sau bước 28\*\*–29\*\*, suy ra bảng switch, luồng frame/VLAN và mô tả chuỗi giao thức khi truy cập web.
 
-Giữ **16 ID bước Ch4**, **13 ID bước Ch5** và tiến độ lịch sử. Phạm vi học chính hiện tại có **11 chặng Ch4** (1, 3, 5–13) và **13 chặng Ch5** (17–29), mỗi chặng có trọng số bằng nhau trong từng chương. Chỉ tính chặng hoàn thành khi đã học, tự kiểm và chữa toàn bộ nội dung chính theo nguồn mới. Kết quả lịch sử Ch4 sau bước 9 là 9/16 (56,25%); trong phạm vi chính mới, 6/11 chặng hoàn thành (54,55%), bước 6 đã hoàn thành phần cũ nhưng đang chờ học/tự kiểm phần bổ sung. Sau khi hoàn thành bổ sung bước 6 sẽ đạt 7/11 (63,64%). Các bước `*` không nằm trong mẫu số phạm vi chính, các bước `**` vẫn được tính. Mốc hiện tại xem [memory.md](../../memory.md).
+Giữ **16 ID bước Ch4**, **13 ID bước Ch5** và tiến độ lịch sử. Phạm vi học chính hiện tại có **11 chặng Ch4** (1, 3, 5–13) và **13 chặng Ch5** (17–29), mỗi chặng có trọng số bằng nhau trong từng chương. Chỉ tính chặng hoàn thành khi đã học, tự kiểm và chữa toàn bộ nội dung chính theo nguồn mới. Tính đến 24/12/2026, Ch4 đạt 8/11 chặng (72,73%), lịch sử 11/16 (68,75%); Ch5 đạt 3/13 (23,08%); tổng 11/24 (45,83%). Ch4 còn bước 6 (bỏ qua tự kiểm phần bổ sung), bước 10 (bỏ qua C2–4) và bước 11\*\* (tạm hoãn, chưa giảng). Ch5 đã xong bước 17–19, bài tiếp là bước 20. Các bước `*` không nằm trong mẫu số phạm vi chính, các bước `**` vẫn được tính. Mốc hiện tại xem [memory.md](../../memory.md).
 
 Các bài tự kiểm là câu tự soạn bám slide hoặc câu luyện từ bốn đề tham chiếu. Ghi rõ loại câu, mã đề, vị trí và trang PDF khi dùng câu thuộc đề. Khi đang chờ người học trả lời, tiếp tục theo bộ câu đã đưa.
 
 ## 3. Nhịp học tham khảo
 
-Ước tính phần học chính theo phạm vi mới là **945 phút (15 giờ 45 phút)** gồm Ch4 485 phút và Ch5 460 phút. Không tính thời gian bước `*`; 70 phút của bước 2/4 đã học được ghi ở lịch sử. Phần còn lại từ mốc hiện tại khoảng **665 phút (11 giờ 05 phút)**, gồm tự kiểm và chữa trong từng bước; tổng ôn riêng, luyện đề tăng cường và nghỉ tính thêm.
+Ước tính phần học chính theo phạm vi mới là **945 phút (15 giờ 45 phút)** gồm Ch4 485 phút và Ch5 460 phút. Không tính thời gian bước `*`; 70 phút của bước 2/4 đã học được ghi ở lịch sử. Phần còn lại tính đến 24/12/2026 khoảng **410 phút (6 giờ 50 phút)**, gồm bước 20–29 (355 phút) và bước 11\*\* tạm hoãn (55 phút), đã tính tự kiểm và chữa trong từng bước. Các câu tự kiểm đã bỏ qua ở bước 6 và 10, tổng ôn riêng, luyện đề tăng cường và nghỉ tính thêm.
+
+Buổi 1–2 và bước 18–19 của buổi 3 đã đi qua, trừ bước 11\*\* chuyển xuống cuối. Giữ số buổi cũ để dễ tra.
 
 | Buổi còn lại (tham khảo) | Bước | Trọng tâm | Phút học | Kèm 10 phút nghỉ |
 |---:|---|---|---:|---:|
-| 1 | 6 (bổ sung), 10, 11\*\* | Classful, chia subnet, Dijkstra và Bellman–Ford | 145 | 155 phút |
-| 2 | 12–13, 17 | RIP, OSPF, mở đầu tầng liên kết | 85 | 95 phút |
-| 3 | 18–20 | Kiểm tra lỗi, CRC và phân hoạch kênh | 110 | 120 phút |
+| 3 (còn lại) | 20 | Đa truy cập và phân hoạch kênh | 30 | 40 phút |
 | 4 | 21–23 | ALOHA, CSMA/CD và luân phiên | 105 | 115 phút |
 | 5 | 24–26 | MAC, ARP, IP qua router và Ethernet | 110 | 120 phút |
 | 6 | 27, 28\*\*, 29\*\* | Switch, VLAN và tổng hợp truy cập web | 110 | 120 phút |
-| **Tổng còn lại** | | | **665** | **725 phút** |
+| Sau các bước quan trọng | 11\*\* | Distance vector và Bellman–Ford | 55 | 65 phút |
+| **Tổng còn lại** | | | **410** | **460 phút** |
 
-Nếu buổi 1 chỉ có 2 giờ, tách bổ sung bước 6 hoặc dời phần Distance Vector còn lại sang buổi khác. Dành thời gian buổi 2 cho tổng ôn Ch4 trước khi học bước 17. Ưu tiên thực hành subnet/CIDR, bảng MAC/switch, Dijkstra, phân mảnh IP, ARP/IP/MAC, CRC theo [kế hoạch đề tham chiếu](KE_HOACH_ON_CUOI_KY.md). Ôn Ch1–3 khi người học yêu cầu; bước 29 có liên hệ kiến thức cũ.
+Có thể ghép bước 20 với buổi 4 nếu đủ giờ. Tổng ôn Ch4 theo phạm vi chính làm khi người học yêu cầu. Ưu tiên thực hành subnet/CIDR, bảng MAC/switch, Dijkstra, phân mảnh IP, ARP/IP/MAC, CRC theo [kế hoạch đề tham chiếu](KE_HOACH_ON_CUOI_KY.md). Ôn Ch1–3 khi người học yêu cầu; bước 29 có liên hệ kiến thức cũ.
 
 ## 4. Lưu ý khi đọc nguồn
 
