@@ -42,13 +42,27 @@
 
 ## Bước 20 — 23/12/2026
 
-- **Cập nhật 24/12/2026: người học xác nhận chưa học bước 20.** Bài soạn ngày 23/12 không tính là đã học; khi tiếp tục thì giảng từ đầu.
+- **Cập nhật 24/12/2026: người học xác nhận chưa học bước 20.** Bài soạn ngày 23/12 không tính là đã học. Đã giảng từ đầu ngày 24/12 và giao 6 câu tự kiểm dưới đây, người học đã trả lời đủ, **đúng 6/6, đã chữa 24/12** (câu 4 đúng nhưng chưa chắc: khe TDMA của trạm không gửi bị bỏ trống; ôn nhanh lại khi cần).
 - Nội dung cần giảng, LMS5_3 tr. 2–6, 19 (đối chiếu T5 tr. 18–23, 39): liên kết điểm–điểm vs quảng bá (dùng chung), khái niệm xung đột (collision) và giao thức đa truy cập (MAC — phân biệt với địa chỉ MAC); 3 nhóm lớn (phân hoạch kênh, truy cập ngẫu nhiên, truyền luân phiên); phân hoạch kênh TDMA (khe thời gian), FDMA (dải tần số) và nhận diện CDMA (Code Division Multiple Access); ưu/nhược điểm (công bằng, không xung đột khi tải cao; lãng phí khe/tần số nhàn rỗi khi tải thấp, 1 nút chỉ được `1/N` kênh).
-- Đã soạn sẵn 6 câu tự kiểm (5 trắc nghiệm gồm 1 câu nguồn đề `CK03 C24` tr. 4 + 4 tự soạn, và 1 câu ngắn tự soạn), **chưa trả lời/chữa**, dùng sau khi giảng:
+- Đã soạn sẵn 6 câu tự kiểm (5 trắc nghiệm gồm 1 câu nguồn đề `CK03 C24` tr. 4 + 4 tự soạn, và 1 câu ngắn tự soạn), đã trả lời và chữa:
   1. (`CK03 C24`, tr. 4) `CDMA` là viết tắt của cụm từ nào.
   2. (Tự soạn) Hiện tượng hai hoặc nhiều nút truyền đồng thời trên kênh broadcast gây chồng lấn tín hiệu.
   3. (Tự soạn) Ba nhóm lớn của giao thức đa truy cập (MAC).
   4. (Tự soạn) Trong LAN 6 trạm dùng TDMA, chỉ trạm 1, 3, 4 gửi thì khe của 2, 5, 6 xử lý thế nào.
   5. (Tự soạn) Giao thức chia kênh thành các dải tần số cố định (FDMA).
   6. (Tự soạn – ngắn) Vì sao TDMA/FDMA không hiệu quả khi tải thấp (chỉ 1 nút cần truyền)?
-- Tiến độ chính Ch5 giữ **3/13 (23,08%)** do bước 20 chưa học; học, tự kiểm và chữa xong rồi sang **bước 21 (ALOHA)**.
+- Tiến độ chính Ch5 đạt **4/13 (30,77%)**; không còn câu đang chờ. Bài tiếp: **bước 21 (ALOHA)**.
+
+## Bước 21 — 24/12/2026
+
+- Đã giảng từ đầu (LMS5_3 tr. 7–10, 19; T5 tr. 24–28): truy cập ngẫu nhiên, Slotted ALOHA (giả định, hoạt động, S/C/E, `p(1-p)^(N-1)`, `Np(1-p)^(N-1)`, tối đa 37%), Pure ALOHA (gửi ngay, khoảng dễ xung đột `[t0-1, t0+1]`, tối đa 18%). Không suy diễn công thức Pure ALOHA\*.
+- Đã giao 7 câu tự kiểm, **đang chờ trả lời**:
+  1. (`CK04 C6`, tr. 2) Đặc điểm làm Pure ALOHA kém hiệu quả hơn Slotted ALOHA: A. Không đồng bộ thời gian giữa các nút; B. Truyền ngay khi có thể mà không kiểm tra đường truyền; C. Chỉ gửi 1 gói trong mỗi frame-time; D. Không kiểm tra đường truyền trước khi truyền.
+  2. (Tự soạn) Slotted ALOHA, frame mới đến giữa slot 5 thì truyền khi nào.
+  3. (Tự soạn) Slot 1: X,Y; 2: X; 3: trống; 4: Y,Z; 5: Y; 6: trống; 7: Z; 8: trống. Ghi S/C/E và tính tỷ lệ slot thành công.
+  4. (Tự soạn) `N = 4`, `p = 0,25`: xác suất một nút cụ thể thành công và xác suất slot thành công.
+  5. (Tự soạn) Pure ALOHA, frame dài 1 ms gửi lúc 5 ms; frame khác bắt đầu lúc 3,8; 4,3; 5,6; 6,2 ms, frame nào gây xung đột.
+  6. (Tự soạn) Kênh 10 Mbps, 5 nút, chỉ 1 nút gửi liên tục: tốc độ với TDMA và Slotted ALOHA.
+  7. (Tự soạn – ngắn) Vì sao sau xung đột phải truyền lại với xác suất `p` thay vì truyền lại ngay ở slot kế tiếp.
+- Tiến độ chính Ch5 giữ **4/13 (30,77%)** đến khi trả lời và chữa xong; sau đó sang **bước 22 (CSMA, CSMA/CD)**.
+- **Cập nhật phạm vi 24/12/2026** theo [giới hạn được thầy cô xác nhận](nguon-va-pham-vi-cuoi-ky.md#giới-hạn-ôn-tập-được-thầy-cô-xác-nhận): mục 5.3 chỉ cần phân biệt các loại, không cần chi tiết, tập trung CSMA/CD và CSMA/CA. Câu 1, 2, 7 là phần chính; câu 3–6 (tính toán chi tiết) tùy chọn, bước 21 tính xong khi đã trả lời và chữa phần chính. Bước 29 chuyển sang `*` nên tiến độ Ch5 tính lại là **4/12 (33,33%)**; các mốc `/13` ở trên giữ làm lịch sử.

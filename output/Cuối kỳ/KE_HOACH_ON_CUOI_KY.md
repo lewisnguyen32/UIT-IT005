@@ -1,9 +1,11 @@
 # Kế hoạch ôn cuối kỳ theo nguồn đề tham chiếu
 
-Người học cung cấp bốn PDF đề cuối kỳ và cho biết chưa rõ năm/tính chính thức. Dùng chúng để nhận diện dạng bài và chọn câu luyện. Cập nhật ngày 21/12/2026 theo các bài và sơ đồ LMS, hai PDF chia mạng con Ch4 và các PDF LMS Ch5. Ưu tiên T4 cùng phần subnet LMS ở Ch4 và bộ PDF LMS Ch5; tra T5 bản đầy đủ khi cần. Xem [hồ sơ nguồn và phạm vi](../../memory/nguon-va-pham-vi-cuoi-ky.md). Chưa có thông báo chính thức về phạm vi thi cuối kỳ từ giảng viên.
+> **Cập nhật 24/12/2026 – căn cứ ưu tiên số một:** [đề tham khảo CK05](<../../Cuối kỳ/CK-ThamKhao.pdf>) và [giới hạn ôn tập](<../../Cuối kỳ/IT005 - Giới hạn ôn tập cuối kỳ.jpg>), người học cho biết đã được thầy cô xác nhận. [Bảng phạm vi và phân loại câu](../../memory/nguon-va-pham-vi-cuoi-ky.md#giới-hạn-ôn-tập-được-thầy-cô-xác-nhận). CK05 thống kê riêng ở mục 1a; các bảng 161 lượt bên dưới vẫn chỉ gồm CK01–CK04.
 
-- **`*` = kiến thức tham khảo / đọc thêm / không thi theo phạm vi ôn hiện tại.** Dấu sau số bước áp dụng cả bước, dấu sau tên chủ đề áp dụng riêng phần đó. Bước 2\* và 4\* đã được học, giữ số bước và kết quả; bước 14\*–16\* bỏ qua trong lượt học chính.
-- **`**` = có trên LMS nhưng chưa có câu được gán chính trong bốn đề tham chiếu.** Vẫn học và tính tiến độ: bước 11\*\*, 28\*\*, 29\*\*. Các dấu chỉ định phạm vi/ưu tiên học; không làm thay đổi mã bước, số lượt câu hay hồ sơ đề.
+Người học cung cấp bốn PDF đề cuối kỳ và cho biết chưa rõ năm/tính chính thức (CK01–CK04). Dùng chúng để nhận diện dạng bài và chọn câu luyện. Cập nhật ngày 21/12/2026 theo các bài và sơ đồ LMS, hai PDF chia mạng con Ch4 và các PDF LMS Ch5. Ưu tiên T4 cùng phần subnet LMS ở Ch4 và bộ PDF LMS Ch5; tra T5 bản đầy đủ khi cần. Xem [hồ sơ nguồn và phạm vi](../../memory/nguon-va-pham-vi-cuoi-ky.md). Cấu trúc đề người học cung cấp ngày 24/12/2026: **40 câu, 75 phút; Ch1–3 10–15 câu, Ch4–5 25–30 câu**.
+
+- **`*` = kiến thức tham khảo / đọc thêm / không thi theo phạm vi ôn hiện tại.** Dấu sau số bước áp dụng cả bước, dấu sau tên chủ đề áp dụng riêng phần đó. Bước 2\* và 4\* đã được học, giữ số bước và kết quả; bước 14\*–16\* và 29\* bỏ qua trong lượt học chính.
+- **`**` = có trên LMS nhưng chưa có câu được gán chính trong bốn đề tham chiếu.** Vẫn học và tính tiến độ: bước 11\*\*, 28\*\*. Các dấu chỉ định phạm vi/ưu tiên học; không làm thay đổi mã bước, số lượt câu hay hồ sơ đề.
 
 ## 1. Căn cứ
 
@@ -16,6 +18,20 @@ Người học cung cấp bốn PDF đề cuối kỳ và cho biết chưa rõ n
 | **Tổng** | | **28** | **161** |
 
 CK04 ghi năm 2022–2023 trong tên bản PDF. CK01, CK02, CK03 chưa rõ năm. CK02 và CK04 cùng in mã đề 111 nhưng phần câu hỏi khác nhau. CK03 có 40 câu trắc nghiệm và 1 câu tự luận, tất cả tính theo lượt câu. CK01 đánh số nhầm ở vị trí thứ 20 (in “Câu 40”), do đó bảng dưới dùng **vị trí xuất hiện 1–40** để tra cứu, giữ nhãn in ở bản phân loại. Đánh dấu đáp án có sẵn trên CK03 và dấu bút trên bản scan được bỏ qua khi phân tích.
+
+## 1a. Đề CK05 được thầy cô xác nhận
+
+5 trang, 40 câu, 75 phút. Dùng làm đề luyện chính, làm trọn bộ có bấm giờ sau khi học xong TCP điều khiển tắc nghẽn; không đưa đáp án trước.
+
+| Chương | Số câu | Tỷ lệ | Dạng chính |
+|---|---:|---:|---|
+| Ch1 | 1 | 2,5% | Số lớp mô hình TCP/IP |
+| Ch2 | 4 | 10% | DNS, cổng dịch vụ, đọc HTTP bằng Wireshark |
+| Ch3 | 18 | 45% | Dịch vụ TCP/UDP, mux/demux, rwnd, rdt/SR, **4 câu tắc nghẽn** |
+| Ch4 | 13 | 32,5% | **10 câu địa chỉ IP/subnet**, router, IP header, Dijkstra |
+| Ch5 | 4 | 10% | MAC, ARP, switch, cáp chéo |
+
+Thứ tự luyện rút ra: (1) IP/lớp/mask/subnet kể cả đổi nhị phân, (2) TCP điều khiển tắc nghẽn, (3) dịch vụ vận chuyển và mux/demux, (4) phần còn lại theo giới hạn. CK05 không có câu CSMA, VLAN, NAT, DHCP, IPv6, ICMP hay CRC, nhưng giới hạn vẫn có các mục này nên không bỏ.
 
 ## 2. Phân bố theo chương chính
 
@@ -34,7 +50,7 @@ Trong tập tham chiếu, Ch4–5 chiếm 125/161 lượt (77,6%), Ch1–3 chi�
 
 ## 3. Trọng tâm luyện Chương 4–5
 
-Giữ [thứ tự 29 ID bước](THU_TU_HOC_CUOI_KY.md), học chính 24 bước (11 Ch4, 13 Ch5), ưu tiên thực hành các chủ đề xuất hiện nhiều hoặc đòi hỏi nhiều thao tác:
+Giữ [thứ tự 29 ID bước](THU_TU_HOC_CUOI_KY.md), học chính 23 bước (11 Ch4, 12 Ch5), ưu tiên thực hành các chủ đề xuất hiện nhiều hoặc đòi hỏi nhiều thao tác:
 
 - **IPv4, subnet, CIDR, địa chỉ hợp lệ** (bước 6, 39 lượt): tính mask/prefix, network/broadcast, nhận diện cùng mạng; bổ sung phân lớp A/B/C, loopback, multicast, mượn bit, chia theo đồng thời số subnet và số host theo hai PDF LMS. Trong 39 lượt đã phân loại có ít nhất 13 lượt hỏi trực tiếp hoặc cần biết quy ước classful. Phần bổ sung đã giảng ngày 21/12/2026, bỏ qua 5 câu tự kiểm; cần luyện thêm khi ôn.
 - **Switch, bảng MAC và broadcast/collision domain** (bước 27, 15 lượt): theo dõi bảng qua từng frame, chọn cổng, flood/forward/filter; phân biệt switch/router và miền quảng bá/va chạm.
@@ -53,10 +69,10 @@ Giữ [thứ tự 29 ID bước](THU_TU_HOC_CUOI_KY.md), học chính 24 bước
 | 11\*\* | LMS và sơ đồ nêu Distance Vector/Bellman–Ford; 0 lượt gán chính, liên quan RIP | Vẫn học, cần làm bài cập nhật vector. |
 | 12–13 | Sơ đồ nêu RIP và OSPF; CK02 C6, CK03 C30, CK04 C17–18. CK04 C17 hỏi **OSPF**, không phải BGP. | Học kỹ RIP/OSPF; mức giới thiệu AS, tên/vai trò BGP. Chi tiết BGP\* đọc thêm. |
 | 14\*–16\* | SDN/OpenFlow, quản lý mạng và thuật toán broadcast/multicast chưa có nội dung học cụ thể trong LMS/sơ đồ; 0 lượt gán chính từng bước. Mục lục trong PDF subnet chỉ là mục lục chung của T4. | Đọc thêm; tổng ôn Ch4 sau bước 13. Dải địa chỉ multicast/broadcast, DHCP/ARP broadcast vẫn thuộc các bước chính. |
-| 20–23 | LMS5_3 tr. 2–19 có phân hoạch, Slotted ALOHA, CSMA/CD, polling/token. CK03 C24 hỏi CDMA; CK04 C6 hỏi Pure ALOHA; CK02 C7 hỏi đa truy cập. | Giữ nhận diện CDMA và Pure ALOHA, nhận diện CSMA/CA 802.11. Suy diễn công thức hiệu suất Pure ALOHA\* và DOCSIS\* đọc thêm, giữ bước 21/23. |
+| 20–23 | LMS5_3 tr. 2–19 có phân hoạch, Slotted ALOHA, CSMA/CD, polling/token. CK03 C24 hỏi CDMA; CK04 C6 hỏi Pure ALOHA; CK02 C7 hỏi đa truy cập. | Giữ nhận diện CDMA và Pure ALOHA, CSMA/CD và CSMA/CA là trọng tâm theo giới hạn 24/12/2026, các loại khác chỉ cần phân biệt. Suy diễn công thức hiệu suất Pure ALOHA\* và DOCSIS\* đọc thêm, giữ bước 21/23. |
 | 26 | LMS5_4 tr. 15–17 xác nhận Ethernet; 6 lượt, gồm 4 câu thực hành cáp/đầu nối ở CK03. | Giữ bước; bổ sung luyện đề cáp/đầu nối khi có thời gian. |
 | 28\*\* | VLAN/trunk tại LMS5_4 tr. 27–32 và sơ đồ Ch5; 0 lượt chính | Vẫn học. |
-| 29\*\* | Có bài riêng LMS5_5 tr. 2–9; 0 lượt chính | Vẫn học, tổng hợp giao thức liên tầng. |
+| 29\* | Có bài riêng LMS5_5 tr. 2–9; 0 lượt chính; mục 5.5 không có trong giới hạn 24/12/2026 | Đọc thêm, không tính tiến độ. |
 
 Tất cả bước Ch5 17–29 có nội dung cốt lõi trong các PDF LMS. BGP chuyên sâu, DOCSIS, công thức Pure ALOHA chi tiết và 14\*–16\* được giảm ưu tiên theo chứng cứ hiện có; không xem sự vắng mặt trong bốn đề tham chiếu là xác nhận đề thi tương lai sẽ loại mọi nội dung đó. 
 
@@ -94,7 +110,7 @@ Mã dạng `CK01 C5` nghĩa là câu thứ 5 (vị trí xuất hiện) trong CK0
 | 26 | Ethernet | 6 | CK03 11, 25, 34, 37, 39 · CK04 38 |
 | 27 | Switch và bảng MAC | 15 | CK01 14, 16, 37 · CK02 3, 20–22 · CK03 1, 7, 17–18, 22 · CK04 7, 20–21 |
 | 28\*\* | VLAN/trunk | 0 | Có LMS |
-| 29\*\* | Tổng hợp yêu cầu web | 0 | Có LMS; kiến thức giao thoa Ch1–5 |
+| 29\* | Tổng hợp yêu cầu web | 0 | Có LMS; kiến thức giao thoa Ch1–5 |
 | **Tổng** | | **125** | |
 
 ## 4. Các lượt câu thuộc Chương 1–3
@@ -105,19 +121,19 @@ Mã dạng `CK01 C5` nghĩa là câu thứ 5 (vị trí xuất hiện) trong CK0
 | Ch2 | 11 | HTTP, request/header và mã status, cookie, DNS RR, port dịch vụ, FTP/HTTPS, yêu cầu ứng dụng và nhận diện giao thức |
 | Ch3 | 18 | TCP handshake, Seq/ACK, flow control, cửa sổ, ghép/phân kênh, UDP/TCP, checksum, điều khiển tắc nghẽn |
 
-Trong 18 lượt Ch3 có **9 lượt TCP điều khiển tắc nghẽn** (CK01 C28–30, CK02 C18 và C26–28, CK04 C19 và C37). T3 tr. 96–102 từng nằm ngoài phạm vi giữa kỳ, chưa được xác nhận nằm trong phạm vi thi cuối kỳ. Các câu này là bằng chứng cần hỏi lại phạm vi khi có thông báo. Có thể mở bài riêng về cwnd, ssthresh, Slow Start, Congestion Avoidance và Fast Recovery theo T3 nếu người học yêu cầu. CK03 C36 hỏi đầy đủ 7 tầng OSI, khác mô hình Internet 5 tầng đã dùng trong phần học giữa kỳ.
+Trong 18 lượt Ch3 có **9 lượt TCP điều khiển tắc nghẽn** (CK01 C28–30, CK02 C18 và C26–28, CK04 C19 và C37). T3 tr. 96–102 từng nằm ngoài phạm vi giữa kỳ, nay **thuộc phạm vi cuối kỳ** (giới hạn ghi Ch3 “Thi hết”, có mục 3.6; CK05 có thêm 4 câu). Cần mở bài mới về cwnd, ssthresh, Slow Start, Congestion Avoidance và Fast Recovery theo T3. CK03 C36 hỏi đầy đủ 7 tầng OSI, khác mô hình Internet 5 tầng đã dùng trong phần học giữa kỳ.
 
-Khi người học yêu cầu ôn Ch1–3, dùng [mốc kết thúc giữa kỳ](../../memory/moc-ket-thuc-giua-ky.md) và nhật ký chương để chọn câu phù hợp với phần từng học và điểm yếu còn lưu. [Hồ sơ câu trùng và biến thể](../../tmp/study_audit_cuoi_ky/exam_overlap.md) phân biệt nội dung trùng với đề giữa kỳ đã chọn và câu cùng dạng.
+Thứ tự ôn Ch1–3 ở [mục 6 thứ tự học](THU_TU_HOC_CUOI_KY.md#6-ôn-chương-13-theo-giới-hạn-được-xác-nhận). Khi ôn, dùng [mốc kết thúc giữa kỳ](../../memory/moc-ket-thuc-giua-ky.md) và nhật ký chương để chọn câu phù hợp với phần từng học và điểm yếu còn lưu. [Hồ sơ câu trùng và biến thể](../../tmp/study_audit_cuoi_ky/exam_overlap.md) phân biệt nội dung trùng với đề giữa kỳ đã chọn và câu cùng dạng.
 
 ## 5. Phân bổ thời gian
 
-Quỹ cơ sở 2–3 giờ/ngày. Kế hoạch mới ước tính 945 phút cho 24 chặng học chính, tính đến 24/12/2026 còn khoảng 410 phút (6 giờ 50 phút) gồm bước 20–29 và bước 11\*\* tạm hoãn, chưa tính các câu tự kiểm đã bỏ qua ở bước 6 và 10. Không tính `*`, nghỉ và tổng ôn/luyện đề tăng cường riêng. Xem [nhịp học còn lại](THU_TU_HOC_CUOI_KY.md), chặng chỉ được tính hoàn thành sau học, tự kiểm và chữa nội dung chính. Số liệu phân bố đề vẫn là 161 lượt, trong đó 125 lượt Ch4–5.
+Quỹ cơ sở 2–3 giờ/ngày. Kế hoạch mới ước tính 910 phút cho 23 chặng học chính Ch4–5, tính đến 24/12/2026 còn khoảng 345 phút (5 giờ 45 phút) gồm bước 21–28 và bước 11\*\* tạm hoãn, chưa gồm ôn Ch1–3, chưa tính các câu tự kiểm đã bỏ qua ở bước 6 và 10. Không tính `*`, nghỉ và tổng ôn/luyện đề tăng cường riêng. Xem [nhịp học còn lại](THU_TU_HOC_CUOI_KY.md), chặng chỉ được tính hoàn thành sau học, tự kiểm và chữa nội dung chính. Số liệu phân bố đề vẫn là 161 lượt, trong đó 125 lượt Ch4–5.
 
 - Khi ôn lại bước 6 (đã giảng, chưa tự kiểm phần bổ sung): phân lớp, mượn bit, 2^s subnet và 2^h−2 host, chia subnet theo đồng thời hai ràng buộc; làm ví dụ/bài tập từ LMS4_SUBNET_BT. Trong các buổi còn lại, dành thêm giờ làm câu về phân mảnh, Dijkstra, CRC, IP/MAC, switch và các dạng phù hợp. Luyện một bài tự soạn trước, rồi một câu thuộc đề tham chiếu hoặc chuỗi câu cùng sơ đồ.
 - Ch4 đã đi hết lượt học chính (bước 11\*\* tạm hoãn), có thể chọn một lượt 30–45 phút làm các câu về IP/subnet/forwarding/routing, sau đó chữa các lỗi. Sau Ch5, chọn một lượt 30–45 phút về MAC/ARP, switch và kiểm lỗi. Có thể ghép các lượt vào giờ tăng cường thay vì đặt thêm ngày cố định.
 - Khi có yêu cầu luyện đề tổng hợp, dùng thời gian in trong đề làm mốc tham khảo, chọn đề chưa xem nhiều và không công bố đáp án trước khi người học làm. CK03 có cả câu tự luận và đáp án đánh dấu trên nguồn, phù hợp tra câu hỏi riêng hơn để tự luyện.
 
-Hiện chưa có ngày thi, số câu dự kiến hay phạm vi chính thức. Khi nhận thông tin đó, cân lại thời gian và nội dung cần tập trung.
+Đề thi có 40 câu trong 75 phút, trung bình khoảng 1 phút 52 giây/câu; Ch1–3 chiếm 10–15 câu (25–37,5%), Ch4–5 chiếm 25–30 câu (62,5–75%). Khi luyện đề, bấm giờ 75 phút cho 40 câu và dành một lượt ôn Ch1–3 trước khi thi. CK05 lại có 23/40 câu Ch1–3, nên chuẩn bị cho cả hai khả năng. Hiện chưa có ngày thi; khi biết thì cân lại thời gian.
 
 ## 6. Câu đề cần đọc hoặc làm rõ trước khi chữa
 

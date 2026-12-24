@@ -19,6 +19,10 @@ Rà chéo ngày 18/12/2026 xác nhận bản trích xuất khớp nội dung và
 - [LMS5_1.txt](LMS5_1.txt) (9 tr.), [LMS5_2.txt](LMS5_2.txt) (6 tr.), [LMS5_3.txt](LMS5_3.txt) (19 tr.), [LMS5_4.txt](LMS5_4.txt) (33 tr.), [LMS5_5.txt](LMS5_5.txt) (9 tr.) là năm bộ LMS Ch5. `lms_visuals/` có các trang công thức checksum/ALOHA/CSMA, tóm tắt đa truy cập, frame Ethernet/VLAN và ví dụ DNS.
 - Một số PDF có cảnh báo xref khi trích bằng pypdf; đủ số trang và có lớp văn bản, đã kiểm hình gốc ở các trang cần công thức/bảng. Dẫn theo **trang vật lý trong PDF** (số in trên slide có thể khác). So sánh phạm vi bằng tài liệu LMS và sơ đồ, giữ nguyên phân loại đề gốc. Mã nguồn, trang và quyết định phạm vi ở [hồ sơ nguồn](../../memory/nguon-va-pham-vi-cuoi-ky.md) và [thứ tự học](<../../output/Cuối kỳ/THU_TU_HOC_CUOI_KY.md>).
 
+## Đề CK05 và giới hạn ôn tập (24/12/2026)
+
+`CK-ThamKhao.pdf` (CK05, 5 trang ảnh, 40 câu) và ảnh giới hạn IT005 nằm trong `Cuối kỳ/`. Đọc trực tiếp từ hình, chưa tạo bản trích xuất hay JSON riêng. Phạm vi và phân loại câu ghi tại [hồ sơ nguồn](../../memory/nguon-va-pham-vi-cuoi-ky.md#phân-loại-đề-ck05); không gộp vào số liệu 161 lượt bên dưới.
+
 ## Bốn PDF đề tham chiếu cuối kỳ
 
 - `extract_exam_sources.py`: trích đúng các trang câu hỏi đã kiểm của CK01–CK04. CK01/CK03 có lớp văn bản; CK02/CK04 là bản scan. `exam_manifest.json` lưu đường dẫn, SHA256, số trang và phạm vi trang câu hỏi.
