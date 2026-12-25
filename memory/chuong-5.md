@@ -66,3 +66,17 @@
   7. (Tự soạn – ngắn) Vì sao sau xung đột phải truyền lại với xác suất `p` thay vì truyền lại ngay ở slot kế tiếp.
 - Tiến độ chính Ch5 giữ **4/13 (30,77%)** đến khi trả lời và chữa xong; sau đó sang **bước 22 (CSMA, CSMA/CD)**.
 - **Cập nhật phạm vi 24/12/2026** theo [giới hạn được thầy cô xác nhận](nguon-va-pham-vi-cuoi-ky.md#giới-hạn-ôn-tập-được-thầy-cô-xác-nhận): mục 5.3 chỉ cần phân biệt các loại, không cần chi tiết, tập trung CSMA/CD và CSMA/CA. Câu 1, 2, 7 là phần chính; câu 3–6 (tính toán chi tiết) tùy chọn, bước 21 tính xong khi đã trả lời và chữa phần chính. Bước 29 chuyển sang `*` nên tiến độ Ch5 tính lại là **4/12 (33,33%)**; các mốc `/13` ở trên giữ làm lịch sử.
+- **Kết quả 24/12/2026** (sau khi giảng lại ngắn gọn): đã trả lời và chữa phần chính, **chưa câu nào chắc**. Câu 1: phân vân C/A, đáp án chữa là A. Câu 2: trả lời slot 4, sai; đúng là đầu slot 6. Câu 7: nêu công thức `p(1-p)^(N-1)`, đúng công thức nhưng chưa nêu lý do (gửi lại ngay thì chắc chắn lại đụng nhau; chọn ngẫu nhiên để lệch nhau). Câu 3–6 tùy chọn, chưa làm. Đã giao 2 câu kiểm lại, chờ trả lời: (a) frame đến giữa slot 8, Slotted gửi khi nào, Pure gửi khi nào; (b) A, B vừa đụng nhau, cả hai dùng `p = 1` thì slot sau ra sao. Bước 21 tính xong theo quy ước, Ch5 **5/12 (41,67%)**; chưa thành thạo, cần ôn lại.
+- **Kiểm lại 24/12/2026:** (a) đúng thời điểm gửi (Slotted đầu slot 9, Pure gửi ngay), chữa ý “gửi ngay thì bị xung đột”: chỉ xung đột nếu có frame khác chồng thời gian; (b) đúng, `p = 1` thì chắc chắn đụng lại. Đã hiểu ý chính, còn ôn nhanh lại câu CK04 C6.
+
+## Bước 22 — 24/12/2026
+
+- Đã giảng (LMS5_3 tr. 11–15, 19; T5 tr. 29–33, 39): CSMA nghe trước khi gửi, vẫn xung đột do trễ lan truyền; CSMA/CD phát hiện, hủy, jam, backoff `K` từ `{0..2^m-1}`, đợi `K × 512` bit time; hiệu suất `1/(1+5tprop/ttrans)`. **Bổ sung ngoài PDF môn học:** cơ chế CSMA/CA (DIFS, backoff, SIFS, ACK, RTS/CTS) theo slide Kurose–Ross chương 6, tr. 6-19 đến 6-22, bản lưu tại trang Đại học Utah.
+- Đã giao 6 câu tự kiểm, **đang chờ trả lời**:
+  1. (`CK02 C4`, tr. 2) Sắp thứ tự 6 bước CSMA/CD.
+  2. (`CK01 C24`, tr. 4–5) Sau khi phát hiện đụng độ, NIC làm gì để tránh truyền lại đồng thời.
+  3. (Tự soạn) Hai nút đều nghe kênh rỗi rồi mới gửi, vì sao vẫn xung đột.
+  4. (Tự soạn) Sau xung đột thứ 3: tập giá trị `K`; nếu `K = 4`, mạng 10 Mbps thì đợi bao lâu.
+  5. (Tự soạn) Ethernet và Wi-Fi dùng loại nào; vì sao Wi-Fi không dùng CSMA/CD.
+  6. (Tự soạn) Trong CSMA/CA, bên gửi biết frame đã đến nơi nhờ gì; không nhận được thì làm gì.
+- Ch5 giữ **5/12 (41,67%)** đến khi trả lời và chữa xong; sau đó sang bước 23.
