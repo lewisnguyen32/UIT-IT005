@@ -79,4 +79,18 @@
   4. (Tự soạn) Sau xung đột thứ 3: tập giá trị `K`; nếu `K = 4`, mạng 10 Mbps thì đợi bao lâu.
   5. (Tự soạn) Ethernet và Wi-Fi dùng loại nào; vì sao Wi-Fi không dùng CSMA/CD.
   6. (Tự soạn) Trong CSMA/CA, bên gửi biết frame đã đến nơi nhờ gì; không nhận được thì làm gì.
-- Ch5 giữ **5/12 (41,67%)** đến khi trả lời và chữa xong; sau đó sang bước 23.
+- **26/12/2026:** người học báo chưa học bài giảng 24/12, đã giảng lại từ đầu, kỹ hơn, cùng nguồn. Giữ 6 câu trên, thêm câu 7 (tự soạn): `tprop = 0,1 ms`, `ttrans = 2 ms`, tính hiệu suất CSMA/CD; nếu cáp dài hơn thì hiệu suất tăng hay giảm. 
+- **Kết quả 26/12/2026:** trả lời đủ 7 câu, đã chữa. Đúng câu 1 (D), 2 (C), 4 (K từ 0 đến 7; 204,8 µs), 5, 7 (80%, cáp dài hơn thì giảm). Câu 3 đúng hướng, bổ sung ý B nghe thấy rỗi vì tín hiệu của A **chưa tới** B. Câu 6 đúng ý ACK nhưng tự báo không nhớ rõ, bổ sung ý tăng khoảng chờ ngẫu nhiên rồi mới thử lại. Cần ôn nhanh: vai trò ACK trong CSMA/CA.
+- Bước 22 hoàn thành, Ch5 đạt **6/12 (50%)**; không còn câu đang chờ. Bài tiếp: **bước 23 (taking turns, polling/token)**.
+
+## Bước 23 — 26/12/2026
+
+- Đã giảng ở mức phân biệt (LMS5_3 tr. 16–19; T5 tr. 34–36, 39): vì sao cần luân phiên, polling (nút điều khiển mời), token passing (chuyền token), chi phí/độ trễ/điểm lỗi duy nhất, bảng so sánh ba họ MAC. DOCSIS\* không giảng.
+- Đã giao 6 câu tự kiểm, **đang chờ trả lời**:
+  1. (`CK02 C7`, tr. 2) Công nghệ mạng LAN dùng giao thức nào để xử lý đa truy cập.
+  2. (`CK03 C2`, câu gán bước 22, dùng để phân biệt) Công nghệ LAN nào sử dụng CSMA/CD.
+  3. (Tự soạn) Xếp TDMA, Slotted ALOHA, polling, FDMA, CSMA/CA, token passing vào ba họ.
+  4. (Tự soạn) Polling và token passing: ai quyết định lượt gửi, điểm lỗi duy nhất của mỗi loại.
+  5. (Tự soạn) Token đến một nút không có dữ liệu gửi thì nút làm gì; vì sao luân phiên không có xung đột.
+  6. (Tự soạn) 10 nút, kênh 10 Mbps, chỉ 1 nút có dữ liệu: so sánh TDMA, CSMA/CD, token passing; khi cả 10 nút cùng gửi nhiều thì họ nào gặp nhiều xung đột.
+- Ch5 giữ **6/12 (50%)** đến khi trả lời và chữa xong; sau đó sang bước 24.
