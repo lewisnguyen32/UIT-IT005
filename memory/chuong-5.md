@@ -95,3 +95,33 @@
   6. (Tự soạn) 10 nút, kênh 10 Mbps, chỉ 1 nút có dữ liệu: so sánh TDMA, CSMA/CD, token passing; khi cả 10 nút cùng gửi nhiều thì họ nào gặp nhiều xung đột.
 - **Kết quả 26/12/2026:** trả lời đủ 6 câu, đã chữa. Đúng câu 1 (C), 2 (A), 3, 6b; câu 6a đúng TDMA 1 Mbps và CSMA/CD tốt hơn. Câu 4 đúng điểm lỗi duy nhất, chưa nêu khi nào được gửi. Câu 5 đúng ý chuyền token tiếp, chưa rõ vì sao không xung đột (mỗi lúc chỉ một máy có lượt). Câu 6a chưa rõ token passing (tốt hơn TDMA, gần 10 Mbps trừ chi phí token). Cần ôn nhanh hai ý chưa rõ này.
 - Bước 23 hoàn thành, Ch5 đạt **7/12 (58,33%)**; không còn câu đang chờ. Bài tiếp: **bước 24**.
+
+## Bước 24 — 26/12/2026
+
+- Đã giảng (LMS5_4 tr. 2–7; T5 tr. 41–47; sơ đồ Ch5): so sánh IP/MAC, MAC 48 bit hệ 16, 24 bit nhà sản xuất + 24 bit ID, MAC broadcast, bảng ARP `<IP; MAC; TTL>`, ARP request (broadcast) và reply (gửi riêng cho bên hỏi), ví dụ A→B cùng subnet. Lưu ý LMS5_4 tr. 6 ghi IP/MAC của B là “đích” trong khi đó là địa chỉ của máy trả lời, frame reply gửi tới MAC của A. Chưa giảng trường hợp qua router (bước 25).
+- Đã giao 8 câu tự kiểm, **đang chờ trả lời**:
+  1. (`CK01 C3`, tr. 1) Giao thức ARP dùng để làm gì.
+  2. (`CK03 C13`, tr. 3) Tên gọi khác của địa chỉ tầng Data Link (chọn 2).
+  3. (`CK03 C20`, tr. 3) Độ dài địa chỉ MAC.
+  4. (`CK02 C10`, tr. 2) Đọc ipconfig, xác định IPv4 và MAC của host.
+  5. (`CK02 C35`, tr. 7) MAC đích của gói broadcast khi A tìm MAC của B lần đầu.
+  6. (`CK04 C22`, tr. 4) A 192.168.5.34/24 có sẵn bảng ARP, muốn gửi đến B 192.168.5.100.
+  7. (Tự soạn) X `10.0.0.5`/`AA-AA-AA-11-11-11`, Y `10.0.0.9`/`BB-BB-BB-22-22-22`, X chưa biết MAC của Y: điền MAC nguồn/đích của frame ARP request, ARP reply, frame dữ liệu.
+  8. (Tự soạn) Máy Z cùng LAN nhận ARP request hỏi Y thì làm gì; một phút sau X gửi tiếp cho Y có cần hỏi ARP lại không, vì sao.
+- **Kết quả 26/12/2026:** trả lời đủ 8 câu, đã chữa. Đúng câu 1 (C), 3 (d), 4 (D), 5 (A), 6 (D), 7 (đủ 3 frame), 8. Câu 2 thiếu một ý: chỉ chọn a, đề yêu cầu chọn 2, đúng là a và c (địa chỉ vật lý). Câu 6 chọn đúng nhưng chưa ghi lý do (cùng subnet /24, bảng ARP chưa có B). Cần ôn nhanh: các tên gọi khác của MAC, đọc kỹ “chọn 2”.
+- Bước 24 hoàn thành, Ch5 đạt **8/12 (66,67%)**; không còn câu đang chờ. Bài tiếp: **bước 25**.
+
+## Bước 25 — 26/12/2026
+
+- Đã giảng (LMS5_4 tr. 8–13; T5 tr. 48–53): khác subnet thì gửi frame tới MAC của default gateway, ARP hỏi MAC gateway; router tháo frame, giữ datagram, đóng frame mới; IP nguồn/đích giữ nguyên (không NAT), MAC đổi theo từng chặng; switch không đổi MAC. Ví dụ giảng dùng địa chỉ tự soạn (X–R–Y) vì hình slide trùng hình của `CK02 C37–38`, `CK04 C39–40`.
+- Đã giao 8 câu tự kiểm, **đang chờ trả lời**. Không dùng `CK01 C39` vì vị trí (3) không nằm trên đường A→D và không có lựa chọn khớp.
+  1. (`CK04 C39`, tr. 6) A gửi B qua R: MAC đích A dùng.
+  2. (`CK04 C40`, tr. 6) MAC nguồn R dùng khi gửi đến B.
+  3. (`CK02 C37`, tr. 7) IP và MAC nguồn/đích của frame từ router đến B.
+  4. (`CK02 C38`, tr. 7) B phản hồi A: MAC nguồn A thấy.
+  5. (`CK01 C38`, tr. 7) C gửi D: MAC nguồn/đích tại (5).
+  6. (`CK04 C33`, tr. 5) B gửi D: MAC/IP tại (4).
+  7. (`CK04 C34`, tr. 6) Như câu 6, thay router bằng switch (giả thiết các máy vẫn liên lạc trực tiếp được ở tầng 2).
+  8. (Tự soạn) P `10.1.0.10` → R1 → R2 → Q `10.3.0.30`: lập bảng IP/MAC trên 3 chặng; P gửi ARP hỏi MAC của IP nào.
+- **Kết quả 26/12/2026:** trả lời đủ 8 câu, đã chữa. Đúng câu 1 (B), 2 (D), 3 (B), 5 (C), 6 (B), 7 (A), 8a (đủ 3 chặng). **Câu 4 sai:** chọn D (MAC của A, là MAC đích), đúng là B (E6-E9-00-17-BB-4B, cổng router phía A). Câu 8b đúng IP 10.1.0.1 nhưng diễn đạt chưa chuẩn: P hỏi MAC của chính gateway, không hỏi gateway về MAC của 10.3.0.30. Cần ôn nhanh: chiều phản hồi B→A, ARP hỏi gateway.
+- Bước 25 hoàn thành, Ch5 đạt **9/12 (75%)**; không còn câu đang chờ. Bài tiếp: **bước 26**.
