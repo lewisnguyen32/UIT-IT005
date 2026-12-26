@@ -93,4 +93,5 @@
   4. (Tự soạn) Polling và token passing: ai quyết định lượt gửi, điểm lỗi duy nhất của mỗi loại.
   5. (Tự soạn) Token đến một nút không có dữ liệu gửi thì nút làm gì; vì sao luân phiên không có xung đột.
   6. (Tự soạn) 10 nút, kênh 10 Mbps, chỉ 1 nút có dữ liệu: so sánh TDMA, CSMA/CD, token passing; khi cả 10 nút cùng gửi nhiều thì họ nào gặp nhiều xung đột.
-- Ch5 giữ **6/12 (50%)** đến khi trả lời và chữa xong; sau đó sang bước 24.
+- **Kết quả 26/12/2026:** trả lời đủ 6 câu, đã chữa. Đúng câu 1 (C), 2 (A), 3, 6b; câu 6a đúng TDMA 1 Mbps và CSMA/CD tốt hơn. Câu 4 đúng điểm lỗi duy nhất, chưa nêu khi nào được gửi. Câu 5 đúng ý chuyền token tiếp, chưa rõ vì sao không xung đột (mỗi lúc chỉ một máy có lượt). Câu 6a chưa rõ token passing (tốt hơn TDMA, gần 10 Mbps trừ chi phí token). Cần ôn nhanh hai ý chưa rõ này.
+- Bước 23 hoàn thành, Ch5 đạt **7/12 (58,33%)**; không còn câu đang chờ. Bài tiếp: **bước 24**.
