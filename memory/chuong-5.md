@@ -125,3 +125,40 @@
   8. (Tự soạn) P `10.1.0.10` → R1 → R2 → Q `10.3.0.30`: lập bảng IP/MAC trên 3 chặng; P gửi ARP hỏi MAC của IP nào.
 - **Kết quả 26/12/2026:** trả lời đủ 8 câu, đã chữa. Đúng câu 1 (B), 2 (D), 3 (B), 5 (C), 6 (B), 7 (A), 8a (đủ 3 chặng). **Câu 4 sai:** chọn D (MAC của A, là MAC đích), đúng là B (E6-E9-00-17-BB-4B, cổng router phía A). Câu 8b đúng IP 10.1.0.1 nhưng diễn đạt chưa chuẩn: P hỏi MAC của chính gateway, không hỏi gateway về MAC của 10.3.0.30. Cần ôn nhanh: chiều phản hồi B→A, ARP hỏi gateway.
 - Bước 25 hoàn thành, Ch5 đạt **9/12 (75%)**; không còn câu đang chờ. Bài tiếp: **bước 26**.
+
+## Bước 26 — 26/12/2026
+
+- Đã giảng (LMS5_4 tr. 15–17; T5 tr. 55–60): bus và switch, cấu trúc frame (preamble, MAC đích, MAC nguồn, kiểu, dữ liệu, CRC), cách adapter nhận/loại frame, không kết nối và không tin cậy, chuẩn 802.3. **Bổ sung ngoài PDF môn học** (kiến thức chung về IEEE 802.3, không có trong slide): kích thước trường kiểu/dữ liệu/CRC, cách đọc tên 10BASE-T, RJ-45/BNC/AUI, cáp thẳng/cáp chéo, Auto-MDIX.
+- Đã giao 9 câu tự kiểm, **đang chờ trả lời**:
+  1. (`CK04 C38`, tr. 6) Node nhận phát hiện frame lỗi thì xử lý thế nào.
+  2. (`CK03 C34`, tr. 5) Đơn vị dữ liệu cơ sở của chuẩn Ethernet.
+  3. (`CK03 C11`, tr. 2) Loại cáp nối trực tiếp hai máy tính.
+  4. (`CK03 C25`, tr. 4) Đầu nối dùng cho cáp Ethernet.
+  5. (`CK03 C37`, tr. 5) Ý nghĩa chữ T trong 10Base-T.
+  6. (`CK03 C39`, tr. 6) Đầu nối RJ-45 dùng trong kiến trúc nào.
+  7. (Tự soạn) M có MAC `AA-AA-AA-AA-AA-01` nhận 4 frame: đích 01/CRC đúng; đích FF/CRC đúng; đích 02/CRC đúng; đích 01/CRC sai. Đưa lên tầng mạng hay hủy.
+  8. (Tự soạn) Vì sao nói Ethernet không tin cậy; frame bị hủy thì dữ liệu dùng TCP và UDP khác nhau ra sao.
+  9. (Tự soạn, ôn bước 25) Mạng X–R–Y trong bài giảng bước 25, Y phản hồi X: IP và MAC nguồn/đích ở chặng R→X.
+- **Kết quả 27/12/2026:** trả lời đủ 9 câu, đã chữa. Đúng câu 1 (D), 2 (b), 4 (d), 5 (a), 6 (D), 8, 9 (chiều phản hồi R→X, chỗ sai ở bước 25, nay đúng). **Câu 3 sai:** chọn b (cáp thẳng), đúng là d (cáp chéo, hai máy cùng loại). **Câu 7 đúng 3/4 frame:** frame 3 có MAC đích của máy khác nên phải hủy dù CRC đúng. Câu 8b đúng ý; làm rõ thêm: Ethernet hủy frame lỗi trong cả hai trường hợp, bên gửi TCP truyền lại, UDP không khôi phục. Cần ôn nhanh: cáp thẳng/chéo, adapter lọc theo MAC đích.
+- Bước 26 hoàn thành, Ch5 đạt **10/12 (83,33%)**; không còn câu đang chờ. Bài tiếp: **bước 27**.
+
+## Bước 27 — 27/12/2026
+
+- Đã giảng (LMS5_4 tr. 19–25; T5 tr. 62–77): vai trò switch, bảng MAC (MAC, cổng, TTL), tự học từ MAC nguồn + cổng vào, tra MAC đích để forward/flood/bỏ, ví dụ một và hai switch (tự soạn), so sánh switch/router. **Bổ sung ngoài phần switch của slide:** hub/bridge, cách đếm miền xung đột và miền quảng bá.
+- Đã giao 15 câu tự kiểm, **đang chờ trả lời** (câu 1–14 gồm đủ 15 lượt của bước 27; `CK03 C7` và `C17` trùng nội dung nên gộp):
+  1. (`CK02 C3`, tr. 1) Thông tin để xây bảng switching.
+  2. (`CK03 C18`) Switch quyết định chuyển dữ liệu dựa trên gì.
+  3. (`CK04 C7`, tr. 2) A gửi A', bảng chỉ có A.
+  4. (`CK01 C16`, tr. 3) PC1 gửi PC3, bảng có PC4 và PC2.
+  5. (`CK01 C37`, tr. 7) Switch nhận ARP request từ A.
+  6. (`CK04 C20`, tr. 4) Bảng S1 sau khi B gửi E.
+  7. (`CK04 C21`, tr. 4) Frame B→E đến các node nào.
+  8. (`CK02 C20`, tr. 4) Sau t=1, thông tin thêm vào Switch 1.
+  9. (`CK02 C21`, tr. 4) Bảng Switch 2 sau t=2 (cột TTL trong đề ghi thời điểm học).
+  10. (`CK02 C22`, tr. 4) t=4, A gửi B, Switch 2 làm gì.
+  11. (`CK03 C1`) Thiết bị ngăn cách collision domain (chọn 3).
+  12. (`CK03 C7`, `C17`) Thiết bị nối các mạng và kiểm soát broadcast.
+  13. (`CK03 C22`) Số lượng/kích thước collision domain để mạng hiệu quả.
+  14. (`CK01 C14`, tr. 3) Đếm miền quảng bá, miền xung đột (đề in lỗi phương án C, D).
+  15. (Tự soạn) Switch 4 cổng, cổng 1 nối hub có M, N; cổng 2 X; cổng 3 Y; cổng 4 Z; bảng trống. Lần lượt M→X, X→M, N→M, Y→X: ghi mục học được và cổng ra; card mạng của Y làm gì với frame thứ nhất.
+- Ch5 giữ **10/12 (83,33%)** đến khi trả lời và chữa xong; sau đó sang bước 28\*\*.
