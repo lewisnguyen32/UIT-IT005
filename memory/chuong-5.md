@@ -145,7 +145,7 @@
 ## Bước 27 — 27/12/2026
 
 - Đã giảng (LMS5_4 tr. 19–25; T5 tr. 62–77): vai trò switch, bảng MAC (MAC, cổng, TTL), tự học từ MAC nguồn + cổng vào, tra MAC đích để forward/flood/bỏ, ví dụ một và hai switch (tự soạn), so sánh switch/router. **Bổ sung ngoài phần switch của slide:** hub/bridge, cách đếm miền xung đột và miền quảng bá.
-- Đã giao 15 câu tự kiểm, **đang chờ trả lời** (câu 1–14 gồm đủ 15 lượt của bước 27; `CK03 C7` và `C17` trùng nội dung nên gộp):
+- Đã giao 15 câu tự kiểm, **đã trả lời câu 1–8, câu 9–15 để buổi tổng ôn** (câu 1–14 gồm đủ 15 lượt của bước 27; `CK03 C7` và `C17` trùng nội dung nên gộp):
   1. (`CK02 C3`, tr. 1) Thông tin để xây bảng switching.
   2. (`CK03 C18`) Switch quyết định chuyển dữ liệu dựa trên gì.
   3. (`CK04 C7`, tr. 2) A gửi A', bảng chỉ có A.
@@ -161,4 +161,18 @@
   13. (`CK03 C22`) Số lượng/kích thước collision domain để mạng hiệu quả.
   14. (`CK01 C14`, tr. 3) Đếm miền quảng bá, miền xung đột (đề in lỗi phương án C, D).
   15. (Tự soạn) Switch 4 cổng, cổng 1 nối hub có M, N; cổng 2 X; cổng 3 Y; cổng 4 Z; bảng trống. Lần lượt M→X, X→M, N→M, Y→X: ghi mục học được và cổng ra; card mạng của Y làm gì với frame thứ nhất.
-- Ch5 giữ **10/12 (83,33%)** đến khi trả lời và chữa xong; sau đó sang bước 28\*\*.
+- **Kết quả 28/12/2026 (câu 1–8, đã chữa):** đúng câu 1 (D), 2 (c), 3 (C, còn phân vân với D vì chưa chắc "còn lại" có gồm cổng vào), 4 (D), 7 (B, giải thích đúng). **Câu 5 sai:** chọn B, đúng là C (ARP request là broadcast nên ra mọi cổng trừ cổng vào). **Câu 6:** ý đúng (bảng không thêm dòng nào) nhưng chọn C, đúng là D. **Câu 8 sai:** chọn B, đúng là A (F–8; H–7 thuộc bảng Switch 2).
+- **Câu 9–15 chưa trả lời, người học yêu cầu dời sang buổi tổng ôn** rồi học tiếp bước 28; chưa đưa đáp án. Ch5 giữ **10/12 (83,33%)**, bước 27 tính hoàn thành khi làm và chữa xong phần này.
+
+## Bước 28\*\* — 28/12/2026
+
+- Đã giảng (LMS5_4 tr. 27–32; T5 tr. 79–84): lý do cần VLAN, port-based VLAN, mỗi VLAN một miền quảng bá, định tuyến giữa VLAN, trunk, thẻ 802.1Q (81-00, VLAN ID 12 bit, ưu tiên 3 bit, tính lại CRC). Lưu ý slide ghi frame thường là "802.1", đúng là 802.3.
+- Đã giao 8 câu tự kiểm, đều tự soạn (không có lượt nào trong CK01–CK04), **đang chờ trả lời**. Dữ kiện câu 2–5: SW1 có VLAN 10 cổng 1–3, VLAN 20 cổng 4–6; SW2 có VLAN 10 cổng 1–2, VLAN 20 cổng 3–5; trunk nối cổng 8 hai switch.
+  1. Lợi ích chính của VLAN (trắc nghiệm).
+  2. Máy ở SW1 cổng 1 gửi ARP request: những cổng nào nhận.
+  3. SW1 cổng 2 gửi SW1 cổng 5: có đi thẳng qua switch không, cần gì.
+  4. Số miền quảng bá; nếu tách thêm VLAN 30 ở SW2 cổng 5 thì còn/thành bao nhiêu.
+  5. Bỏ trunk, nối bằng cổng thường thuộc VLAN 10: VLAN nào còn liên lạc giữa hai switch.
+  6. Thẻ 802.1Q nằm ở đâu, trường nào cho biết VLAN, mấy bit, vì sao tính lại CRC.
+  7. Nhân viên CS chuyển sang ngồi ở switch phòng EE: cấu hình gì để vẫn thuộc CS.
+  8. (Ôn bước 27) U–S1 cổng 1, S1 cổng 3 nối S2 cổng 6, V–S2 cổng 2, bảng trống: V gửi U thì S1, S2 học gì, S2 gửi ra đâu; ARP request từ U thì S1 gửi ra đâu.
