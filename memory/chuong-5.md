@@ -167,7 +167,7 @@
 ## Bước 28\*\* — 28/12/2026
 
 - Đã giảng (LMS5_4 tr. 27–32; T5 tr. 79–84): lý do cần VLAN, port-based VLAN, mỗi VLAN một miền quảng bá, định tuyến giữa VLAN, trunk, thẻ 802.1Q (81-00, VLAN ID 12 bit, ưu tiên 3 bit, tính lại CRC). Lưu ý slide ghi frame thường là "802.1", đúng là 802.3.
-- Đã giao 8 câu tự kiểm, đều tự soạn (không có lượt nào trong CK01–CK04), **đang chờ trả lời**. Dữ kiện câu 2–5: SW1 có VLAN 10 cổng 1–3, VLAN 20 cổng 4–6; SW2 có VLAN 10 cổng 1–2, VLAN 20 cổng 3–5; trunk nối cổng 8 hai switch.
+- Đã giao 8 câu tự kiểm, đều tự soạn (không có lượt nào trong CK01–CK04), **tạm hoãn theo yêu cầu người học 29/12/2026, chưa trả lời, chưa đưa đáp án**. Dữ kiện câu 2–5: SW1 có VLAN 10 cổng 1–3, VLAN 20 cổng 4–6; SW2 có VLAN 10 cổng 1–2, VLAN 20 cổng 3–5; trunk nối cổng 8 hai switch.
   1. Lợi ích chính của VLAN (trắc nghiệm).
   2. Máy ở SW1 cổng 1 gửi ARP request: những cổng nào nhận.
   3. SW1 cổng 2 gửi SW1 cổng 5: có đi thẳng qua switch không, cần gì.
@@ -176,3 +176,26 @@
   6. Thẻ 802.1Q nằm ở đâu, trường nào cho biết VLAN, mấy bit, vì sao tính lại CRC.
   7. Nhân viên CS chuyển sang ngồi ở switch phòng EE: cấu hình gì để vẫn thuộc CS.
   8. (Ôn bước 27) U–S1 cổng 1, S1 cổng 3 nối S2 cổng 6, V–S2 cổng 2, bảng trống: V gửi U thì S1, S2 học gì, S2 gửi ra đâu; ARP request từ U thì S1 gửi ra đâu.
+
+## Ôn lại Chương 5 — từ 29/12/2026
+
+- Người học thấy quên nhiều Ch5, đồng ý ôn theo 3 buổi: (1) bước 24–25; (2) bước 26–28, gồm câu 9–15 bước 27 và 8 câu bước 28 đang hoãn; (3) bước 17–23. Cách học người học chọn: giảng nhanh kiến thức quan trọng trước, mỗi kiến thức kèm vài bài tiêu biểu.
+- **Buổi 1 (29/12):** đã giảng lại MAC/IP, ARP cùng subnet, khác subnet qua gateway, IP/MAC qua router hai chiều. Bài mẫu có lời giải (đều là câu đã chữa trước đó): `CK03 C13`, `CK02 C10`, `CK02 C35`, `CK04 C22`, `CK02 C37–38`. Đã giao 6 bài tự soạn, **đang chờ trả lời**:
+  1. Chọn địa chỉ MAC hợp lệ.
+  2. A 172.16.4.10/24 gửi 172.16.4.77, bảng ARP đã có dòng của .77: có cần ARP không, MAC đích là gì.
+  3. E `10.0.0.5`/`EE`, F `10.0.0.9`/`FF-02`: MAC nguồn/đích của ARP reply F gửi E; máy G cùng LAN có nhận reply này không (switch đã học E).
+  4. K 192.168.5.34/26, gateway .1, gửi 192.168.5.100: cùng subnet không, ARP hỏi IP nào, MAC đích của ARP request và của frame dữ liệu.
+  5. P–R1–R2–Q, Q phản hồi P: lập bảng IP/MAC cho 3 chặng.
+  6. H–SW1–R–SW2–T, H gửi T: MAC nguồn/đích trên dây SW2–T và H–SW1.
+- **Từ 30/12, buổi 1 làm theo cách ra từng câu một trong chat**, chữa ngay rồi ra câu tiếp (người học yêu cầu; trộn tự luận/trắc nghiệm, tự soạn/đề). Bộ 13 câu, 6 bài tự soạn ở trên được gộp vào: 1 `CK03 C20`; 2 bài 1; 3 `CK01 C3`; 4 bài 2; 5 bài 3; 6 bài 4; 7 `CK04 C39`; 8 `CK04 C40`; 9 bài 5; 10 `CK01 C38`; 11 `CK04 C33`; 12 `CK04 C34`; 13 bài 6. Kết quả từng câu:
+  - **Đã trả lời và chữa đủ 13 câu ngày 30/12.** 7/7 câu nguồn đề chọn đúng (câu 1, 3, 7, 8, 10, 11, 12); 6 câu tự soạn đúng hết trừ câu 6 ý d.
+  - Câu 6d: ghi MAC đích của frame dữ liệu là của máy đích khác subnet; đúng là MAC gateway (ARP đã hỏi đúng gateway). Câu 7, 13 sau đó làm đúng dạng này.
+  - Ý hỏi thêm: câu 3 nhầm FTP thành "TCP", quên DHCP; câu 8 ghi IP nguồn là IP của B (đúng là của A), dù lý do "IP không đổi" đúng; câu 10 trả lời "không nhất thiết", đúng là không đi qua (4) khi switch đã học MAC của D; câu 11 không trả lời phần A/C sai ở ô nào, đã chữa.
+  - Câu 9 (phản hồi Q→P qua hai router) đúng đủ 12 ô; câu 13 đúng cả ba ý. Buổi 1 xong, tiếp theo là buổi 2.
+- **Buổi 2 (30/12):** đã giảng nhanh Ethernet, switch, VLAN. Bộ 18 câu, ra từng câu một trong chat: câu 1–3 ôn Ethernet (1 adapter nhận/hủy frame, tự soạn; 2 cáp thẳng/chéo, `CK03 C11` và biến thể; 3 thứ tự trường và tính không tin cậy, tự soạn); câu 4–10 là câu 9–15 bước 27; câu 11–18 là 8 câu bước 28. Không dẫn link ảnh trang CK03 khi ra câu vì trang có tô đỏ phương án. Kết quả từng câu:
+  - **Câu 1–10 đã trả lời và chữa ngày 30/12.** Câu 1 (adapter): sai frame 1, 2; làm lại 1b vẫn hiểu ngược "trùng MAC thì hủy"; 1c đúng đủ và nêu đúng lý do. Câu 2: `CK03 C11` đúng (d), phần biến thể đúng 2/4, ngược PC–switch và switch–switch. Câu 3: a, b đúng, c (TCP gửi lại) chưa trả lời, đã chữa.
+  - Câu 4–10 (câu 9–15 bước 27): đúng câu 4 `CK02 C21` (B), 5 `CK02 C22` (B), 9 `CK01 C14` (A). Câu 6 `CK03 C1` nêu được b, d, thiếu c (bridge). **Câu 7 sai:** chọn switch, đúng là d (router chặn broadcast). **Câu 8 sai:** chọn b, đúng là a (tăng số lượng, giảm kích thước). Câu 10 đúng 7/8 ô, thiếu việc học N–1 ở frame 3; ý b chưa trả lời, đã chữa.
+  - **Bước 27 hoàn thành ngày 30/12** (đủ 15 câu đã làm và chữa), Ch5 đạt **11/12 (91,67%)**. Câu 11–18 (VLAN) đang làm:
+  - **Câu 11–18 (8 câu bước 28, có chỉnh ý hỏi) đã trả lời và chữa ngày 30/12.** Đúng câu 11, 12, 13, 14, 17. Câu 15 (bỏ trunk, dùng cổng thường VLAN 10): trả lời "không biết", đã giảng lại; kiểm lại 15b đúng 2/3, còn cho rằng cùng VLAN là đủ dù không có dây nào chở VLAN đó. Câu 16 (thẻ 802.1Q): sai vị trí thẻ và trường VLAN ID; ý tính lại CRC gần đúng. Kiểm lại trong câu 18 vẫn sai: ghi thẻ sau MAC đích (đúng là sau MAC nguồn), VLAN ID 3 bit (đúng là 12 bit, 3 bit là ưu tiên).
+  - Câu 18 phần switch: b, c đúng; a chỉ ghi cổng 6, thiếu dòng S2 học V–2 và việc flood ra mọi cổng trừ cổng 2.
+  - **Bước 28\*\* hoàn thành ngày 30/12**, Ch5 đạt **12/12 (100%)** phần chặng chính; chưa phải thành thạo. Buổi 2 xong, tiếp theo là buổi 3 (bước 17–23).
